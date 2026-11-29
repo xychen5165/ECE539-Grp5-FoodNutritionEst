@@ -24,6 +24,9 @@ The evaluation plan includes a training-set median baseline, an original-versus-
 | [010-b-gated-residual](010-b-gated-residual/README.md) | Completed; record package | B8: 0.3307 +/- 0.0027; no numerical improvement over B4 |
 | [011-b-log-huber](011-b-log-huber/README.md) | Completed; record package | B9: 0.3435 +/- 0.0019; no numerical improvement over B8 |
 | [012-b-energy-consistency](012-b-energy-consistency/README.md) | Completed; record package | B10: 0.3428 +/- 0.0025; slight numerical reduction vs B9, inconclusive paired evidence |
+| [013-b-clip-vitb16](013-b-clip-vitb16/README.md) | Completed; record package | B11 0.2778 +/- 0.0002; post-hoc three-model mean predictions 0.2687387 |
+| [014-b-mass-density](014-b-mass-density/README.md) | Completed; record package | B12 0.2790 +/- 0.0045; no reliable improvement over B11 |
+| [015-b-dev-error-analysis](015-b-dev-error-analysis/README.md) | Completed diagnostics | Error concentration, annotated crop-retention checks and one-case neighboring-food controls; no new model performance claim |
 | [Part A method comparison](../A_food_segmentation/method_comparison/README.md) | Completed on development | Five template-based run records; selected no-prompt fine-tuned decoder reached 0.9717 mean IoU |
 
 Record-format and evidence compliance for entries 001-007 and Part A is reviewed in
@@ -48,5 +51,11 @@ are historical provenance, not new runs under this packaging commit. Metrics,
 predictions, logs and frozen protocol/environment JSON are copied unchanged.
 
 All five conditions are development evidence. No new training or final-test access
-occurred during packaging. Publication, PR/merge and teammate review await explicit
-owner instruction; nothing is automatically pushed after preparing these records.
+occurred during packaging. Branch publication was explicitly authorized by the owner. PR/merge and teammate
+review remain separate and pending; preparing records never triggers automatic GitHub synchronization.
+
+## B11/B12 and diagnostic record package (013-015)
+
+See [RESULTS_SUMMARY.md](RESULTS_SUMMARY.md) for the best computed predictor, best single-model method by three-run mean and lowest individual run, with their distinct limits. The [supplementary development log](DEVELOPMENT_LOG.md) retains positive and negative attempts. Owner-authorized publication continues on yifei/ab-combined-experiments; no main merge, product-code change, split change or automatic PR/review action. Historical no-publication flags describe execution time.
+
+The 013 helper restores an external source overlay and its verifier numerically checks B11/B12, mean predictions and diagnostics without training or final test. The original 008 helper/001-012 records remain unchanged and can be checked independently. Large artifacts and RGB/mask pixels remain external. Teammate review is pending before merge.

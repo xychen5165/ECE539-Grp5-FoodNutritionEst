@@ -1,0 +1,20 @@
+{
+  "execution_source_commit": "94249505a0853cef0494b183ef976c11ec246384",
+  "script_sha256": "33c93651d247a46b563fbbeaefc75e9800af6f413bdae584d4c524b3c89924dc",
+  "input_sha256": {
+    "/home/yuyf/cs539/b11-clip-vitb16-20261129/source/data/splits/train.csv": "0fe38b0f6ff50e7031dea091da19675a76adfba533e44e2bff3276cd9e5b9fbd",
+    "/home/yuyf/cs539/b11-clip-vitb16-20261129/source/data/splits/dev.csv": "c6462b3444676502915de5606891b4fbe162e248e186c3df7d7bd4d7ee179a31",
+    "/home/yuyf/cs539/b6-inputs/crop_metadata.json": "460f2960dbfc248790860098c29977bde7bcf1d64e9cc486e4d962844bb0aab1",
+    "/home/yuyf/cs539/sam_prompt_free_20261120/A_food_segmentation/debug_validation/annotation_protocol/dev_tuning.csv": "fa5fccc8164a587fa8ec411b46fed431bedaa330751cf0bced33990b178fc6c0",
+    "/home/yuyf/cs539/sam_prompt_free_20261120/A_food_segmentation/debug_validation/outputs/prompt_free_sam_v1/finetuned_dev_metrics.csv": "800c800ab3f90b50a8b740fe324ff09f2f9719d847da24854c02fcffd9793a8d",
+    "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/results/B11/dev_predictions_seed0.csv": "b69d244486710921c8062d868a46e39b7b4da3ba4b5ddfcc62c2e5a6b23e8270",
+    "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/results/B11/dev_predictions_seed1.csv": "6f797933b03f084a9583d345653c7c1047b8726d6b93be427fa2e54e7b080f26",
+    "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/results/B11/dev_predictions_seed2.csv": "348d6d7dfa3632c5f7fa6108714d37069c766c2ce3416fd00a11d828ed52eb2c",
+    "/home/yuyf/cs539/b6-run-20261122/results/B6/dev_predictions_seed0.csv": "5e492a1195cc55ea1d52d5562705b55e72877fdb534fe9f3ca14a3e252513dd8",
+    "/home/yuyf/cs539/b6-run-20261122/results/B6/dev_predictions_seed1.csv": "9a665b2b8db5a10265c74abeea28de7534ff08048544b9501b08f164c20694da",
+    "/home/yuyf/cs539/b6-run-20261122/results/B6/dev_predictions_seed2.csv": "9fc7410fb92c79f58477a1744a01b7702193b0687deebdad9b6ca6da7795895d"
+  },
+  "source_clean_after": true,
+  "source_commit_unchanged": true,
+  "final_test_accessed": false
+}

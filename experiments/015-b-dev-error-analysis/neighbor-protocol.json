@@ -1,0 +1,43 @@
+{
+  "separate_from_B12_training": true,
+  "model": "Retained B11 checkpoints",
+  "case": "dish_1562691538",
+  "neighbor_roi_xyxy": [
+    0,
+    150,
+    90,
+    420
+  ],
+  "equal_area_sham_roi_xyxy": [
+    110,
+    150,
+    200,
+    420
+  ],
+  "fills": [
+    [
+      122,
+      116,
+      104
+    ],
+    [
+      200,
+      200,
+      200
+    ]
+  ],
+  "variants": [
+    "baseline",
+    "neighbor_crop_only",
+    "neighbor_original_only",
+    "neighbor_both",
+    "sham_both"
+  ],
+  "interpretation": "Manual image-only ROI sensitivity diagnosis on a dev-selected failure; not a generic automated method or a new generalization score",
+  "baseline_reload": "Verify all 538 dev predictions for each B11 seed against retained CSVs before interventions",
+  "amendment_before_any_intervention": "Visual ROI check found small target-food bits inside the proposed sham. Both strips narrowed to 90 pixels and sham shifted to adjacent bare table/plate area before any intervention inference.",
+  "initial_protocol_sha256": "2ab6dc79f24f0278cdf9c567bdf47e6df591afcc2840adfc7a18b1f685739726",
+  "roi_ground_truth_labels_used": false,
+  "visual_roi_check_passed_before_inference": true,
+  "visual_check": "Both strips are 90x270 px, lie fully within the existing crop and do not cover target white food in the RGB preview; sham includes bare tray/plate context."
+}

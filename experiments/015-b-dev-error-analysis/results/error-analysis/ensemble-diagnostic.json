@@ -1,0 +1,6 @@
+{
+  "kind": "Post-hoc descriptive aggregation of existing predictions; no training or new image inference",
+  "ensemble_seed_mean_score": 0.2687386659639241,
+  "average_individual_seed_score": 0.2778225463884346,
+  "final_test_accessed": false
+}

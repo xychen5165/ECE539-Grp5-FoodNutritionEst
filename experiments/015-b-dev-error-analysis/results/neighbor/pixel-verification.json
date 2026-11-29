@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "intervention_images_verified": 16,
+  "protocol_unchanged_since_inference": true,
+  "only_registered_pixels_altered": true,
+  "visual_non_overlap_check_recorded_in_protocol": true,
+  "final_test_accessed": false,
+  "automatic_ground_truth_non_overlap_check_available": false
+}

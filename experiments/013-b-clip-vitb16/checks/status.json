@@ -1,0 +1,14 @@
+{
+  "condition": "B11",
+  "stage": "B11_finished",
+  "git_head": "94249505a0853cef0494b183ef976c11ec246384",
+  "start_unix": 1795932699.6415336,
+  "measured_training_started": true,
+  "scope": "B11 ViT-B/16 substitution only; server-only; no local Git repository or GitHub writes",
+  "final_test_accessed": false,
+  "source_unchanged": true,
+  "stop_after_B11": true,
+  "github_publication_performed": false,
+  "local_git_repository_modified": false,
+  "elapsed_seconds": 1733.4687163829803
+}

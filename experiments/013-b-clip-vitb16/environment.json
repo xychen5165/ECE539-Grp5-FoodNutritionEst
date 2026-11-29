@@ -1,0 +1,65 @@
+{
+  "git_head": "94249505a0853cef0494b183ef976c11ec246384",
+  "git_status": "",
+  "git_remotes": "",
+  "python": "3.9.25",
+  "platform": "Linux-5.14.0-687.15.1.el9_8.x86_64-x86_64-with-glibc2.34",
+  "cpu_count": 128,
+  "dependencies": {
+    "torch": "2.8.0+cu128",
+    "torchvision": "0.23.0+cu128",
+    "open_clip_torch": "2.24.0",
+    "numpy": "2.0.2",
+    "Pillow": "11.3.0",
+    "timm": "1.0.27",
+    "ftfy": "6.3.1",
+    "regex": "2026.1.15",
+    "sentencepiece": "0.2.0",
+    "protobuf": "6.33.6",
+    "opencv-python-headless": "4.11.0.86"
+  },
+  "cuda_runtime": "12.8",
+  "cuda_device": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "cuda_visible_devices": "0",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 590.48.01, 97887 MiB\nNVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 590.48.01, 97887 MiB",
+  "float32_matmul_precision": "highest",
+  "allow_tf32_matmul": false,
+  "source_sha256": {
+    "train_vitb16_clip.py": "82b5f4da6ef0d5ba5883de5bdbe25c4b3dff93bf4432028ca7faa850dd15484f",
+    "extract_vitb16_features.py": "bd116c3be3937c39e00ebf6a08cdee51c1a85c42d1a5c103367dd64068870aec",
+    "preflight_vitb16.py": "c013e81a467f623cce029663eed11ede04f5f69a7c7c4eed65376aa7171f8a68",
+    "compare_vitb16.py": "f57b760be9a8aab46359e2515f5821a95c285d1ef9a5e8f9bd6511f4b96ad017",
+    "verify_vitb16_results.py": "2c552ff27cb8522c1fc0f746d442f27eab187598ce18f7ae6f223c4ea77f8bab",
+    "run_vitb16_pipeline.py": "c8ce11860fdc0e95cc5dd4e556186894718dc52aab1d920729fdce765c9bc861",
+    "train_two_block_clip.py": "48a0e644caa34e02798e9f0d4f5a0c51ddb977d97ce3448b6700002ec139f6c9",
+    "verify_b6_inputs.py": "edec524347021a43ef10c9179f484776114db9eb88d0ab2b24315000fa2708bd",
+    "train_input_comparison.py": "b23b046edf2a7c1c0308a5c5745f14815f51f8ad17ddc0dda655e49f22272d75",
+    "extract_clip_features.py": "2bbe0fcd0535a4951df5ed7ccf39beb4467e272f752cda04b5f5f39f59405cdb",
+    "compare_input_conditions.py": "4a3218579eb85ce1a128dd7716a7096a7374286b132d865b198d27a8d1ad13a5",
+    "compare_full_visual_clip.py": "e42eecbb9e19b32b6000c66f25eab920208a1d3ad669c297a1bd3ab81726420f"
+  },
+  "tests_sha256": {
+    "tests/test_b11_vitb16.py": "7d8b38e8ba6ab5164ece51e8f26f462a33436c9c295456c921442fb979106dbb"
+  },
+  "evaluation_sha256": "1949ce6cf1955abd62d123c9551c4f4af64252d15ddebd3519140deaaae66a80",
+  "protocol_sha256": "eec4a359a14ab1d5c7388f117bf1941326fd2c68bd3c84e932eb3d83c09aa2fb",
+  "checkpoint_sha256": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+  "reference_checkpoint_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+  "baseline_B6_training_environment_matches": true,
+  "B6_source_sha256": {
+    "train_two_block_clip.py": "48a0e644caa34e02798e9f0d4f5a0c51ddb977d97ce3448b6700002ec139f6c9",
+    "train_clip_finetune.py": "85608963a0440f61e4f6e5e1e982d735d352a1d7a9dfc7adfb7eea4e27367a43",
+    "compare_two_block_clip.py": "4c76369a77871c71fac537be1d7ea04a393a1cef996ca52e6841a72cb548d649",
+    "verify_b6_inputs.py": "edec524347021a43ef10c9179f484776114db9eb88d0ab2b24315000fa2708bd",
+    "run_b6_pipeline.py": "78d56f672ff58f2efea71e7a624ce92a5168749b1b5ae5752131f17699ac842a"
+  },
+  "B6_result_file_sha256": {
+    "training_log.csv": "1c404b8c3a2f2b2c79764cc105b54c79b8c331503361ba99e412f71820f5057f",
+    "dev_predictions_seed0.csv": "5e492a1195cc55ea1d52d5562705b55e72877fdb534fe9f3ca14a3e252513dd8",
+    "dev_predictions_seed1.csv": "9a665b2b8db5a10265c74abeea28de7534ff08048544b9501b08f164c20694da",
+    "dev_predictions_seed2.csv": "9fc7410fb92c79f58477a1744a01b7702193b0687deebdad9b6ca6da7795895d",
+    "metrics.json": "44e9890790ccfd2c3688fbb2eb3c36b5a0df7a3df2711051525b73d6e0a6afb9"
+  },
+  "limitation": "Encoder/weights package changes, not patch size in isolation. B/32 feature cache was made in historical Colab; B/16 cache is freshly reencoded FP32 on this server.",
+  "final_test_accessed": false
+}

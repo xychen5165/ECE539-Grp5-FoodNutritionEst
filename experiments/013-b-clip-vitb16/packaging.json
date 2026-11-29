@@ -1,0 +1,314 @@
+{
+  "condition": "B11",
+  "base_branch": "yifei/ab-combined-experiments",
+  "base_commit": "8907056ad10c46d270850d43547359df2801de87",
+  "execution_commit": "94249505a0853cef0494b183ef976c11ec246384",
+  "scope": "Record-only integration into experiments/. No retraining, product changes, split changes or test evaluation.",
+  "copied_files": {
+    "protocol.json": {
+      "export_path": "b11/historical-experiment/protocol.json",
+      "sha256": "eec4a359a14ab1d5c7388f117bf1941326fd2c68bd3c84e932eb3d83c09aa2fb",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/source/experiments/013-b-clip-vitb16/protocol.json"
+    },
+    "checks/original-protocol-readme.md": {
+      "export_path": "b11/historical-experiment/README.md",
+      "sha256": "6e36a7bd5c68ea7a2e04ef612d507c623d5f6de6b23f7111d2c8ac916319ef93",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/source/experiments/013-b-clip-vitb16/README.md"
+    },
+    "environment.json": {
+      "export_path": "b11/run/environment.json",
+      "sha256": "6ee09d354e6d2a3503498efbb2d990f4d67b22fa82f82fe0ce9a0bf95e1668e8",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/environment.json"
+    },
+    "comparison.json": {
+      "export_path": "b11/run/comparison.json",
+      "sha256": "ce52cdb0f78386c245ac288d7a998c5a361385eb788dc250156159e77af56dee",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/comparison.json"
+    },
+    "checks/status.json": {
+      "export_path": "b11/run/status.json",
+      "sha256": "50faedf12eeebd391140b006cfa6ddf9b1b2cc4fe2bcf3c88fbe934c9de98464",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/status.json"
+    },
+    "checks/verification.json": {
+      "export_path": "b11/run/verification.json",
+      "sha256": "5d4fe74a89e6fded7834f23528044f0e706b93a87a859e93e8a3512a2a412111",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/verification.json"
+    },
+    "checks/data-preflight.json": {
+      "export_path": "b11/run/data-preflight.json",
+      "sha256": "3bc3e88733adc6d19c0d6bd6ae5b1cffd93e46c73189d4e63f5eb0f0428f6d18",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/data-preflight.json"
+    },
+    "checks/logs/whitespace.log": {
+      "export_path": "b11/run/logs/whitespace.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/logs/whitespace.log"
+    },
+    "checks/logs/verify.log": {
+      "export_path": "b11/run/logs/verify.log",
+      "sha256": "5d4fe74a89e6fded7834f23528044f0e706b93a87a859e93e8a3512a2a412111",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/logs/verify.log"
+    },
+    "checks/logs/compare.log": {
+      "export_path": "b11/run/logs/compare.log",
+      "sha256": "ce52cdb0f78386c245ac288d7a998c5a361385eb788dc250156159e77af56dee",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/logs/compare.log"
+    },
+    "checks/logs/unit_tests.log": {
+      "export_path": "b11/run/logs/unit_tests.log",
+      "sha256": "dab351823512de3d625d56b13d056749cfcdb2380795b83ddfb0c9d23086f14b",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/logs/unit_tests.log"
+    },
+    "checks/logs/smoke.log": {
+      "export_path": "b11/run/logs/smoke.log",
+      "sha256": "07d0cbe0363b636e555f4dff98f1bc28b130f808b2a2c2571d20d9282c94a371",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/logs/smoke.log"
+    },
+    "checks/logs/compile.log": {
+      "export_path": "b11/run/logs/compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/logs/compile.log"
+    },
+    "checks/logs/memory_preflight.log": {
+      "export_path": "b11/run/logs/memory_preflight.log",
+      "sha256": "d5da9d7a71fc68585fa64d5df9c7ec5e71e5e57d93a7e3ebcdd34a652a5a2ad5",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/logs/memory_preflight.log"
+    },
+    "checks/logs/verify_inputs.log": {
+      "export_path": "b11/run/logs/verify_inputs.log",
+      "sha256": "74af0fe175bea5445b3041eb165b21fd1310617175d9ec8fa16e4e6927da3244",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/logs/verify_inputs.log"
+    },
+    "checks/logs/train.log": {
+      "export_path": "b11/run/logs/train.log",
+      "sha256": "728b5437b358a19d15b25908a332893b32eae8b3e43eeb7862bacb064b36abde",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/logs/train.log"
+    },
+    "checks/logs/features.log": {
+      "export_path": "b11/run/logs/features.log",
+      "sha256": "cefe5ea919005b296489170d93a713297ec464f597539043b1feef5d7d780e53",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/logs/features.log"
+    },
+    "checks/smoke_metrics.json": {
+      "export_path": "b11/smoke/metrics.json",
+      "sha256": "d4d0cb22dc4575bace50a0a3db69be5e8916604b70db32e59c608b90ba64e707",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/smoke/B11/metrics.json"
+    },
+    "results/B11/metrics.json": {
+      "export_path": "b11/run/results/B11/metrics.json",
+      "sha256": "f12e048f0d5410bc13742091126ffa2ce488d7d446c4ccab7489491bd0c0eb6a",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/results/B11/metrics.json"
+    },
+    "results/B11/dev_predictions_seed1.csv": {
+      "export_path": "b11/run/results/B11/dev_predictions_seed1.csv",
+      "sha256": "6f797933b03f084a9583d345653c7c1047b8726d6b93be427fa2e54e7b080f26",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/results/B11/dev_predictions_seed1.csv"
+    },
+    "results/B11/dev_predictions_seed0.csv": {
+      "export_path": "b11/run/results/B11/dev_predictions_seed0.csv",
+      "sha256": "b69d244486710921c8062d868a46e39b7b4da3ba4b5ddfcc62c2e5a6b23e8270",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/results/B11/dev_predictions_seed0.csv"
+    },
+    "results/B11/dev_predictions_seed2.csv": {
+      "export_path": "b11/run/results/B11/dev_predictions_seed2.csv",
+      "sha256": "348d6d7dfa3632c5f7fa6108714d37069c766c2ce3416fd00a11d828ed52eb2c",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/results/B11/dev_predictions_seed2.csv"
+    },
+    "results/B11/training_log.csv": {
+      "export_path": "b11/run/results/B11/training_log.csv",
+      "sha256": "f95488ba1fae680f7ceab8cf21625b16ec6281e4b8043fb872d293f3a96ee15c",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/results/B11/training_log.csv"
+    },
+    "feature-manifest.json": {
+      "export_path": "b11/run/feature-manifest.json",
+      "sha256": "14f1418e67bedf076c868eacfcfcf70a2d21d91c313774357537b72454f24cdc",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/feature-manifest.json"
+    },
+    "checks/memory-preflight.json": {
+      "export_path": "b11/run/memory-preflight.json",
+      "sha256": "335bd9d4082aed3aed0d735cc356f6158072cb9606ceadcaee917737cd523da8",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/memory-preflight.json"
+    },
+    "checks/original-artifact-manifest.json": {
+      "export_path": "b11/run/artifact-manifest.json",
+      "sha256": "de62aaa36051b72d1a35d978b35707a08ba8b999e70429c8ee7806269fb450a2",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/artifact-manifest.json"
+    },
+    "checks/weight-source.json": {
+      "export_path": "b11/external-scripts/weight-source.json",
+      "sha256": "96747fb4e26555425dec44599806ad4f09cc2b3881b60a31bfe0681988afb17e",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/weight-source.json"
+    },
+    "checks/weight-verification.json": {
+      "export_path": "b11/external-scripts/weight-verification.json",
+      "sha256": "a4e4c366213efa38a7924b8cdafdf976ea21d13405ba745cdb04eefe4353e45e",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/weight-verification.json"
+    },
+    "learning_curves.png": {
+      "export_path": "b11/run/report/development-curves.png",
+      "sha256": "0486de1d872367ce3ad0eacbbd12eee4e5e130d3ddb398714b12cdf9cae257c0",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/report/development-curves.png"
+    },
+    "checks/original-result-report.md": {
+      "export_path": "b11/run/report/README.md",
+      "sha256": "03ceaaf4cd3978a6401fb5fec2622009257fa8aecd3c9c11af197cdda6f24409",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/report/README.md"
+    },
+    "code/tests/test_b11_vitb16.py": {
+      "export_path": "b11/source/tests/test_b11_vitb16.py",
+      "sha256": "7d8b38e8ba6ab5164ece51e8f26f462a33436c9c295456c921442fb979106dbb",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/source/tests/test_b11_vitb16.py"
+    },
+    "code/B_nutrition_estimation/compare_vitb16.py": {
+      "export_path": "b11/source/B_nutrition_estimation/compare_vitb16.py",
+      "sha256": "f57b760be9a8aab46359e2515f5821a95c285d1ef9a5e8f9bd6511f4b96ad017",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/source/B_nutrition_estimation/compare_vitb16.py"
+    },
+    "code/B_nutrition_estimation/train_vitb16_clip.py": {
+      "export_path": "b11/source/B_nutrition_estimation/train_vitb16_clip.py",
+      "sha256": "82b5f4da6ef0d5ba5883de5bdbe25c4b3dff93bf4432028ca7faa850dd15484f",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/source/B_nutrition_estimation/train_vitb16_clip.py"
+    },
+    "code/B_nutrition_estimation/verify_vitb16_results.py": {
+      "export_path": "b11/source/B_nutrition_estimation/verify_vitb16_results.py",
+      "sha256": "2c552ff27cb8522c1fc0f746d442f27eab187598ce18f7ae6f223c4ea77f8bab",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/source/B_nutrition_estimation/verify_vitb16_results.py"
+    },
+    "code/B_nutrition_estimation/run_vitb16_pipeline.py": {
+      "export_path": "b11/source/B_nutrition_estimation/run_vitb16_pipeline.py",
+      "sha256": "c8ce11860fdc0e95cc5dd4e556186894718dc52aab1d920729fdce765c9bc861",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/source/B_nutrition_estimation/run_vitb16_pipeline.py"
+    },
+    "code/B_nutrition_estimation/compare_full_visual_clip.py": {
+      "export_path": "b11/source/B_nutrition_estimation/compare_full_visual_clip.py",
+      "sha256": "e42eecbb9e19b32b6000c66f25eab920208a1d3ad669c297a1bd3ab81726420f",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/source/B_nutrition_estimation/compare_full_visual_clip.py"
+    },
+    "code/B_nutrition_estimation/verify_b6_inputs.py": {
+      "export_path": "b11/source/B_nutrition_estimation/verify_b6_inputs.py",
+      "sha256": "edec524347021a43ef10c9179f484776114db9eb88d0ab2b24315000fa2708bd",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/source/B_nutrition_estimation/verify_b6_inputs.py"
+    },
+    "code/B_nutrition_estimation/extract_vitb16_features.py": {
+      "export_path": "b11/source/B_nutrition_estimation/extract_vitb16_features.py",
+      "sha256": "bd116c3be3937c39e00ebf6a08cdee51c1a85c42d1a5c103367dd64068870aec",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/source/B_nutrition_estimation/extract_vitb16_features.py"
+    },
+    "code/B_nutrition_estimation/train_input_comparison.py": {
+      "export_path": "b11/source/B_nutrition_estimation/train_input_comparison.py",
+      "sha256": "b23b046edf2a7c1c0308a5c5745f14815f51f8ad17ddc0dda655e49f22272d75",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/source/B_nutrition_estimation/train_input_comparison.py"
+    },
+    "code/B_nutrition_estimation/compare_input_conditions.py": {
+      "export_path": "b11/source/B_nutrition_estimation/compare_input_conditions.py",
+      "sha256": "4a3218579eb85ce1a128dd7716a7096a7374286b132d865b198d27a8d1ad13a5",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/source/B_nutrition_estimation/compare_input_conditions.py"
+    },
+    "code/B_nutrition_estimation/train_two_block_clip.py": {
+      "export_path": "b11/source/B_nutrition_estimation/train_two_block_clip.py",
+      "sha256": "48a0e644caa34e02798e9f0d4f5a0c51ddb977d97ce3448b6700002ec139f6c9",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/source/B_nutrition_estimation/train_two_block_clip.py"
+    },
+    "code/B_nutrition_estimation/extract_clip_features.py": {
+      "export_path": "b11/source/B_nutrition_estimation/extract_clip_features.py",
+      "sha256": "2bbe0fcd0535a4951df5ed7ccf39beb4467e272f752cda04b5f5f39f59405cdb",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/source/B_nutrition_estimation/extract_clip_features.py"
+    },
+    "code/B_nutrition_estimation/preflight_vitb16.py": {
+      "export_path": "b11/source/B_nutrition_estimation/preflight_vitb16.py",
+      "sha256": "c013e81a467f623cce029663eed11ede04f5f69a7c7c4eed65376aa7171f8a68",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/source/B_nutrition_estimation/preflight_vitb16.py"
+    },
+    "code/src/evaluate.py": {
+      "export_path": "b11/source/src/evaluate.py",
+      "sha256": "1949ce6cf1955abd62d123c9551c4f4af64252d15ddebd3519140deaaae66a80",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/source/src/evaluate.py"
+    },
+    "code/historical_scripts/download-weights.py": {
+      "export_path": "b11/external-scripts/download-weights.py",
+      "sha256": "4aabcc0122a7a621d4431a6617b1646b8d6c795488dbfbfa8f2faec4abd27153",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/download-weights.py"
+    },
+    "code/historical_scripts/make-report.py": {
+      "export_path": "b11/external-scripts/make-report.py",
+      "sha256": "16e7c2a95d011c315873caafd109510c9df81355c1f5d659b4336775ff85f2fe",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/make-report.py"
+    },
+    "code/historical_scripts/launch.sh": {
+      "export_path": "b11/external-scripts/launch.sh",
+      "sha256": "d1ae55a0f2670e0b8190720ed2aa0394730597ae8deec3d772839864bef5c8a8",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/launch.sh"
+    },
+    "checks/original-ensemble-diagnostic.json": {
+      "export_path": "b11/error-analysis/ensemble-diagnostic.json",
+      "sha256": "3ab5c5b9c4b1850c68a935e7f16438b47fd35ce96d7312aacc50687bc6bbb0b0",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/error-analysis-20261129/ensemble-diagnostic.json"
+    }
+  },
+  "source_files": {
+    "tests/test_b11_vitb16.py": {
+      "package_path": "experiments/013-b-clip-vitb16/code/tests/test_b11_vitb16.py",
+      "sha256": "7d8b38e8ba6ab5164ece51e8f26f462a33436c9c295456c921442fb979106dbb"
+    },
+    "B_nutrition_estimation/compare_vitb16.py": {
+      "package_path": "experiments/013-b-clip-vitb16/code/B_nutrition_estimation/compare_vitb16.py",
+      "sha256": "f57b760be9a8aab46359e2515f5821a95c285d1ef9a5e8f9bd6511f4b96ad017"
+    },
+    "B_nutrition_estimation/train_vitb16_clip.py": {
+      "package_path": "experiments/013-b-clip-vitb16/code/B_nutrition_estimation/train_vitb16_clip.py",
+      "sha256": "82b5f4da6ef0d5ba5883de5bdbe25c4b3dff93bf4432028ca7faa850dd15484f"
+    },
+    "B_nutrition_estimation/verify_vitb16_results.py": {
+      "package_path": "experiments/013-b-clip-vitb16/code/B_nutrition_estimation/verify_vitb16_results.py",
+      "sha256": "2c552ff27cb8522c1fc0f746d442f27eab187598ce18f7ae6f223c4ea77f8bab"
+    },
+    "B_nutrition_estimation/run_vitb16_pipeline.py": {
+      "package_path": "experiments/013-b-clip-vitb16/code/B_nutrition_estimation/run_vitb16_pipeline.py",
+      "sha256": "c8ce11860fdc0e95cc5dd4e556186894718dc52aab1d920729fdce765c9bc861"
+    },
+    "B_nutrition_estimation/compare_full_visual_clip.py": {
+      "package_path": "experiments/013-b-clip-vitb16/code/B_nutrition_estimation/compare_full_visual_clip.py",
+      "sha256": "e42eecbb9e19b32b6000c66f25eab920208a1d3ad669c297a1bd3ab81726420f"
+    },
+    "B_nutrition_estimation/verify_b6_inputs.py": {
+      "package_path": "experiments/013-b-clip-vitb16/code/B_nutrition_estimation/verify_b6_inputs.py",
+      "sha256": "edec524347021a43ef10c9179f484776114db9eb88d0ab2b24315000fa2708bd"
+    },
+    "B_nutrition_estimation/extract_vitb16_features.py": {
+      "package_path": "experiments/013-b-clip-vitb16/code/B_nutrition_estimation/extract_vitb16_features.py",
+      "sha256": "bd116c3be3937c39e00ebf6a08cdee51c1a85c42d1a5c103367dd64068870aec"
+    },
+    "B_nutrition_estimation/train_input_comparison.py": {
+      "package_path": "experiments/013-b-clip-vitb16/code/B_nutrition_estimation/train_input_comparison.py",
+      "sha256": "b23b046edf2a7c1c0308a5c5745f14815f51f8ad17ddc0dda655e49f22272d75"
+    },
+    "B_nutrition_estimation/compare_input_conditions.py": {
+      "package_path": "experiments/013-b-clip-vitb16/code/B_nutrition_estimation/compare_input_conditions.py",
+      "sha256": "4a3218579eb85ce1a128dd7716a7096a7374286b132d865b198d27a8d1ad13a5"
+    },
+    "B_nutrition_estimation/train_two_block_clip.py": {
+      "package_path": "experiments/013-b-clip-vitb16/code/B_nutrition_estimation/train_two_block_clip.py",
+      "sha256": "48a0e644caa34e02798e9f0d4f5a0c51ddb977d97ce3448b6700002ec139f6c9"
+    },
+    "B_nutrition_estimation/extract_clip_features.py": {
+      "package_path": "experiments/013-b-clip-vitb16/code/B_nutrition_estimation/extract_clip_features.py",
+      "sha256": "2bbe0fcd0535a4951df5ed7ccf39beb4467e272f752cda04b5f5f39f59405cdb"
+    },
+    "B_nutrition_estimation/preflight_vitb16.py": {
+      "package_path": "experiments/013-b-clip-vitb16/code/B_nutrition_estimation/preflight_vitb16.py",
+      "sha256": "c013e81a467f623cce029663eed11ede04f5f69a7c7c4eed65376aa7171f8a68"
+    },
+    "src/evaluate.py": {
+      "package_path": "experiments/013-b-clip-vitb16/code/src/evaluate.py",
+      "sha256": "1949ce6cf1955abd62d123c9551c4f4af64252d15ddebd3519140deaaae66a80"
+    }
+  },
+  "historical_flags": "No-publication/no-local-Git flags in original execution records describe execution time. They are not claims about this later owner-authorized publication.",
+  "omitted_external_artifacts": [
+    "RGB and crops",
+    "SAM and CLIP weights",
+    "checkpoints",
+    "feature arrays"
+  ]
+}

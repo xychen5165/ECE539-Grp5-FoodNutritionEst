@@ -1,0 +1,61 @@
+{
+  "experiment": "B11",
+  "title": "Official CLIP ViT-B/16 with the B6 partial-visual training recipe",
+  "owner": "YifeiDorthy",
+  "registered_date": "2026-11-29",
+  "scope": "Server-only; no local project repository or GitHub changes",
+  "base_source": "fbe1912fc8998f58ed49018bdd8de88871627358",
+  "primary_control": "B6",
+  "secondary_reference": "B4",
+  "model": "ViT-B-16",
+  "pretrained": "openai",
+  "weight_sha256": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+  "input_size": 224,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "epochs": 30,
+  "head_only_epochs": 3,
+  "physical_batch": 8,
+  "accumulation_steps": 4,
+  "head_lr": 0.001,
+  "visual_lr": 1e-05,
+  "weight_decay": 0.001,
+  "dropout": 0.5,
+  "visual_trainable": [
+    "transformer.resblocks.10",
+    "transformer.resblocks.11",
+    "ln_post",
+    "proj"
+  ],
+  "loss": "Mean L1 on five targets scaled by training-set target means",
+  "n_train": 2135,
+  "n_dev": 538,
+  "dev_plate_groups": 182,
+  "train_split_sha256": "0fe38b0f6ff50e7031dea091da19675a76adfba533e44e2bff3276cd9e5b9fbd",
+  "dev_split_sha256": "c6462b3444676502915de5606891b4fbe162e248e186c3df7d7bd4d7ee179a31",
+  "features": "Reencode all original/crop views with official FP32 B/16; no L2 normalization; fit normalization on train only",
+  "head_initialization": "Reconstruct fresh B6 head from its frozen recipe and seeds, copy only regression-head parameters; restore post-head CPU RNG. No trained baseline weights are used.",
+  "checkpoint_selection": "Lowest development normalized nutrient MAE within each 30-epoch run",
+  "primary_metric": "Mean of energy/protein/carbohydrate/fat MAE divided by respective training means; excludes mass",
+  "comparison": "Same 538 dev dish predictions, paired 1000-resample plate-group bootstrap, seed 0; report all three seeds and mean/sample SD",
+  "final_test_accessed": false,
+  "guards": [
+    "Official weight checksums",
+    "Full input hashes and crop pixels",
+    "21 unit tests with no skips",
+    "Train-only actual batch8 memory/backward preflight",
+    "One-epoch integration smoke before formal run",
+    "Frozen visual/text and selected update assertions",
+    "All dev checkpoint reload predictions",
+    "Independent metric and paired CI recomputation"
+  ],
+  "failure_policy": "Preserve logs and failures; no silent batch or recipe changes; no hyperparameter selection from this comparison",
+  "limitations": [
+    "Official pretrained encoder package comparison, not patch size alone",
+    "Historical B/32 frozen features were extracted in Colab; new B/16 FP32 features are extracted on this server",
+    "Repeated development experiments are exploratory; final test remains sealed"
+  ]
+}

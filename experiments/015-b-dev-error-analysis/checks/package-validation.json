@@ -1,0 +1,122 @@
+{
+  "status": "passed",
+  "new_numeric_verification": {
+    "status": "passed",
+    "conditions": {
+      "B11": {
+        "seeds": {
+          "0": {
+            "score_from_csv": 0.2776329150215866,
+            "best_epoch": 21,
+            "checkpoint_and_parameter_evidence": true
+          },
+          "1": {
+            "score_from_csv": 0.27785344491180863,
+            "best_epoch": 26,
+            "checkpoint_and_parameter_evidence": true
+          },
+          "2": {
+            "score_from_csv": 0.27798127923190863,
+            "best_epoch": 29,
+            "checkpoint_and_parameter_evidence": true
+          }
+        },
+        "paired_comparisons_recomputed": 6,
+        "training_log_rows": 90,
+        "status": "passed"
+      },
+      "B12": {
+        "seeds": {
+          "0": {
+            "score_from_csv": 0.2777919806069933,
+            "best_epoch": 24,
+            "checkpoint_and_parameter_evidence": true
+          },
+          "1": {
+            "score_from_csv": 0.27517648656471627,
+            "best_epoch": 30,
+            "checkpoint_and_parameter_evidence": true
+          },
+          "2": {
+            "score_from_csv": 0.283971867516673,
+            "best_epoch": 20,
+            "checkpoint_and_parameter_evidence": true
+          }
+        },
+        "paired_comparisons_recomputed": 6,
+        "training_log_rows": 90,
+        "status": "passed"
+      }
+    },
+    "B11_ensemble_score": 0.2687386659639241,
+    "ensemble_prediction_rows": 538,
+    "diagnostics_recomputed": true,
+    "annotation_joins_checked": 103,
+    "annotation_pixel_metrics_newly_recomputed": false,
+    "neighbor_prediction_rows": 27,
+    "record_manifests_verified": 3,
+    "training_started": false,
+    "weights_loaded": false,
+    "test_accessed": false,
+    "network_accessed": false
+  },
+  "previous_B6_B10_confirmation": {
+    "status": "passed",
+    "conditions": {
+      "B6": {
+        "status": "passed",
+        "execution_commit": "b45165e6824513989a65cad6edab3deb210ff9fc",
+        "training_log_rows": 90,
+        "n_dev": 538
+      },
+      "B7": {
+        "status": "passed",
+        "execution_commit": "e0098733923487259c8f9e5b0b0b727a88660318",
+        "training_log_rows": 90,
+        "n_dev": 538
+      },
+      "B8": {
+        "status": "passed",
+        "execution_commit": "7d594d3193c0a976133df47baf6cdc42c2199768",
+        "training_log_rows": 90,
+        "n_dev": 538
+      },
+      "B9": {
+        "status": "passed",
+        "execution_commit": "04527bf045084a57019d4e61cc6b29377cd6d5d0",
+        "training_log_rows": 90,
+        "n_dev": 538
+      },
+      "B10": {
+        "status": "passed",
+        "execution_commit": "04527bf045084a57019d4e61cc6b29377cd6d5d0",
+        "training_log_rows": 90,
+        "n_dev": 538
+      }
+    },
+    "new_training_started": false,
+    "model_weights_loaded": false,
+    "final_test_accessed": false,
+    "network_accessed": false,
+    "note": "Numeric verification of retained development evidence only."
+  },
+  "scope": "experiments/ only; no shared product/data/split/root-log changes",
+  "new_record_file_count": 156,
+  "relative_links_checked": 137,
+  "all_python_sources_parse": true,
+  "no_forbidden_author_name_in_new_files": true,
+  "no_secrets_detected": true,
+  "raw_pixels_weights_features_excluded": true,
+  "bytes_in_new_records": 2383774,
+  "largest_new_file_bytes": 356555,
+  "identity": "YifeiDorthy",
+  "teammate_review": "Pending before merge; no approval claimed",
+  "historical_vs_packaging": "Execution-time no-publication flags retained unchanged; branch publication now owner-authorized",
+  "new_training": false,
+  "final_test_accessed": false,
+  "whitespace_check": {
+    "status": "passed",
+    "git_core_whitespace": "trailing-space,space-before-tab,cr-at-eol",
+    "note": "Historical CSV CRLF line endings preserved byte-for-byte; default diff whitespace reporting flags carriage returns. No source/numeric file normalized."
+  }
+}

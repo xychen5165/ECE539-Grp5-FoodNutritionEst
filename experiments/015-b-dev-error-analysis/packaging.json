@@ -1,0 +1,170 @@
+{
+  "record_type": "descriptive diagnostics",
+  "base_commit": "8907056ad10c46d270850d43547359df2801de87",
+  "copied_files": {
+    "results/error-analysis/per_dish_errors.csv": {
+      "export_path": "b11/error-analysis/per_dish_errors.csv",
+      "sha256": "e345cba2064b49abbae66e284850d782292934bc73237a5078e068efa081d533",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/error-analysis-20261129/per_dish_errors.csv"
+    },
+    "results/error-analysis/prediction-diagnostics.png": {
+      "export_path": "b11/error-analysis/prediction-diagnostics.png",
+      "sha256": "9bcc176cf9e10f1294ebaca2d8bca5b542c183e3992c2377e03d0d73dce778a9",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/error-analysis-20261129/prediction-diagnostics.png"
+    },
+    "results/error-analysis/error_concentration.csv": {
+      "export_path": "b11/error-analysis/error_concentration.csv",
+      "sha256": "91fc6e23482505f53a9a777d407ec3220d652e155b0cdcb5e8a2ae0c42d8a04e",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/error-analysis-20261129/error_concentration.csv"
+    },
+    "results/error-analysis/true_mass_training_quartiles_cutoffs.csv": {
+      "export_path": "b11/error-analysis/true_mass_training_quartiles_cutoffs.csv",
+      "sha256": "e19ea53f8e77b22050bcf3dd4668b855f592a0e49ce724c950498dc8cda32b9b",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/error-analysis-20261129/true_mass_training_quartiles_cutoffs.csv"
+    },
+    "results/error-analysis/provenance.json": {
+      "export_path": "b11/error-analysis/provenance.json",
+      "sha256": "2606fa8c311b5d5118cf91ae24e9c591887e279530ac375b2dff4f4ef5830268",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/error-analysis-20261129/provenance.json"
+    },
+    "results/error-analysis/plate_group_errors.csv": {
+      "export_path": "b11/error-analysis/plate_group_errors.csv",
+      "sha256": "1465b84b849f1cd0457853129176c29f296993ab92b62d57b08085aac3ef67ae",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/error-analysis-20261129/plate_group_errors.csv"
+    },
+    "results/error-analysis/true_energy_training_quartiles_cutoffs.csv": {
+      "export_path": "b11/error-analysis/true_energy_training_quartiles_cutoffs.csv",
+      "sha256": "f31f9a2b9cef42f0d47ae42944c601fa5fb056393f4138c110b301c83dc01dbc",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/error-analysis-20261129/true_energy_training_quartiles_cutoffs.csv"
+    },
+    "results/error-analysis/worst_30_dishes.csv": {
+      "export_path": "b11/error-analysis/worst_30_dishes.csv",
+      "sha256": "2f92b762a33f8fc083075cce50c00f5c4614134df52ee72c448d85e864177cff",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/error-analysis-20261129/worst_30_dishes.csv"
+    },
+    "results/error-analysis/README.md": {
+      "export_path": "b11/error-analysis/README.md",
+      "sha256": "a0e6f67862a3adad804ffe45ae2acc73662eab88b3c5ba1e0c15798708edca27",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/error-analysis-20261129/README.md"
+    },
+    "results/error-analysis/artifact-manifest.json": {
+      "export_path": "b11/error-analysis/artifact-manifest.json",
+      "sha256": "3fa80bb6b18409f141d9e69cb87e91b6e0c171b0ed9c483e034e9dc6886f02dc",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/error-analysis-20261129/artifact-manifest.json"
+    },
+    "results/error-analysis/target_metrics.csv": {
+      "export_path": "b11/error-analysis/target_metrics.csv",
+      "sha256": "aacc7ef63955aba561c84b1fabb6e07a852344bde33fbe12695a4955c9398df8",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/error-analysis-20261129/target_metrics.csv"
+    },
+    "results/error-analysis/annotated_dev_segmentation_join.csv": {
+      "export_path": "b11/error-analysis/annotated_dev_segmentation_join.csv",
+      "sha256": "441f437bea5cdb5d7bf309bd69720984a59ea1f957e84d729b8dd11b640163a5",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/error-analysis-20261129/annotated_dev_segmentation_join.csv"
+    },
+    "results/error-analysis/visual-review-notes.json": {
+      "export_path": "b11/error-analysis/visual-review-notes.json",
+      "sha256": "254c5427eaef7251231befd902ec515349b8cd6a7babf4cb2c494faca37aa5f9",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/error-analysis-20261129/visual-review-notes.json"
+    },
+    "results/error-analysis/analysis.json": {
+      "export_path": "b11/error-analysis/analysis.json",
+      "sha256": "ef94e32a76697700f3778d4dbc22d5d8275efff8f436ea98284d20d7eba62a23",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/error-analysis-20261129/analysis.json"
+    },
+    "results/error-analysis/verification.json": {
+      "export_path": "b11/error-analysis/verification.json",
+      "sha256": "ac704b9ed790bf5de3932150c9fc8908367f67ae7a95101dda84c73d61feaaae",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/error-analysis-20261129/verification.json"
+    },
+    "results/error-analysis/visual_review_cases.csv": {
+      "export_path": "b11/error-analysis/visual_review_cases.csv",
+      "sha256": "e93d49184c7f5ad30c635cba6a90241868eb1da88386e64dfb563792f092fd42",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/error-analysis-20261129/visual_review_cases.csv"
+    },
+    "results/error-analysis/ensemble-diagnostic.json": {
+      "export_path": "b11/error-analysis/ensemble-diagnostic.json",
+      "sha256": "3ab5c5b9c4b1850c68a935e7f16438b47fd35ce96d7312aacc50687bc6bbb0b0",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/error-analysis-20261129/ensemble-diagnostic.json"
+    },
+    "results/error-analysis/stratified_errors.csv": {
+      "export_path": "b11/error-analysis/stratified_errors.csv",
+      "sha256": "9adeffd26e831365f8e86a7732fab29eddb68227dc3d7b679639d27ae13858b1",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/error-analysis-20261129/stratified_errors.csv"
+    },
+    "results/error-analysis/regressions_vs_B6.csv": {
+      "export_path": "b11/error-analysis/regressions_vs_B6.csv",
+      "sha256": "33ae51dad9a5c528e5fe1b6bee6fe8d32a2d405ff40b98b0d81ddeace068f9b8",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/error-analysis-20261129/regressions_vs_B6.csv"
+    },
+    "results/error-analysis/public-image-provenance.json": {
+      "export_path": "b11/error-analysis/public-image-provenance.json",
+      "sha256": "2b24f107430e0b6c9411ffcc077a266b407fe463620dd9a21689ae4777001d5e",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/error-analysis-20261129/public-image-provenance.json"
+    },
+    "results/error-analysis/improvements_vs_B6.csv": {
+      "export_path": "b11/error-analysis/improvements_vs_B6.csv",
+      "sha256": "efee1527a249c34f8f41753c37a0ef253c2e3621f267b3a52c5de7fa915fb04e",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/error-analysis-20261129/improvements_vs_B6.csv"
+    },
+    "results/neighbor/pixel-verification.json": {
+      "export_path": "b12/neighbor-diagnostic/pixel-verification.json",
+      "sha256": "cff434d74333809233caeefbd278b4ad92dc82e2774741d7f7fb93bcc36c03a2",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/neighbor-diagnostic/pixel-verification.json"
+    },
+    "results/neighbor/provenance.json": {
+      "export_path": "b12/neighbor-diagnostic/provenance.json",
+      "sha256": "9db133971b7ed17251b51b19e67738a791f9bd706fa48ace72e439a19e3cbecb",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/neighbor-diagnostic/provenance.json"
+    },
+    "results/neighbor/predictions.csv": {
+      "export_path": "b12/neighbor-diagnostic/predictions.csv",
+      "sha256": "01f21b54b88b385780e0058360c62a22a0a99fc8e4517c8fdbeb675109a8cde3",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/neighbor-diagnostic/predictions.csv"
+    },
+    "results/neighbor/results.json": {
+      "export_path": "b12/neighbor-diagnostic/results.json",
+      "sha256": "2fa1403262ffc0e232e08afa5e08ff6b1f920efce0936fa161717a35a0fe461d",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/neighbor-diagnostic/results.json"
+    },
+    "results/neighbor/status.json": {
+      "export_path": "b12/neighbor-diagnostic/status.json",
+      "sha256": "da6a5b80c5db20ace13339dcde91bca413964bed4232d316b9a35629ddebfebd",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/neighbor-diagnostic/status.json"
+    },
+    "neighbor-protocol.json": {
+      "export_path": "b12/external-scripts/neighbor-protocol.json",
+      "sha256": "f7a9494448596921daac9363fede902b509a052a3c348cb0815e13f132815877",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/neighbor-protocol.json"
+    },
+    "manifests/dev_tuning.csv": {
+      "export_path": "diagnostic-manifests/dev_tuning.csv",
+      "sha256": "fa5fccc8164a587fa8ec411b46fed431bedaa330751cf0bced33990b178fc6c0",
+      "server_path": "/home/yuyf/cs539/sam_prompt_free_20261120/A_food_segmentation/debug_validation/annotation_protocol/dev_tuning.csv"
+    },
+    "code/historical_scripts/analyze-errors.py": {
+      "export_path": "b11/external-scripts/analyze-errors.py",
+      "sha256": "33c93651d247a46b563fbbeaefc75e9800af6f413bdae584d4c524b3c89924dc",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/analyze-errors.py"
+    },
+    "code/historical_scripts/write-error-report.py": {
+      "export_path": "b11/external-scripts/write-error-report.py",
+      "sha256": "0c3cfe64d95b78f6a55c8d511a43b0ca09ca179d405a95b385eacfe3167ab797",
+      "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/write-error-report.py"
+    },
+    "code/historical_scripts/neighbor-diagnostic.py": {
+      "export_path": "b12/external-scripts/neighbor-diagnostic.py",
+      "sha256": "e582513c6555e0186808f314ba80a3cf82d598b4e6aa20b4e8df63446c514063",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/neighbor-diagnostic.py"
+    },
+    "code/historical_scripts/finish-report.py": {
+      "export_path": "b12/external-scripts/finish-report.py",
+      "sha256": "06f137caa4c7da23518670731f8cc6e413b6366834645591f896067e9dee2f84",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/finish-report.py"
+    }
+  },
+  "sources": "Verbatim historical scripts with server-root constants; portable number verification is provided separately.",
+  "historical_flags": "Historical no-publication flags are preserved and describe the original runs; current packaging/publication is separately authorized.",
+  "new_training": false,
+  "test_accessed": false
+}

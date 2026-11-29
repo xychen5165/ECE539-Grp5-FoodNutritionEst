@@ -1,0 +1,139 @@
+{
+  "status": "passed",
+  "primary_comparison": "B12_minus_B11",
+  "comparisons": {
+    "B12_minus_B11": {
+      "0": {
+        "normalized_nutrient_mae_delta": 0.00015906558540668136,
+        "mae_delta": {
+          "mass_g": -0.003299256505592041,
+          "energy_kcal": -0.000374349442317623,
+          "protein_g": 0.13459107806691684,
+          "carbohydrate_g": 0.13269330855019046,
+          "fat_g": -0.17269665427509118
+        },
+        "paired_plate_bootstrap_95ci": [
+          -0.008702098510080665,
+          0.009845236813603957
+        ]
+      },
+      "1": {
+        "normalized_nutrient_mae_delta": -0.002676958347092362,
+        "mae_delta": {
+          "mass_g": -0.9921951672862619,
+          "energy_kcal": -1.4994159851301063,
+          "protein_g": 0.08464089219330617,
+          "carbohydrate_g": 0.16888215613383384,
+          "fat_g": -0.23188884758364203
+        },
+        "paired_plate_bootstrap_95ci": [
+          -0.012975894215456417,
+          0.00752912385495579
+        ]
+      },
+      "2": {
+        "normalized_nutrient_mae_delta": 0.005990588284764398,
+        "mae_delta": {
+          "mass_g": -0.9337732342007143,
+          "energy_kcal": 2.3263107806691394,
+          "protein_g": 0.34507026022304466,
+          "carbohydrate_g": -0.041972118959098914,
+          "fat_g": -0.02155576208178278
+        },
+        "paired_plate_bootstrap_95ci": [
+          -0.0038943074528303536,
+          0.015946453699188016
+        ]
+      }
+    },
+    "B12_minus_B6": {
+      "0": {
+        "normalized_nutrient_mae_delta": -0.022458667548496014,
+        "mae_delta": {
+          "mass_g": -3.3455706319702543,
+          "energy_kcal": -2.7627520446096128,
+          "protein_g": 0.009458364312268763,
+          "carbohydrate_g": -0.9296345724907038,
+          "fat_g": -0.39659739776950875
+        },
+        "paired_plate_bootstrap_95ci": [
+          -0.03875076888424795,
+          -0.005230094543505002
+        ]
+      },
+      "1": {
+        "normalized_nutrient_mae_delta": -0.02246190601847603,
+        "mae_delta": {
+          "mass_g": -3.3360706319702587,
+          "energy_kcal": -5.873670260223072,
+          "protein_g": -0.10960483271375576,
+          "carbohydrate_g": -0.5845583643122678,
+          "fat_g": -0.3881895910780653
+        },
+        "paired_plate_bootstrap_95ci": [
+          -0.03791313110073021,
+          -0.008170475691897142
+        ]
+      },
+      "2": {
+        "normalized_nutrient_mae_delta": -0.01685658482912622,
+        "mae_delta": {
+          "mass_g": -3.7305817843866507,
+          "energy_kcal": 0.254345353159799,
+          "protein_g": -0.016119702602233943,
+          "carbohydrate_g": -0.9002423791821492,
+          "fat_g": -0.2633498141263866
+        },
+        "paired_plate_bootstrap_95ci": [
+          -0.0343429295454247,
+          0.0009853936631797078
+        ]
+      }
+    }
+  },
+  "seeds": {
+    "0": {
+      "score_from_csv": 0.2777919806069933,
+      "mae_from_csv": {
+        "mass_g": 36.29787546468401,
+        "energy_kcal": 57.481190334572524,
+        "protein_g": 5.40848810408922,
+        "carbohydrate_g": 4.959190334572497,
+        "fat_g": 4.255863754646844
+      },
+      "best_epoch": 24,
+      "reload_and_frozen_checks": true
+    },
+    "1": {
+      "score_from_csv": 0.27517648656471627,
+      "mae_from_csv": {
+        "mass_g": 36.190644981412646,
+        "energy_kcal": 56.18615353159849,
+        "protein_g": 5.323685501858734,
+        "carbohydrate_g": 4.986336431226767,
+        "fat_g": 4.227817286245355
+      },
+      "best_epoch": 30,
+      "reload_and_frozen_checks": true
+    },
+    "2": {
+      "score_from_csv": 0.283971867516673,
+      "mae_from_csv": {
+        "mass_g": 36.615618959107785,
+        "energy_kcal": 59.1474156133829,
+        "protein_g": 5.475308550185871,
+        "carbohydrate_g": 5.025489591078073,
+        "fat_g": 4.397381970260225
+      },
+      "best_epoch": 20,
+      "reload_and_frozen_checks": true
+    }
+  },
+  "n_dev": 538,
+  "n_dev_groups": 182,
+  "bootstrap_draws": 1000,
+  "bootstrap_seed": 0,
+  "training_log_rows": 90,
+  "final_test_accessed": false,
+  "interpretation": "Negative deltas favor B12. Treatment combines explicit mass-density factorization and fixed density auxiliary loss; no isolated attribution to either component."
+}
