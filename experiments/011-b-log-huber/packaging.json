@@ -1,0 +1,32 @@
+{
+  "condition": "B9",
+  "base_main_commit": "94e6ba091545208d17358ef61220b5f0b40dc1cd",
+  "execution_commit": "04527bf045084a57019d4e61cc6b29377cd6d5d0",
+  "scope": "Record-only integration. No rerun; no model/data/split/product changes; no GitHub publication.",
+  "numeric_outputs": "Copied byte-for-byte; original execution environment/source SHA are retained.",
+  "code": "Verbatim executed files in code/; their original repository-relative layout is restored by the shared workspace preparer.",
+  "protocol": "Original frozen protocol copied unchanged. It describes the historical run, not this packaging commit.",
+  "raw_artifact_manifest": "Preserved as historical evidence; its old relative paths are not the new package layout.",
+  "source_files": {
+    "B_nutrition_estimation/train_log_huber.py": {
+      "package_path": "experiments/011-b-log-huber/code/B_nutrition_estimation/train_log_huber.py",
+      "sha256": "7ed18a3c1b4c480bd435338c954dd9dbd75d06fa1449d2daa9cc6032d0d08bc3"
+    },
+    "B_nutrition_estimation/compare_log_conditions.py": {
+      "package_path": "experiments/011-b-log-huber/code/B_nutrition_estimation/compare_log_conditions.py",
+      "sha256": "ad85ead7f248dad8e2d6e9612c3286f81319326adb261d27c63facd853f009ca"
+    },
+    "B_nutrition_estimation/verify_log_condition.py": {
+      "package_path": "experiments/011-b-log-huber/code/B_nutrition_estimation/verify_log_condition.py",
+      "sha256": "4676b5e92a3ede7ba44e4f7a24a5a461944cbc1f14c07f7e7a5dffc93964ce54"
+    },
+    "B_nutrition_estimation/run_log_condition.py": {
+      "package_path": "experiments/011-b-log-huber/code/B_nutrition_estimation/run_log_condition.py",
+      "sha256": "a70a5b9fb180b1fabbb4efad039c17c3e4c780461573d8621603ff7d6b8de2ed"
+    },
+    "tests/test_b9_b10_targets_losses.py": {
+      "package_path": "experiments/011-b-log-huber/code/tests/test_b9_b10_targets_losses.py",
+      "sha256": "fbc64980f89c505fb460bdb94f940e9cd782ef69bf2abc4e150a342a69c15e75"
+    }
+  }
+}

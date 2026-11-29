@@ -19,11 +19,34 @@ The evaluation plan includes a training-set median baseline, an original-versus-
 | [005-b-input-comparison](005-b-input-comparison/README.md) | Completed | B3 0.3384; gray-mask-only B1 worsened, and B2/B3 did not establish improvement over B0 |
 | [006-b-natural-crop](006-b-natural-crop/README.md) | Completed | B4 0.3255; all three paired B4−B0 intervals favored natural-crop dual view |
 | [007-b-partial-clip-finetune](007-b-partial-clip-finetune/README.md) | Completed | B5 0.3169; numerically best, but only 1/3 paired seed intervals excluded zero |
+| [008-b-two-block-clip](008-b-two-block-clip/README.md) | Completed; record package | B6: 0.2996 +/- 0.0017; all six paired B5/B4 intervals favored B6; runtime differences disclosed |
+| [009-b-full-visual-clip](009-b-full-visual-clip/README.md) | Completed; record package | B7: 0.2994 +/- 0.0018; no reliable paired improvement over B6 |
+| [010-b-gated-residual](010-b-gated-residual/README.md) | Completed; record package | B8: 0.3307 +/- 0.0027; no numerical improvement over B4 |
+| [011-b-log-huber](011-b-log-huber/README.md) | Completed; record package | B9: 0.3435 +/- 0.0019; no numerical improvement over B8 |
+| [012-b-energy-consistency](012-b-energy-consistency/README.md) | Completed; record package | B10: 0.3428 +/- 0.0025; slight numerical reduction vs B9, inconclusive paired evidence |
 | [Part A method comparison](../A_food_segmentation/method_comparison/README.md) | Completed on development | Five template-based run records; selected no-prompt fine-tuned decoder reached 0.9717 mean IoU |
 
-Record-format and evidence compliance for all entries above is reviewed in
-[record-audit.md](record-audit.md). “Completed” describes the recorded development
+Record-format and evidence compliance for entries 001-007 and Part A is reviewed in
+[record-audit.md](record-audit.md). The 008-012 record package is checked separately in
+[package validation](008-b-two-block-clip/checks/package-validation.json). “Completed” describes the recorded development
 run, not final-test evaluation or teammate approval.
 
 The remaining B6–B10 numbering, controlled settings, branch workflow and report
 requirements are frozen in the [Part B experiment handoff](b-remaining-experiment-handoff.md).
+
+## Supplementary record package (008-012)
+
+Added from main commit `94e6ba091545208d17358ef61220b5f0b40dc1cd` at the owner's request.
+Only experiments/ is changed. Existing 001-007 records, shared implementation, data
+splits and root development log remain as main. Terminal-run instructions are in
+each RUN.md; notebooks are optional and were not invented for these server runs.
+
+The measured code is stored verbatim under each code/ directory. A shared helper
+materializes its original paths in a fresh external workspace so the root product
+code stays unchanged. Original execution SHAs and environment/source fingerprints
+are historical provenance, not new runs under this packaging commit. Metrics,
+predictions, logs and frozen protocol/environment JSON are copied unchanged.
+
+All five conditions are development evidence. No new training or final-test access
+occurred during packaging. Publication, PR/merge and teammate review await explicit
+owner instruction; nothing is automatically pushed after preparing these records.

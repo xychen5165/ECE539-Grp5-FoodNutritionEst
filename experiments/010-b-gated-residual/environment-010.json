@@ -1,0 +1,29 @@
+{
+  "git_head": "7d594d3193c0a976133df47baf6cdc42c2199768",
+  "git_status": "",
+  "git_remotes": "",
+  "python": "3.9.25",
+  "platform": "Linux-5.14.0-687.15.1.el9_8.x86_64-x86_64-with-glibc2.34",
+  "cpu_count": 128,
+  "device": "cpu",
+  "threads": 1,
+  "precision": "float32",
+  "dependencies": {
+    "torch": "2.8.0+cu128",
+    "numpy": "2.0.2"
+  },
+  "source_sha256": {
+    "B_nutrition_estimation/train_gated_residual.py": "d9312b83714bca7ebf95d177e19d8b950cf80e98781d24f0a9a632e8f3b4c0fd",
+    "B_nutrition_estimation/run_b8_pipeline.py": "e179adb21de62826222644c7a8898f8f7291471963c1b910aaa8191f3217268d",
+    "B_nutrition_estimation/compare_gated_residual.py": "681ba77fedd97ffb0bf5a83570ca900438345fb9c6e4c23efa3186a6b28e844f",
+    "B_nutrition_estimation/verify_gated_residual_results.py": "fb9b992cea4aeec8a224c7b338618138abd895093b2075b769f9dab316eb693b",
+    "B_nutrition_estimation/train_crop_comparison.py": "dc7982ccf9a2a38cb3e28e0792b9d17c70552a3dd5248c7789e33149577c3c26",
+    "B_nutrition_estimation/train_input_comparison.py": "b23b046edf2a7c1c0308a5c5745f14815f51f8ad17ddc0dda655e49f22272d75",
+    "B_nutrition_estimation/compare_input_conditions.py": "4a3218579eb85ce1a128dd7716a7096a7374286b132d865b198d27a8d1ad13a5",
+    "src/evaluate.py": "1949ce6cf1955abd62d123c9551c4f4af64252d15ddebd3519140deaaae66a80",
+    "tests/test_b8_gated_residual.py": "2326004d2bfe521775c4d15331f73bfb027397095fafec5ef8c40149b5f37171"
+  },
+  "protocol_sha256": "3907fddb159d840705fc9e366dae7247f1014c624a7b2a50941f600ccff33605",
+  "baseline_runtime_difference": "B4 historical Colab; B8 server CPU/Python/PyTorch/thread settings differ.",
+  "final_test_accessed": false
+}

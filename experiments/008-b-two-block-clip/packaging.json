@@ -1,0 +1,36 @@
+{
+  "condition": "B6",
+  "base_main_commit": "94e6ba091545208d17358ef61220b5f0b40dc1cd",
+  "execution_commit": "b45165e6824513989a65cad6edab3deb210ff9fc",
+  "scope": "Record-only integration. No rerun; no model/data/split/product changes; no GitHub publication.",
+  "numeric_outputs": "Copied byte-for-byte; original execution environment/source SHA are retained.",
+  "code": "Verbatim executed files in code/; their original repository-relative layout is restored by the shared workspace preparer.",
+  "protocol": "Original frozen protocol copied unchanged. It describes the historical run, not this packaging commit.",
+  "raw_artifact_manifest": "Preserved as historical evidence; its old relative paths are not the new package layout.",
+  "source_files": {
+    "B_nutrition_estimation/train_two_block_clip.py": {
+      "package_path": "experiments/008-b-two-block-clip/code/B_nutrition_estimation/train_two_block_clip.py",
+      "sha256": "48a0e644caa34e02798e9f0d4f5a0c51ddb977d97ce3448b6700002ec139f6c9"
+    },
+    "B_nutrition_estimation/compare_two_block_clip.py": {
+      "package_path": "experiments/008-b-two-block-clip/code/B_nutrition_estimation/compare_two_block_clip.py",
+      "sha256": "4c76369a77871c71fac537be1d7ea04a393a1cef996ca52e6841a72cb548d649"
+    },
+    "B_nutrition_estimation/verify_b6_inputs.py": {
+      "package_path": "experiments/008-b-two-block-clip/code/B_nutrition_estimation/verify_b6_inputs.py",
+      "sha256": "edec524347021a43ef10c9179f484776114db9eb88d0ab2b24315000fa2708bd"
+    },
+    "B_nutrition_estimation/run_b6_pipeline.py": {
+      "package_path": "experiments/008-b-two-block-clip/code/B_nutrition_estimation/run_b6_pipeline.py",
+      "sha256": "78d56f672ff58f2efea71e7a624ce92a5168749b1b5ae5752131f17699ac842a"
+    },
+    "B_nutrition_estimation/prepare_b6_inputs.py": {
+      "package_path": "experiments/008-b-two-block-clip/code/B_nutrition_estimation/prepare_b6_inputs.py",
+      "sha256": "23e51c137c16877903b752cbbde2fd4e4b9ea96890a31b92b4f2fe35bcdbd2f7"
+    },
+    "tests/test_b6_two_block_clip.py": {
+      "package_path": "experiments/008-b-two-block-clip/code/tests/test_b6_two_block_clip.py",
+      "sha256": "6fd88fe8138416f3afcf362078fd3712453a0c4b0c71be75a57a95de2da67491"
+    }
+  }
+}

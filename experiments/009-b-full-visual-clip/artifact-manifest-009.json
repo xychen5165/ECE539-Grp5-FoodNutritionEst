@@ -1,0 +1,31 @@
+{
+  "condition": "B7",
+  "execution_commit": "e0098733923487259c8f9e5b0b0b727a88660318",
+  "storage": "User-designated cs539 server; obtain approved access from the project owner.",
+  "checkpoints": "Original external checkpoint hashes/paths are preserved in checks/original-artifact-manifest.json.",
+  "features_sha256": {
+    "original": "307f2e7cdad43bb635d88e1e0e49b237631e76d0ff32d16fdf8a1098e2aabaa2",
+    "crop": "3e7d4a418445c3914f29fd2eb4b13115fc124b94f8c6ebebb26460e748ea55fd"
+  },
+  "raw_manifest_sha256": "4fc306f3f14590224406f948aaf81094fd98098ac1139a9ca61c967f702857df",
+  "raw_images_features_models_in_git": false,
+  "checkpoint_records": {
+    "results/B7/checkpoints/seed0.pt": {
+      "sha256": "7a304ae40bafdc1853abc151d11823e93db69de3d1fb3c0ebcd05864527e5c67",
+      "bytes": 351711783,
+      "location": "/home/yuyf/cs539/b7-full-visual-clip-20261128/run-001/results/B7/checkpoints/seed0.pt"
+    },
+    "results/B7/checkpoints/seed1.pt": {
+      "sha256": "b8e2e504b396439c69595c72079e5963c1174d3cfa3bee2bc64305efa03d06bb",
+      "bytes": 351711783,
+      "location": "/home/yuyf/cs539/b7-full-visual-clip-20261128/run-001/results/B7/checkpoints/seed1.pt"
+    },
+    "results/B7/checkpoints/seed2.pt": {
+      "sha256": "f9f91f5ef8eaea1090c4231d6e85cc444d08e02c73905ca7889c81c225383498",
+      "bytes": 351711783,
+      "location": "/home/yuyf/cs539/b7-full-visual-clip-20261128/run-001/results/B7/checkpoints/seed2.pt"
+    }
+  },
+  "server_run_root": "/home/yuyf/cs539/b7-full-visual-clip-20261128/run-001",
+  "approved_input_root": "/home/yuyf/cs539/b6-inputs"
+}

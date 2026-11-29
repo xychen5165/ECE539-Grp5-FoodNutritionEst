@@ -1,0 +1,43 @@
+{
+  "git_head": "04527bf045084a57019d4e61cc6b29377cd6d5d0",
+  "git_status": "",
+  "git_remotes": "",
+  "python": "3.9.25",
+  "platform": "Linux-5.14.0-687.15.1.el9_8.x86_64-x86_64-with-glibc2.34",
+  "cpu_count": 128,
+  "device": "cpu",
+  "threads": 1,
+  "precision": "float32",
+  "dependencies": {
+    "torch": "2.8.0+cu128",
+    "numpy": "2.0.2"
+  },
+  "source_sha256": {
+    "B_nutrition_estimation/train_log_huber.py": "7ed18a3c1b4c480bd435338c954dd9dbd75d06fa1449d2daa9cc6032d0d08bc3",
+    "B_nutrition_estimation/train_energy_consistency.py": "93baa75cd498276b27f3c1bcb67ca60e9392719b1ca32f6230b8cbf04f5c85d8",
+    "B_nutrition_estimation/run_log_condition.py": "a70a5b9fb180b1fabbb4efad039c17c3e4c780461573d8621603ff7d6b8de2ed",
+    "B_nutrition_estimation/compare_log_conditions.py": "ad85ead7f248dad8e2d6e9612c3286f81319326adb261d27c63facd853f009ca",
+    "B_nutrition_estimation/verify_log_condition.py": "4676b5e92a3ede7ba44e4f7a24a5a461944cbc1f14c07f7e7a5dffc93964ce54",
+    "B_nutrition_estimation/train_gated_residual.py": "d9312b83714bca7ebf95d177e19d8b950cf80e98781d24f0a9a632e8f3b4c0fd",
+    "B_nutrition_estimation/train_input_comparison.py": "b23b046edf2a7c1c0308a5c5745f14815f51f8ad17ddc0dda655e49f22272d75",
+    "B_nutrition_estimation/compare_input_conditions.py": "4a3218579eb85ce1a128dd7716a7096a7374286b132d865b198d27a8d1ad13a5",
+    "B_nutrition_estimation/compare_full_visual_clip.py": "e42eecbb9e19b32b6000c66f25eab920208a1d3ad669c297a1bd3ab81726420f",
+    "B_nutrition_estimation/verify_b6_inputs.py": "edec524347021a43ef10c9179f484776114db9eb88d0ab2b24315000fa2708bd",
+    "src/evaluate.py": "1949ce6cf1955abd62d123c9551c4f4af64252d15ddebd3519140deaaae66a80",
+    "tests/test_b9_b10_targets_losses.py": "fbc64980f89c505fb460bdb94f940e9cd782ef69bf2abc4e150a342a69c15e75"
+  },
+  "protocol_sha256": "df9223753a50b786af806bb4d155f4b5eaeda3184138c6ce0d4c08f4c4306e03",
+  "baseline_runtime_difference": "Primary adjacent baseline uses the same server runtime; historical B4 differs.",
+  "primary_baseline": {
+    "condition": "B8",
+    "code_commit": "7d594d3193c0a976133df47baf6cdc42c2199768",
+    "sha256": {
+      "training_log.csv": "8a28fbbfb29863d23c5677a2278b28aed01228c1ac68939f8b655a26ddfacc70",
+      "dev_predictions_seed0.csv": "e04d4d19d0c73fd8a371bb53c5ce242d087e039f25acc4f887f028565493b8fe",
+      "dev_predictions_seed1.csv": "e2159c6e43ca338e992f188320a2894a3328fa3249c458abb1217e579297d267",
+      "dev_predictions_seed2.csv": "74285c7d249701a81a6967d2c9130a6ef6a5f27fc6aeb397693d3f5c603331a4",
+      "metrics.json": "e5909f890582930580ef388e1fed879a733008b48d17d7fbca46d4a20e747a96"
+    }
+  },
+  "final_test_accessed": false
+}

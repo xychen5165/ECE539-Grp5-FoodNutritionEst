@@ -1,0 +1,13 @@
+{
+  "condition": "B10",
+  "stage": "B10_finished",
+  "git_head": "04527bf045084a57019d4e61cc6b29377cd6d5d0",
+  "start_unix": 1795926685.147873,
+  "measured_training_started": true,
+  "scope": "B10 only inside authorized B9/B10 sequence; no GitHub pull/fetch/push",
+  "final_test_accessed": false,
+  "condition_complete": true,
+  "publication_waits_for_user": true,
+  "source_unchanged": true,
+  "elapsed_seconds": 27.086243629455566
+}

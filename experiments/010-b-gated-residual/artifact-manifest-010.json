@@ -1,0 +1,31 @@
+{
+  "condition": "B8",
+  "execution_commit": "7d594d3193c0a976133df47baf6cdc42c2199768",
+  "storage": "User-designated cs539 server; obtain approved access from the project owner.",
+  "checkpoints": "Original external checkpoint hashes/paths are preserved in checks/original-artifact-manifest.json.",
+  "features_sha256": {
+    "original": "307f2e7cdad43bb635d88e1e0e49b237631e76d0ff32d16fdf8a1098e2aabaa2",
+    "crop": "3e7d4a418445c3914f29fd2eb4b13115fc124b94f8c6ebebb26460e748ea55fd"
+  },
+  "raw_manifest_sha256": "b7ebda0656b83240427da3a9e36cbe4de250b9de9ab566efe39459b84df0ae58",
+  "raw_images_features_models_in_git": false,
+  "checkpoint_records": {
+    "results/B8/checkpoints/seed0.pt": {
+      "sha256": "737930bb154dd470f9fa8b171caaa101c8859b01e07682461999011bfa35ae60",
+      "bytes": 311190,
+      "server_path": "/home/yuyf/cs539/b8-gated-residual-20261128/run-001/results/B8/checkpoints/seed0.pt"
+    },
+    "results/B8/checkpoints/seed1.pt": {
+      "sha256": "de82a586b970ff9b8246de98201f76e7715afcc04fd399c6917ea92d73363c99",
+      "bytes": 311190,
+      "server_path": "/home/yuyf/cs539/b8-gated-residual-20261128/run-001/results/B8/checkpoints/seed1.pt"
+    },
+    "results/B8/checkpoints/seed2.pt": {
+      "sha256": "22db552b38fb8b758faaffe98d5e7f24e196f9da0deaa78fc8f54b1a4651ef02",
+      "bytes": 311190,
+      "server_path": "/home/yuyf/cs539/b8-gated-residual-20261128/run-001/results/B8/checkpoints/seed2.pt"
+    }
+  },
+  "server_run_root": "/home/yuyf/cs539/b8-gated-residual-20261128/run-001",
+  "approved_input_root": "/home/yuyf/cs539/b6-inputs"
+}

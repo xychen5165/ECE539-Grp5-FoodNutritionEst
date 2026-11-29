@@ -1,0 +1,32 @@
+{
+  "condition": "B8",
+  "base_main_commit": "94e6ba091545208d17358ef61220b5f0b40dc1cd",
+  "execution_commit": "7d594d3193c0a976133df47baf6cdc42c2199768",
+  "scope": "Record-only integration. No rerun; no model/data/split/product changes; no GitHub publication.",
+  "numeric_outputs": "Copied byte-for-byte; original execution environment/source SHA are retained.",
+  "code": "Verbatim executed files in code/; their original repository-relative layout is restored by the shared workspace preparer.",
+  "protocol": "Original frozen protocol copied unchanged. It describes the historical run, not this packaging commit.",
+  "raw_artifact_manifest": "Preserved as historical evidence; its old relative paths are not the new package layout.",
+  "source_files": {
+    "B_nutrition_estimation/train_gated_residual.py": {
+      "package_path": "experiments/010-b-gated-residual/code/B_nutrition_estimation/train_gated_residual.py",
+      "sha256": "d9312b83714bca7ebf95d177e19d8b950cf80e98781d24f0a9a632e8f3b4c0fd"
+    },
+    "B_nutrition_estimation/compare_gated_residual.py": {
+      "package_path": "experiments/010-b-gated-residual/code/B_nutrition_estimation/compare_gated_residual.py",
+      "sha256": "681ba77fedd97ffb0bf5a83570ca900438345fb9c6e4c23efa3186a6b28e844f"
+    },
+    "B_nutrition_estimation/verify_gated_residual_results.py": {
+      "package_path": "experiments/010-b-gated-residual/code/B_nutrition_estimation/verify_gated_residual_results.py",
+      "sha256": "fb9b992cea4aeec8a224c7b338618138abd895093b2075b769f9dab316eb693b"
+    },
+    "B_nutrition_estimation/run_b8_pipeline.py": {
+      "package_path": "experiments/010-b-gated-residual/code/B_nutrition_estimation/run_b8_pipeline.py",
+      "sha256": "e179adb21de62826222644c7a8898f8f7291471963c1b910aaa8191f3217268d"
+    },
+    "tests/test_b8_gated_residual.py": {
+      "package_path": "experiments/010-b-gated-residual/code/tests/test_b8_gated_residual.py",
+      "sha256": "2326004d2bfe521775c4d15331f73bfb027397095fafec5ef8c40149b5f37171"
+    }
+  }
+}

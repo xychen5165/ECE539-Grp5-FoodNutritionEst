@@ -1,0 +1,130 @@
+{
+  "CONTRIBUTING_REVIEW.md": {
+    "sha256": "889f18c9853e4effcf3522c93c2689c6c128ac701df21eaaa72abbb02c607caa",
+    "bytes": 896
+  },
+  "README.md": {
+    "sha256": "9501c9265b61a28912ecc37f96e3186f57289b14c4d04a0f1e788e68ca36e1ba",
+    "bytes": 5345
+  },
+  "RUN.md": {
+    "sha256": "3ca2554633b5c748b4dadceb116218fbeaefc876610e4ded4b4fe1a8eceb5788",
+    "bytes": 2991
+  },
+  "artifact-manifest-012.json": {
+    "sha256": "89ad1943ebd5aebb8fc1401dec530b60b441476e3a53ad7e671399f3bdb17942",
+    "bytes": 1594
+  },
+  "checks/data-preflight.json": {
+    "sha256": "d956777c74dacc44b54dab9fa511c3e91a381db85737b38b2514a076f1fc49a1",
+    "bytes": 564
+  },
+  "checks/logs/compare.log": {
+    "sha256": "5fea17d8e6af81ab974b6f5fef30934d4836fb03f93f031111a7148c429e104d",
+    "bytes": 5657
+  },
+  "checks/logs/compile.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "checks/logs/smoke.log": {
+    "sha256": "7c1ff4fcc5e715bf58c02c95894d255c418ee1730c47f1fc2153cc6e394014a6",
+    "bytes": 31
+  },
+  "checks/logs/train.log": {
+    "sha256": "2c0aab9dd516fca90a84e27196ac73a2ca714cbbd98ad4acd4ab143fb8837c2c",
+    "bytes": 2943
+  },
+  "checks/logs/unit_tests.log": {
+    "sha256": "da80d4ae646885abb4f81991b16f667be3bae15754899b05420724cafd223fcf",
+    "bytes": 2619
+  },
+  "checks/logs/verify.log": {
+    "sha256": "aad2ad0f03dbee42e97d788f6b0fef53ee3416ad681c72e205c2fd65bc2765fe",
+    "bytes": 1644
+  },
+  "checks/logs/whitespace.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "checks/original-artifact-manifest.json": {
+    "sha256": "4ce51c78cfa952d41312e07e31a6231a680cc5699c61bb52cc4beec4e96f33d3",
+    "bytes": 771
+  },
+  "checks/original-run-record.txt": {
+    "sha256": "cde577c85450719f42d74bf1c907a195d7b5a9ce6447898cfef98736046961a5",
+    "bytes": 3843
+  },
+  "checks/reporting-environment.json": {
+    "sha256": "e02f52693823c9a7c2940d23dc4439490223d485997f24c28f7777975e42dea7",
+    "bytes": 225
+  },
+  "checks/status.json": {
+    "sha256": "d58d275721648a4386f2b62ee6c01c09c158c813fff971c5ebda6b725829ab97",
+    "bytes": 435
+  },
+  "checks/verification.json": {
+    "sha256": "aad2ad0f03dbee42e97d788f6b0fef53ee3416ad681c72e205c2fd65bc2765fe",
+    "bytes": 1644
+  },
+  "code/B_nutrition_estimation/train_energy_consistency.py": {
+    "sha256": "93baa75cd498276b27f3c1bcb67ca60e9392719b1ca32f6230b8cbf04f5c85d8",
+    "bytes": 270
+  },
+  "code/README.md": {
+    "sha256": "c82e023a25c024320783e553307c5b342fee16dd3cfcedf6bc5c9d778fea4e0f",
+    "bytes": 1196
+  },
+  "code/plot_curves.py": {
+    "sha256": "470c3befc66fa8ebd988ec3dcf803f108bbdb0cc2dabbb853f4ae09eee149990",
+    "bytes": 2682
+  },
+  "comparison-012.json": {
+    "sha256": "5fea17d8e6af81ab974b6f5fef30934d4836fb03f93f031111a7148c429e104d",
+    "bytes": 5657
+  },
+  "environment-012.json": {
+    "sha256": "f86ffbf3055788bbe231d1576303b8d068529251bc41d5b468f12a10b38235f1",
+    "bytes": 2669
+  },
+  "learning_curves.png": {
+    "sha256": "36fc94b2b26f936e89810cd30a1a069b66605b6655b329d52c09552a39006468",
+    "bytes": 209629
+  },
+  "packaging.json": {
+    "sha256": "fb1dd63d312739e2aac3e8a0bf48bf0120f5a6d8b277cc5637ea3be89ab7cb8a",
+    "bytes": 1034
+  },
+  "protocol.json": {
+    "sha256": "1b13eab9e7d081db0b2b82278f9f365d3f2e8fe89947707c4124c330f5c4828f",
+    "bytes": 4861
+  },
+  "requirements.txt": {
+    "sha256": "e61447f919ef5093ad4dfc68a94e9046db1c1fda4d474c3c75b9b56803c5d910",
+    "bytes": 44
+  },
+  "results/B10/dev_predictions_seed0.csv": {
+    "sha256": "644028c360ae1428e308d88d2f4dad67320ca8c8aedde3f5bf8c260de28bc8a3",
+    "bytes": 51551
+  },
+  "results/B10/dev_predictions_seed1.csv": {
+    "sha256": "acd8e46ae5516ee9ac1ac689b32a6027a6f0746edc48e581fe046661e9acb248",
+    "bytes": 51541
+  },
+  "results/B10/dev_predictions_seed2.csv": {
+    "sha256": "822c091430f46249409788076726f06fb3c2c53b19460efa94459611cb616e4c",
+    "bytes": 51550
+  },
+  "results/B10/metrics.json": {
+    "sha256": "486a21ffd34c8df1a5a4b0c2ac959380a7a9aa21d91646dc52f29ed1f16a1b9f",
+    "bytes": 23434
+  },
+  "results/B10/training_log.csv": {
+    "sha256": "d5f36a3dca6ebe8225fb4aea427d14c63521e0641a783cddae565468a44a5978",
+    "bytes": 4615
+  },
+  "run-records/B10.md": {
+    "sha256": "ca14e305748680eb447c5ffa32b087f0a63e1aaa0222a945971380fe8080fd51",
+    "bytes": 2415
+  }
+}
