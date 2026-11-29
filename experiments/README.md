@@ -51,11 +51,11 @@ are historical provenance, not new runs under this packaging commit. Metrics,
 predictions, logs and frozen protocol/environment JSON are copied unchanged.
 
 All five conditions are development evidence. No new training or final-test access
-occurred during packaging. Branch publication was explicitly authorized by the owner. PR/merge and teammate
-review remain separate and pending; preparing records never triggers automatic GitHub synchronization.
+occurred during packaging. Branch publication was explicitly authorized by the owner. The author subsequently requested main integration on November 29, 2026. Independent teammate
+review has not been recorded; no approval is claimed. Preparing records does not trigger automatic GitHub synchronization.
 
 ## B11/B12 and diagnostic record package (013-015)
 
-See [RESULTS_SUMMARY.md](RESULTS_SUMMARY.md) for the best computed predictor, best single-model method by three-run mean and lowest individual run, with their distinct limits. The [supplementary development log](DEVELOPMENT_LOG.md) retains positive and negative attempts. Owner-authorized publication continues on yifei/ab-combined-experiments; no main merge, product-code change, split change or automatic PR/review action. Historical no-publication flags describe execution time.
+See [RESULTS_SUMMARY.md](RESULTS_SUMMARY.md) for the best computed predictor, best single-model method by three-run mean and lowest individual run, with their distinct limits. The [supplementary development log](DEVELOPMENT_LOG.md) retains positive and negative attempts. The author requested main integration on November 29, 2026; the verified experiment records were fast-forward merged from yifei/ab-combined-experiments at 5cec389. No product-code or split change, automatic PR/review action, or independent teammate approval is claimed. Historical no-publication flags describe execution time.
 
-The 013 helper restores an external source overlay and its verifier numerically checks B11/B12, mean predictions and diagnostics without training or final test. The original 008 helper/001-012 records remain unchanged and can be checked independently. Large artifacts and RGB/mask pixels remain external. Teammate review is pending before merge.
+The 013 helper restores an external source overlay and its verifier numerically checks B11/B12, mean predictions and diagnostics without training or final test. The original 008 helper/001-012 records remain unchanged and can be checked independently. Large artifacts and RGB/mask pixels remain external. Independent teammate review has not been recorded. Individual record-package review notes retain their pre-integration status; this index records the subsequent author-requested main integration.

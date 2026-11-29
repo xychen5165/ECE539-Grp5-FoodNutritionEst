@@ -43,7 +43,7 @@ The headline metric is mean(MAE_energy / train_mean_energy, MAE_protein / train_
 - D1 neighboring-food sensitivity: true 96 g; original B11 predicts 230 g; selected neighbor-strip occlusion in both inputs gives 131-143 g, while equal-area sham gives 194-201 g. One manually chosen dev case is not an automated method or a dataset-wide score.
 - True-mass oracle 0.2388 is diagnostic and uses the answer; never report it as deployable performance.
 
-All settings, negative outcomes, checkpoint selection and post-hoc diagnostics are retained. Repeated dev use means independent final evaluation is still required under the team protocol. Shared A/B/C/D product code and splits are unchanged, and teammate review is pending before merge.
+All settings, negative outcomes, checkpoint selection and post-hoc diagnostics are retained. Repeated dev use means independent final evaluation is still required under the team protocol. Shared A/B/C/D product code and splits are unchanged. The author requested main integration on November 29, 2026; verified records were fast-forward merged at 5cec389. Independent teammate review has not been recorded, and no approval is claimed.
 
 ## Evidence and reproduction
 
