@@ -27,6 +27,7 @@ The evaluation plan includes a training-set median baseline, an original-versus-
 | [013-b-clip-vitb16](013-b-clip-vitb16/README.md) | Completed; record package | B11 0.2778 +/- 0.0002; post-hoc three-model mean predictions 0.2687387 |
 | [014-b-mass-density](014-b-mass-density/README.md) | Completed; record package | B12 0.2790 +/- 0.0045; no reliable improvement over B11 |
 | [015-b-dev-error-analysis](015-b-dev-error-analysis/README.md) | Completed diagnostics | Error concentration, annotated crop-retention checks and one-case neighboring-food controls; no new model performance claim |
+| [017-b13-composition](017-b13-composition/README.md) | Completed; record package | B13 0.2819 +/- 0.0023; B11 0.2778 +/- 0.0002; all paired intervals include zero |
 | [Part A method comparison](../A_food_segmentation/method_comparison/README.md) | Completed on development | Five template-based run records; selected no-prompt fine-tuned decoder reached 0.9717 mean IoU |
 
 Record-format and evidence compliance for entries 001-007 and Part A is reviewed in
@@ -59,3 +60,9 @@ review has not been recorded; no approval is claimed. Preparing records does not
 See [RESULTS_SUMMARY.md](RESULTS_SUMMARY.md) for the best computed predictor, best single-model method by three-run mean and lowest individual run, with their distinct limits. The [supplementary development log](DEVELOPMENT_LOG.md) retains positive and negative attempts. The author requested main integration on November 29, 2026; the verified experiment records were fast-forward merged from yifei/ab-combined-experiments at 5cec389. No product-code or split change, automatic PR/review action, or independent teammate approval is claimed. Historical no-publication flags describe execution time.
 
 The 013 helper restores an external source overlay and its verifier numerically checks B11/B12, mean predictions and diagnostics without training or final test. The original 008 helper/001-012 records remain unchanged and can be checked independently. Large artifacts and RGB/mask pixels remain external. Independent teammate review has not been recorded. Individual record-package review notes retain their pre-integration status; this index records the subsequent author-requested main integration.
+
+## B13 composition record package (017)
+
+Added at the owner's request on November 30, 2026, from `b13-results` commit `5a9c9743edb3694879455c1f7478bafaacaed3a6`. Only B13 and the three experiment-level index/summary/log documents are integrated; unrelated 016 results and source-branch reorganizations are not imported. The unchanged comparison dependency is archived under 017/code, with restoration instructions in [017 RUN.md](017-b13-composition/RUN.md). Existing measured 001-015 records, product code and split files remain unchanged.
+
+B13 does not establish improvement over B11. Original results and execution notes retain their measured bytes and pre-integration status. No new training, final-test access or independent teammate approval is claimed for this integration.

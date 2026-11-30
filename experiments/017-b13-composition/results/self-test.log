@@ -1,0 +1,11 @@
+{
+  "self_test": "passed",
+  "n_ingredients": 191,
+  "train_dishes": 2135,
+  "dev_dishes": 538,
+  "label_reproduction_error": 0.00094,
+  "loss_first_last": [
+    1.2493,
+    0.0477
+  ]
+}

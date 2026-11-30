@@ -1,6 +1,6 @@
 # Experiment results summary
 
-Owner: YifeiDorthy. Updated November 29, 2026. All figures below are development results; final-test images and labels have not been evaluated.
+Owner: YifeiDorthy. Updated November 30, 2026. All figures below are development results; final-test images and labels have not been evaluated.
 
 ## What is best now?
 
@@ -23,6 +23,7 @@ Owner: YifeiDorthy. Updated November 29, 2026. All figures below are development
 | [B10](012-b-energy-consistency/README.md) | Energy consistency penalty | 0.3428 +/- 0.0025 |
 | [B11](013-b-clip-vitb16/README.md) | Official ViT-B/16 encoder package | 0.2778 +/- 0.0002 |
 | [B12](014-b-mass-density/README.md) | Predicted mass x nutrient density + auxiliary loss | 0.2790 +/- 0.0045 |
+| [B13](017-b13-composition/README.md) | Predicted mass x ingredient shares and training-only nutrient table | 0.2819 +/- 0.0023 |
 
 These conditions share the canonical 2,135 train / 538 dev split (182 inferred dev groups). Historical Colab/server runtime and encoder feature-extraction differences are disclosed in individual records. This table alone is not an isolated attribution of every difference. Earlier baseline/input studies remain in the [experiment index](README.md).
 
@@ -38,6 +39,7 @@ The headline metric is mean(MAE_energy / train_mean_energy, MAE_protein / train_
 
 - B11 versus B6: about 7.25% relative mean-score reduction; all three paired group-bootstrap intervals favor B11. Encoder/weights package comparison, not patch size alone.
 - B12 versus B11: 0.2790 versus 0.2778; all three primary paired intervals contain zero. Per-gram density errors decreased, but whole-dish nutrition did not improve. This tests this fixed version/budget, not the impossibility of mass-density methods.
+- B13 versus B11: 0.2819 versus 0.2778; all three paired intervals contain zero. Ingredient-composition supervision did not establish improvement at this fixed budget. [Results and intervals](017-b13-composition/results/RUN_NOTES.md).
 - Worst 54/538 B11 dishes contribute 33.5% of total error. Keep all dev samples; deleting difficult cases is not a model improvement.
 - Current crop bboxes retain all annotated food pixels on 103 annotated dev images; this does not prove all mask contours or backgrounds are correct. Only 45 archived mask versions exactly match handoff hashes.
 - D1 neighboring-food sensitivity: true 96 g; original B11 predicts 230 g; selected neighbor-strip occlusion in both inputs gives 131-143 g, while equal-area sham gives 194-201 g. One manually chosen dev case is not an automated method or a dataset-wide score.
@@ -50,3 +52,5 @@ All settings, negative outcomes, checkpoint selection and post-hoc diagnostics a
 [B11](013-b-clip-vitb16/README.md) · [B11 ensemble](013-b-clip-vitb16/run-records/B11-ensemble.md) · [B12](014-b-mass-density/README.md) · [Error/neighbor diagnostics](015-b-dev-error-analysis/README.md) · [CPU-only record verification](013-b-clip-vitb16/RUN.md) · [Supplementary development log](DEVELOPMENT_LOG.md).
 
 Large weights, raw RGB/crops, edited images, masks and feature arrays remain in the approved external server storage; hashes and access instructions are in each artifact manifest. This owner-authorized publication contains records and code only; no new training or final-test evaluation occurred during packaging.
+
+B13 was subsequently integrated at the owner's request on November 30, 2026. Its completed training used the same canonical train/dev split and fixed B11 budget. [B13 run record](017-b13-composition/RUN.md). The best-method and ensemble conclusions above are unchanged.

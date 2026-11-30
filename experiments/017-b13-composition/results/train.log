@@ -1,0 +1,121 @@
+Protected earlier files: 532
+B13 self-test starting
++ /home/yuyf/cs539/b6-env/bin/python -u -B B_nutrition_estimation/train_b13_composition.py --self-test --metadata /home/yuyf/cs539/b13-composition-20261130/incoming/dish_metadata_cafe1.csv
++ tee /home/yuyf/cs539/b13-composition-20261130/run/self-test.log
+{
+  "self_test": "passed",
+  "n_ingredients": 191,
+  "train_dishes": 2135,
+  "dev_dishes": 538,
+  "label_reproduction_error": 0.00094,
+  "loss_first_last": [
+    1.2493,
+    0.0477
+  ]
+}
++ set +x
++ /home/yuyf/cs539/b6-env/bin/python -u -B B_nutrition_estimation/train_b13_composition.py --image-root /home/yuyf/cs539/b6-inputs --artifact-root /home/yuyf/cs539/b11-clip-vitb16-20261129/features --clip-cache /home/yuyf/cs539/b11-clip-vitb16-20261129/clip-cache --reference-clip-cache /home/yuyf/cs539/b6-clip-cache --metadata /home/yuyf/cs539/b13-composition-20261130/incoming/dish_metadata_cafe1.csv --batch-size 8 --accumulation-steps 4 --head-lr 0.001 --clip-lr 0.00001 --weight-decay 0.001 --workers 2 --ingredient-weight 0.1 --output-root /home/yuyf/cs539/b13-composition-20261130/run/smoke --epochs 1 --warmup-epochs 0 --seeds 0
+/home/yuyf/heart-vit-env/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+B13 seed 0 epoch 1/1: 0.3710
++ set +x
+Smoke validation passed; full training starting
++ /home/yuyf/cs539/b6-env/bin/python -u -B B_nutrition_estimation/train_b13_composition.py --image-root /home/yuyf/cs539/b6-inputs --artifact-root /home/yuyf/cs539/b11-clip-vitb16-20261129/features --clip-cache /home/yuyf/cs539/b11-clip-vitb16-20261129/clip-cache --reference-clip-cache /home/yuyf/cs539/b6-clip-cache --metadata /home/yuyf/cs539/b13-composition-20261130/incoming/dish_metadata_cafe1.csv --batch-size 8 --accumulation-steps 4 --head-lr 0.001 --clip-lr 0.00001 --weight-decay 0.001 --workers 2 --ingredient-weight 0.1 --output-root /home/yuyf/cs539/b13-composition-20261130/run/results --epochs 30 --warmup-epochs 3 --seeds 0 1 2
+/home/yuyf/heart-vit-env/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+B13 seed 0 epoch 1/30: 0.3823
+B13 seed 0 epoch 2/30: 0.3477
+B13 seed 0 epoch 3/30: 0.3319
+B13 seed 0 epoch 4/30: 0.3135
+B13 seed 0 epoch 5/30: 0.3086
+B13 seed 0 epoch 6/30: 0.3113
+B13 seed 0 epoch 7/30: 0.3141
+B13 seed 0 epoch 8/30: 0.3262
+B13 seed 0 epoch 9/30: 0.2991
+B13 seed 0 epoch 10/30: 0.3183
+B13 seed 0 epoch 11/30: 0.2922
+B13 seed 0 epoch 12/30: 0.2902
+B13 seed 0 epoch 13/30: 0.2929
+B13 seed 0 epoch 14/30: 0.2971
+B13 seed 0 epoch 15/30: 0.3646
+B13 seed 0 epoch 16/30: 0.2901
+B13 seed 0 epoch 17/30: 0.2973
+B13 seed 0 epoch 18/30: 0.2956
+B13 seed 0 epoch 19/30: 0.2914
+B13 seed 0 epoch 20/30: 0.3069
+B13 seed 0 epoch 21/30: 0.2874
+B13 seed 0 epoch 22/30: 0.2829
+B13 seed 0 epoch 23/30: 0.2878
+B13 seed 0 epoch 24/30: 0.3082
+B13 seed 0 epoch 25/30: 0.2885
+B13 seed 0 epoch 26/30: 0.2803
+B13 seed 0 epoch 27/30: 0.2919
+B13 seed 0 epoch 28/30: 0.2874
+B13 seed 0 epoch 29/30: 0.2984
+B13 seed 0 epoch 30/30: 0.3145
+B13 seed 1 epoch 1/30: 0.3684
+B13 seed 1 epoch 2/30: 0.3441
+B13 seed 1 epoch 3/30: 0.3337
+B13 seed 1 epoch 4/30: 0.3352
+B13 seed 1 epoch 5/30: 0.3318
+B13 seed 1 epoch 6/30: 0.3103
+B13 seed 1 epoch 7/30: 0.3160
+B13 seed 1 epoch 8/30: 0.3176
+B13 seed 1 epoch 9/30: 0.3021
+B13 seed 1 epoch 10/30: 0.3145
+B13 seed 1 epoch 11/30: 0.2952
+B13 seed 1 epoch 12/30: 0.3016
+B13 seed 1 epoch 13/30: 0.2888
+B13 seed 1 epoch 14/30: 0.2977
+B13 seed 1 epoch 15/30: 0.3021
+B13 seed 1 epoch 16/30: 0.2970
+B13 seed 1 epoch 17/30: 0.2935
+B13 seed 1 epoch 18/30: 0.3057
+B13 seed 1 epoch 19/30: 0.2966
+B13 seed 1 epoch 20/30: 0.2911
+B13 seed 1 epoch 21/30: 0.3087
+B13 seed 1 epoch 22/30: 0.2930
+B13 seed 1 epoch 23/30: 0.3010
+B13 seed 1 epoch 24/30: 0.2928
+B13 seed 1 epoch 25/30: 0.3017
+B13 seed 1 epoch 26/30: 0.2869
+B13 seed 1 epoch 27/30: 0.2862
+B13 seed 1 epoch 28/30: 0.2809
+B13 seed 1 epoch 29/30: 0.2857
+B13 seed 1 epoch 30/30: 0.2882
+B13 seed 2 epoch 1/30: 0.4080
+B13 seed 2 epoch 2/30: 0.3503
+B13 seed 2 epoch 3/30: 0.3171
+B13 seed 2 epoch 4/30: 0.3284
+B13 seed 2 epoch 5/30: 0.3311
+B13 seed 2 epoch 6/30: 0.3164
+B13 seed 2 epoch 7/30: 0.3052
+B13 seed 2 epoch 8/30: 0.3066
+B13 seed 2 epoch 9/30: 0.3034
+B13 seed 2 epoch 10/30: 0.3094
+B13 seed 2 epoch 11/30: 0.3005
+B13 seed 2 epoch 12/30: 0.3073
+B13 seed 2 epoch 13/30: 0.2913
+B13 seed 2 epoch 14/30: 0.2963
+B13 seed 2 epoch 15/30: 0.2893
+B13 seed 2 epoch 16/30: 0.2892
+B13 seed 2 epoch 17/30: 0.3000
+B13 seed 2 epoch 18/30: 0.3046
+B13 seed 2 epoch 19/30: 0.2877
+B13 seed 2 epoch 20/30: 0.2920
+B13 seed 2 epoch 21/30: 0.2889
+B13 seed 2 epoch 22/30: 0.3091
+B13 seed 2 epoch 23/30: 0.2992
+B13 seed 2 epoch 24/30: 0.2897
+B13 seed 2 epoch 25/30: 0.2942
+B13 seed 2 epoch 26/30: 0.2958
+B13 seed 2 epoch 27/30: 0.2848
+B13 seed 2 epoch 28/30: 0.2993
+B13 seed 2 epoch 29/30: 0.2845
+B13 seed 2 epoch 30/30: 0.2867
++ set +x
+{
+  "normalized_nutrient_mae_mean": 0.2819,
+  "normalized_nutrient_mae_std": 0.002271563338320101,
+  "seconds": 1636.9366757000098
+}
