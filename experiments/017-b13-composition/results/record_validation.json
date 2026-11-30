@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "same_dev_dishes_and_groups_and_labels_as_B11": true,
+  "same_feature_arrays_as_B11": true,
+  "three_seeds_and_90_epochs_verified": true,
+  "protocol_settings_verified": true,
+  "per_seed": {
+    "0": {
+      "recomputed_normalized_nutrient_mae": 0.28025763774498463,
+      "reported_normalized_nutrient_mae": 0.2803,
+      "best_epoch": 26
+    },
+    "1": {
+      "recomputed_normalized_nutrient_mae": 0.28088532606444977,
+      "reported_normalized_nutrient_mae": 0.2809,
+      "best_epoch": 28
+    },
+    "2": {
+      "recomputed_normalized_nutrient_mae": 0.2844506647339047,
+      "reported_normalized_nutrient_mae": 0.2845,
+      "best_epoch": 29
+    }
+  },
+  "mean": 0.2819,
+  "sample_sd": 0.002271563338320101
+}
