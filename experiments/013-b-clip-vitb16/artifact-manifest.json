@@ -1,0 +1,74 @@
+{
+  "server_root": "/home/yuyf/cs539/b11-clip-vitb16-20261129",
+  "access": "Obtain approved server/storage access from the project owner; no credentials are stored here.",
+  "historical_manifest": {
+    "checkpoints": {
+      "results/B11/checkpoints/seed0.pt": {
+        "sha256": "6146065b65ebcc68de35c036fef92d0669ba7f7b283cac3641300d8f28ed61d4",
+        "bytes": 58566041,
+        "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/results/B11/checkpoints/seed0.pt"
+      },
+      "results/B11/checkpoints/seed1.pt": {
+        "sha256": "45e28a9aa0814d95cd32db8abef2f86ec12a193858a8e5913cd1c66633f9cc09",
+        "bytes": 58566041,
+        "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/results/B11/checkpoints/seed1.pt"
+      },
+      "results/B11/checkpoints/seed2.pt": {
+        "sha256": "af48aa0714ad3df7af2e08fdb082e6bfbbbaab9cdbb8fc8647b6fd276d2d5d7c",
+        "bytes": 58566041,
+        "server_path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/results/B11/checkpoints/seed2.pt"
+      }
+    },
+    "official_vitb16": {
+      "path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/clip-cache/ViT-B-16.pt",
+      "sha256": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+      "bytes": 350837078
+    },
+    "reference_vitb32": {
+      "path": "/home/yuyf/cs539/b6-clip-cache/ViT-B-32.pt",
+      "sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+      "purpose": "Reconstruct fresh B6 initial head only"
+    },
+    "features": {
+      "status": "passed",
+      "model": "ViT-B-16",
+      "checkpoint_sha256": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+      "n_train": 2135,
+      "n_dev": 538,
+      "feature_shape_each": [
+        2673,
+        512
+      ],
+      "precision": "float32",
+      "normalize_embedding": false,
+      "all_views_reencoded": true,
+      "only_train_fits_normalization": true,
+      "final_test_accessed": false,
+      "features": {
+        "original": {
+          "sha256": "e1e4b05826056fca4751779bfc3f7c843090a1ad1f3a790c789dc4aec78af774",
+          "bytes": 5638086,
+          "mean_absolute_difference_from_B32": 0.4223910868167877,
+          "train_mean_sha256": "faa086b78ca3093d9ad732fd33c2251fe632989b3f614b56b2982c9063fb6373",
+          "train_std_sha256": "9285eb4db0018a6413e48c0fb0b80f8f5b3887e0a103191d4b11c899e0b753df"
+        },
+        "crop": {
+          "sha256": "881f933eff7b9e1af4dc98e5b2588293f874fd132d6aaa0d6e67d3ab4490bafd",
+          "bytes": 5638070,
+          "mean_absolute_difference_from_B32": 0.4280059039592743,
+          "train_mean_sha256": "a1eb8c5a7377aabde0b38ad1291a8905acd53d1468aef43905c99d45ab0934e3",
+          "train_std_sha256": "31d2415da8294ca342aa5a237c3b6e7089453231885de435293beb4349b537c8"
+        }
+      },
+      "seconds": 18.67025498498697
+    },
+    "input_root": "/home/yuyf/cs539/b6-inputs",
+    "final_test_accessed": false
+  },
+  "raw_data_weights_features_in_git": false,
+  "original_input_root": "/home/yuyf/cs539/b6-inputs",
+  "B16_cache": "/home/yuyf/cs539/b11-clip-vitb16-20261129/clip-cache",
+  "B16_feature_root": "/home/yuyf/cs539/b11-clip-vitb16-20261129/features",
+  "runtime": "/home/yuyf/cs539/b6-env",
+  "historical_relative_paths": "Relative entries in the original manifest resolve under server_root/run, not this record directory."
+}

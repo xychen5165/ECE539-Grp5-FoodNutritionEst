@@ -1,0 +1,108 @@
+{
+  "status": "planned_frozen_before_execution",
+  "implementation_commit": "Recorded in the clean server execution environment and protocol-frozen.json",
+  "date": "2026-11-28 America/Chicago",
+  "question": "Does full visual adaptation at a lower visual LR improve the selected B6 method?",
+  "data": {
+    "train_count": 2135,
+    "dev_count": 538,
+    "train_sha256": "0fe38b0f6ff50e7031dea091da19675a76adfba533e44e2bff3276cd9e5b9fbd",
+    "dev_sha256": "c6462b3444676502915de5606891b4fbe162e248e186c3df7d7bd4d7ee179a31",
+    "test_policy": "Do not read final-test images or labels"
+  },
+  "inputs": {
+    "views": [
+      "original RGB",
+      "experiment-006 predicted-mask bbox natural crop with 10% context"
+    ],
+    "preprocessing": "B4 deterministic CLIP validation preprocessing; no augmentation",
+    "frozen_feature_arrays": "used only to reproduce B4 train-only standardization statistics",
+    "sha256": {
+      "clip_original.npz": "307f2e7cdad43bb635d88e1e0e49b237631e76d0ff32d16fdf8a1098e2aabaa2",
+      "clip_crop.npz": "3e7d4a418445c3914f29fd2eb4b13115fc124b94f8c6ebebb26460e748ea55fd"
+    },
+    "handoff_metadata_sha256": {
+      "crop_metadata.json": "460f2960dbfc248790860098c29977bde7bcf1d64e9cc486e4d962844bb0aab1",
+      "downloads.json": "be582d554de639e493c29ab0faff5b3a7dcdee1ce6b49ead1c2f57857fd13787"
+    },
+    "recovery_policy": "Already-acquired metadata may restore crops from official public RGBs only when every RGB/crop file SHA256 exactly matches the handoff. This uses no browser, Drive credentials, SAM inference, human masks or test data."
+  },
+  "model": {
+    "name": "B7",
+    "encoder": "one shared OpenAI CLIP ViT-B/32 called for both views",
+    "trainable_visual": "Every parameter of model.visual after warmup",
+    "frozen_visual": "None after warmup; all frozen during the three head-only epochs",
+    "head": "original 512->64 ReLU; crop 512->64 ReLU; concatenate; dropout 0.5; 128->5 Softplus",
+    "frozen_text": "Entire unused text tower and logit scale; excluded from optimizer",
+    "expected_visual_parameters": 87849216,
+    "head_parameters": 66309
+  },
+  "training": {
+    "targets": [
+      "mass_g",
+      "energy_kcal",
+      "protein_g",
+      "carbohydrate_g",
+      "fat_g"
+    ],
+    "loss": "L1 over training-mean-scaled targets",
+    "optimizer": "AdamW",
+    "head_learning_rate": 0.001,
+    "clip_learning_rate": 1e-06,
+    "weight_decay": 0.001,
+    "epochs": 30,
+    "head_only_warmup_epochs": 3,
+    "physical_batch_size": 8,
+    "gradient_accumulation_steps": 4,
+    "effective_batch_size": 32,
+    "precision": "CUDA float16 autocast with gradient scaling",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "selection": "minimum development normalized nutrient MAE epoch independently per seed",
+    "initialization": "Fresh official pretrained CLIP for each seed, preserving the B6 initialization and 30-epoch budget; do not continue from a 30-epoch trained B6 checkpoint.",
+    "memory_policy": "One train-only batch with full backward and AdamW update. Batch 8/accumulation 4 if it fits; only CUDA OOM permits batch 4/accumulation 8. Freeze the decision before smoke/dev scoring."
+  },
+  "evaluation": {
+    "baseline": "Completed B6; secondary B4",
+    "primary": "mean energy/protein/carbohydrate/fat MAE divided by training means",
+    "comparison": "B7-B6",
+    "uncertainty": "1000 paired bootstrap draws of development plate groups, seed 0",
+    "primary_comparison": "B7-B6",
+    "secondary_comparison": "B7-B4"
+  },
+  "contributor": "YifeiDorthy",
+  "matched_source": {
+    "b6_execution_commit": "b45165e6824513989a65cad6edab3deb210ff9fc",
+    "intended_change": "Unfreeze the full visual tower instead of its last two blocks and lower visual LR to 1e-6 as the predeclared package. Head, inputs, loss, seeds and budget unchanged.",
+    "causal_limit": "Cannot attribute changes separately to visual depth and its prescribed LR change. Historical B4 runtime differs; B6 uses this server environment."
+  },
+  "execution": {
+    "target": "User-designated CUDA server, environment recorded separately",
+    "scope": "B7 only; stop before B8-B10. No GitHub pull, fetch, push or PR.",
+    "three_seed_requirement": [
+      0,
+      1,
+      2
+    ],
+    "data_requirement": "Verify all 2673 original/crop pairs against handoff checksums before measured training",
+    "failure_policy": "Preserve failed attempts separately; never silently drop dishes or report smoke runs as final results.",
+    "version_control": "Isolated server-only snapshot; protocol and implementation recorded as local commits with no remote configured. User explicitly overrides handoff GitHub synchronization requirements.",
+    "hardware": "Physical GPU 0, same server and environment as B6; three seeds run sequentially.",
+    "input_reuse": "Reuse existing verified b6-inputs, b6-clip-cache and b6-env; recheck hashes before measured training.",
+    "source_snapshot": "Copy only required code, canonical train/dev splits and B4 evidence from the existing clean server checkout; do not synchronize any GitHub remote."
+  },
+  "execution_record": "run-records/B7.md",
+  "base_snapshot_commit": "b45165e6824513989a65cad6edab3deb210ff9fc",
+  "gate": {
+    "minimum_mean_improvement_vs_B4": 0.005,
+    "minimum_seed_intervals_upper_below_zero": 2,
+    "qualifying_sources": [
+      "B5",
+      "B6"
+    ],
+    "source_selection": "Lower three-seed mean between B5 and B6; independently recomputed from saved predictions before B7."
+  }
+}

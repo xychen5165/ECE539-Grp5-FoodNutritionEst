@@ -1,0 +1,100 @@
+{
+  "status": "passed",
+  "execution_commit": "e0098733923487259c8f9e5b0b0b727a88660318",
+  "training_log_rows": 90,
+  "canonical_dev_dishes": 538,
+  "dev_plate_groups": 182,
+  "all_three_seeds_verified": true,
+  "source_matches_clean_execution_snapshot": true,
+  "final_test_accessed": false,
+  "csv_rounding_tolerances": {
+    "normalized_mae": 0.0001,
+    "physical_mae": 0.002,
+    "bootstrap_endpoints": 0.0002
+  },
+  "seeds": {
+    "0": {
+      "normalized_nutrient_mae_from_csv": 0.3011308324674188,
+      "best_epoch": 30,
+      "mae_from_csv": {
+        "mass_g": 39.39698698884756,
+        "energy_kcal": 61.63273420074349,
+        "protein_g": 5.510764684014864,
+        "carbohydrate_g": 5.74593977695167,
+        "fat_g": 4.645541449814128
+      },
+      "bootstrap_95ci_from_csv": [
+        0.257730976778052,
+        0.34715117600239154
+      ],
+      "prediction_rows": 538,
+      "parameter_and_reload_checks": true
+    },
+    "1": {
+      "normalized_nutrient_mae_from_csv": 0.2996894796678403,
+      "best_epoch": 24,
+      "mae_from_csv": {
+        "mass_g": 39.77550185873603,
+        "energy_kcal": 62.1895788104089,
+        "protein_g": 5.435224907063201,
+        "carbohydrate_g": 5.6963736059479615,
+        "fat_g": 4.629535130111526
+      },
+      "bootstrap_95ci_from_csv": [
+        0.2574346093634613,
+        0.3463695579098611
+      ],
+      "prediction_rows": 538,
+      "parameter_and_reload_checks": true
+    },
+    "2": {
+      "normalized_nutrient_mae_from_csv": 0.2975099859897876,
+      "best_epoch": 28,
+      "mae_from_csv": {
+        "mass_g": 41.39180855018589,
+        "energy_kcal": 60.76354275092934,
+        "protein_g": 5.421823791821561,
+        "carbohydrate_g": 5.583245724907066,
+        "fat_g": 4.673658921933088
+      },
+      "bootstrap_95ci_from_csv": [
+        0.25436709604185886,
+        0.3455812277162997
+      ],
+      "prediction_rows": 538,
+      "parameter_and_reload_checks": true
+    }
+  },
+  "paired_comparisons_recomputed": [
+    {
+      "comparison": "B7_minus_B6",
+      "seed": 0,
+      "passed": true
+    },
+    {
+      "comparison": "B7_minus_B6",
+      "seed": 1,
+      "passed": true
+    },
+    {
+      "comparison": "B7_minus_B6",
+      "seed": 2,
+      "passed": true
+    },
+    {
+      "comparison": "B7_minus_B4",
+      "seed": 0,
+      "passed": true
+    },
+    {
+      "comparison": "B7_minus_B4",
+      "seed": 1,
+      "passed": true
+    },
+    {
+      "comparison": "B7_minus_B4",
+      "seed": 2,
+      "passed": true
+    }
+  ]
+}

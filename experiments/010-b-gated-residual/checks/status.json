@@ -1,0 +1,13 @@
+{
+  "condition": "B8",
+  "stage": "B8_finished",
+  "git_head": "7d594d3193c0a976133df47baf6cdc42c2199768",
+  "start_unix": 1795925121.404745,
+  "measured_training_started": true,
+  "scope": "B8 only; no B9/B10 or GitHub pull/fetch/push",
+  "final_test_accessed": false,
+  "stop_after_B8": true,
+  "B9_B10_started": false,
+  "source_unchanged": true,
+  "elapsed_seconds": 25.43059778213501
+}

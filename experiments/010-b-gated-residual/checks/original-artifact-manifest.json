@@ -1,0 +1,17 @@
+{
+  "results/B8/checkpoints/seed0.pt": {
+    "sha256": "737930bb154dd470f9fa8b171caaa101c8859b01e07682461999011bfa35ae60",
+    "bytes": 311190,
+    "server_path": "/home/yuyf/cs539/b8-gated-residual-20261128/run-001/results/B8/checkpoints/seed0.pt"
+  },
+  "results/B8/checkpoints/seed1.pt": {
+    "sha256": "de82a586b970ff9b8246de98201f76e7715afcc04fd399c6917ea92d73363c99",
+    "bytes": 311190,
+    "server_path": "/home/yuyf/cs539/b8-gated-residual-20261128/run-001/results/B8/checkpoints/seed1.pt"
+  },
+  "results/B8/checkpoints/seed2.pt": {
+    "sha256": "22db552b38fb8b758faaffe98d5e7f24e196f9da0deaa78fc8f54b1a4651ef02",
+    "bytes": 311190,
+    "server_path": "/home/yuyf/cs539/b8-gated-residual-20261128/run-001/results/B8/checkpoints/seed2.pt"
+  }
+}

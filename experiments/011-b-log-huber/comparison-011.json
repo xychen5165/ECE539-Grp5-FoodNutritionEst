@@ -1,0 +1,186 @@
+{
+  "status": "completed",
+  "condition": "B9",
+  "primary_comparison": "B9_minus_B8",
+  "n_dev": 538,
+  "n_dev_groups": 182,
+  "bootstrap_draws": 1000,
+  "bootstrap_seed": 0,
+  "comparisons": {
+    "B9_minus_B8": {
+      "0": {
+        "mae_delta": {
+          "mass_g": -1.3904070631970953,
+          "energy_kcal": 3.9095527881040937,
+          "protein_g": 0.7438814126394115,
+          "carbohydrate_g": 0.01358550185872609,
+          "fat_g": 0.16957583643122742
+        },
+        "normalized_nutrient_mae_delta": 0.01743451470897528,
+        "paired_plate_bootstrap_95ci": [
+          -0.004688326829173866,
+          0.041844386801052125
+        ],
+        "energy_consistency_gap_kcal": {
+          "baseline": {
+            "mean": 14.378438661710037,
+            "median": 12.048000000000002
+          },
+          "candidate": {
+            "mean": 13.815405204460967,
+            "median": 8.070000000000014
+          },
+          "delta": {
+            "mean": -0.5630334572490696,
+            "median": -3.9779999999999873
+          }
+        }
+      },
+      "1": {
+        "mae_delta": {
+          "mass_g": -0.44742379182154934,
+          "energy_kcal": -3.6630572490705617,
+          "protein_g": 0.4866260223048311,
+          "carbohydrate_g": 0.2974520446096687,
+          "fat_g": 0.17673494423791958
+        },
+        "normalized_nutrient_mae_delta": 0.010374009560876585,
+        "paired_plate_bootstrap_95ci": [
+          -0.004706686413044732,
+          0.02659434225042355
+        ],
+        "energy_consistency_gap_kcal": {
+          "baseline": {
+            "mean": 16.47320260223048,
+            "median": 12.49900000000001
+          },
+          "candidate": {
+            "mean": 15.86341635687732,
+            "median": 9.902000000000015
+          },
+          "delta": {
+            "mean": -0.6097862453531597,
+            "median": -2.596999999999994
+          }
+        }
+      },
+      "2": {
+        "mae_delta": {
+          "mass_g": 2.4148289962824947,
+          "energy_kcal": -2.1683884758364087,
+          "protein_g": 0.9370747211895916,
+          "carbohydrate_g": -0.12185055762081731,
+          "fat_g": 0.07441598513010916
+        },
+        "normalized_nutrient_mae_delta": 0.010487914007201393,
+        "paired_plate_bootstrap_95ci": [
+          -0.00805492564816705,
+          0.02988924963353535
+        ],
+        "energy_consistency_gap_kcal": {
+          "baseline": {
+            "mean": 13.738828996282528,
+            "median": 10.263500000000002
+          },
+          "candidate": {
+            "mean": 18.32194052044609,
+            "median": 11.595999999999997
+          },
+          "delta": {
+            "mean": 4.583111524163563,
+            "median": 1.3324999999999942
+          }
+        }
+      }
+    },
+    "B9_minus_B4": {
+      "0": {
+        "mae_delta": {
+          "mass_g": 1.1334312267657438,
+          "energy_kcal": 6.389338661710042,
+          "protein_g": 0.8829513011152477,
+          "carbohydrate_g": -0.07565464684015843,
+          "fat_g": 0.13263011152416126
+        },
+        "normalized_nutrient_mae_delta": 0.019859527098762708,
+        "paired_plate_bootstrap_95ci": [
+          -0.0011831923299123858,
+          0.04493821724749257
+        ],
+        "energy_consistency_gap_kcal": {
+          "baseline": {
+            "mean": 13.771574349442378,
+            "median": 10.310999999999993
+          },
+          "candidate": {
+            "mean": 13.815405204460967,
+            "median": 8.070000000000014
+          },
+          "delta": {
+            "mean": 0.04383085501858908,
+            "median": -2.2409999999999783
+          }
+        }
+      },
+      "1": {
+        "mae_delta": {
+          "mass_g": 2.1156115241635263,
+          "energy_kcal": -0.5948892193308666,
+          "protein_g": 0.6913527881040809,
+          "carbohydrate_g": 0.2037840148698855,
+          "fat_g": 0.1303501858736098
+        },
+        "normalized_nutrient_mae_delta": 0.014022629301081557,
+        "paired_plate_bootstrap_95ci": [
+          -0.0006454279512519796,
+          0.031657174513150435
+        ],
+        "energy_consistency_gap_kcal": {
+          "baseline": {
+            "mean": 11.99657249070632,
+            "median": 9.682999999999993
+          },
+          "candidate": {
+            "mean": 15.86341635687732,
+            "median": 9.902000000000015
+          },
+          "delta": {
+            "mean": 3.866843866170999,
+            "median": 0.2190000000000225
+          }
+        }
+      },
+      "2": {
+        "mae_delta": {
+          "mass_g": 0.9055483271375309,
+          "energy_kcal": -0.03474721189581942,
+          "protein_g": 1.2841520446096633,
+          "carbohydrate_g": -0.22480594795539055,
+          "fat_g": 0.279542750929374
+        },
+        "normalized_nutrient_mae_delta": 0.01998023019284567,
+        "paired_plate_bootstrap_95ci": [
+          0.0026893058357804786,
+          0.03868061555215121
+        ],
+        "energy_consistency_gap_kcal": {
+          "baseline": {
+            "mean": 15.906351301115242,
+            "median": 13.646999999999991
+          },
+          "candidate": {
+            "mean": 18.32194052044609,
+            "median": 11.595999999999997
+          },
+          "delta": {
+            "mean": 2.4155892193308492,
+            "median": -2.050999999999995
+          }
+        }
+      }
+    }
+  },
+  "final_test_accessed": false,
+  "interpretation": "Negative predictive MAE deltas favor the candidate. A smaller consistency gap alone is not predictive improvement.",
+  "runtime_limit": "Primary adjacent comparisons use the same server runtime; historical B4 was Colab."
+}

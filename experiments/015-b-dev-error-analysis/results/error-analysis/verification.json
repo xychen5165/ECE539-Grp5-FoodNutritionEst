@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "all_538_dish_scores_recomputed": true,
+  "all_strata_partition_538": true,
+  "concentration_recomputed": true,
+  "all_103_annotation_joins_checked": true,
+  "visual_review_distinct_groups": 20,
+  "execution_source_clean": true,
+  "final_test_accessed": false,
+  "training_or_new_inference_performed": false,
+  "github_publication_performed": false
+}

@@ -1,0 +1,183 @@
+{
+  "base_main_commit": "94e6ba091545208d17358ef61220b5f0b40dc1cd",
+  "common_files": {
+    "A_food_segmentation/data_utils.py": "8481f0086bac859cbfa2c5c054fca4247a3fa4aeb18caade23d4c7f4fc672ae9",
+    "A_food_segmentation/prepare_data.py": "1387593543f230969fd852a59991a0dc35dae74eb32e9aee0ce42284b416f41e",
+    "A_food_segmentation/sam_runtime.py": "80085b0301d0478266d1b6911756fcc2d870b5e1e979af760d25bb62e68224a0",
+    "A_food_segmentation/segment_food.py": "098331e3b059142d0e452ae15e35a2505a8afdfedbe899cc208bb1aa0c897510",
+    "A_food_segmentation/train_decoder.py": "6fc55627fe1ffbfd611f3bbf83588db033333d5e8c3d5e3c62f5da8b0e91dba9",
+    "B_nutrition_estimation/__init__.py": "fd250995f451fc0941bd76273ade234d050ede470fbac1c786c01f34081d24bd",
+    "B_nutrition_estimation/baseline_median.py": "988d4f9ac0d5c0d0096fe14eb2f67d3cbb94d2814fbf8325905697436d8eef96",
+    "B_nutrition_estimation/capture_colab_environment.py": "d97a5272611cf62622c3e02696130a46ccf7050d61134dd0d83afd045fe3ba30",
+    "B_nutrition_estimation/capture_crop_environment.py": "11db2d73698392a649177a9ba821c54c1e072c8b6cf2c1b69517e7b1cafe3bf0",
+    "B_nutrition_estimation/capture_finetune_environment.py": "8d90b51842ed2bb9537a55fd760244c2bdb5d1cf56dc11dfeb99a07dc2d71ae3",
+    "B_nutrition_estimation/compare_crop_condition.py": "d8d488e74ee255d303cc15ea2de81df08ca8f65ca5ab1f82ead532cb454f678e",
+    "B_nutrition_estimation/compare_finetune_condition.py": "e3908d5d7086501cb8abab0f35b44d39f91c70466db0f4be8449a96502bfa778",
+    "B_nutrition_estimation/compare_input_conditions.py": "4a3218579eb85ce1a128dd7716a7096a7374286b132d865b198d27a8d1ad13a5",
+    "B_nutrition_estimation/extract_clip_features.py": "2bbe0fcd0535a4951df5ed7ccf39beb4467e272f752cda04b5f5f39f59405cdb",
+    "B_nutrition_estimation/package_colab_results.py": "91b974ed265cf96dece9ad6391a248d9b8486e8484e99931ae3415c37feee5a5",
+    "B_nutrition_estimation/package_crop_results.py": "c45e2447adccf68e4d1b1743b3b0269e2a5d128211ecc97ad54ad9f157543b9e",
+    "B_nutrition_estimation/package_finetune_results.py": "99926487271a9daefa8ee383a7405226a00dbfeace364577063b9d1455d49b83",
+    "B_nutrition_estimation/prepare_crop_comparison.py": "913fc1532a7f07377342c17c018518fa05dcbef8ebfb63353132a0bff1fe4d29",
+    "B_nutrition_estimation/prepare_input_comparison.py": "d479058e8de0661c929316cef18d9c32f4cb0322ffea2c7183327dfd1574c150",
+    "B_nutrition_estimation/train_clip_finetune.py": "85608963a0440f61e4f6e5e1e982d735d352a1d7a9dfc7adfb7eea4e27367a43",
+    "B_nutrition_estimation/train_crop_comparison.py": "dc7982ccf9a2a38cb3e28e0792b9d17c70552a3dd5248c7789e33149577c3c26",
+    "B_nutrition_estimation/train_head.py": "6ff71f75ab159253804607985a1a1b6cab508547cfe0f21b5a724842454bf45e",
+    "B_nutrition_estimation/train_input_comparison.py": "b23b046edf2a7c1c0308a5c5745f14815f51f8ad17ddc0dda655e49f22272d75",
+    "src/audit_ab_integration.py": "28e0f5b258122c7c6d5010ce8a5b6be2e8630d9260c64d8f9aad560de451713e",
+    "src/build_splits.py": "2de85e92b8ce278147fafde8b5e3fa89f654602641321c93fb3b6679f08d8b0e",
+    "src/download_photos.py": "723508f53ace26e289719ed78d8e6d9f7e5c55948d8b9947b92a410bcb87fd09",
+    "src/evaluate.py": "1949ce6cf1955abd62d123c9551c4f4af64252d15ddebd3519140deaaae66a80",
+    "src/html_plate_review.py": "9192c9d228ee0fec8a215697c8ce2a5590b2a59a490312b4cbcb868cf2e1f3be",
+    "src/smoke_ab_pipeline.py": "af9a3bea917b81c4258f85e330c23542bd928e1796fc5a770714b5fb8c8b0028",
+    "tests/test_b_input_comparison.py": "ab13b1bb2e4d8c719e44ecddca6a2fec565630887d06bf450f5604d5aeda64f8"
+  },
+  "source_files": {
+    "B6": {
+      "B_nutrition_estimation/train_two_block_clip.py": {
+        "package_path": "experiments/008-b-two-block-clip/code/B_nutrition_estimation/train_two_block_clip.py",
+        "sha256": "48a0e644caa34e02798e9f0d4f5a0c51ddb977d97ce3448b6700002ec139f6c9"
+      },
+      "B_nutrition_estimation/compare_two_block_clip.py": {
+        "package_path": "experiments/008-b-two-block-clip/code/B_nutrition_estimation/compare_two_block_clip.py",
+        "sha256": "4c76369a77871c71fac537be1d7ea04a393a1cef996ca52e6841a72cb548d649"
+      },
+      "B_nutrition_estimation/verify_b6_inputs.py": {
+        "package_path": "experiments/008-b-two-block-clip/code/B_nutrition_estimation/verify_b6_inputs.py",
+        "sha256": "edec524347021a43ef10c9179f484776114db9eb88d0ab2b24315000fa2708bd"
+      },
+      "B_nutrition_estimation/run_b6_pipeline.py": {
+        "package_path": "experiments/008-b-two-block-clip/code/B_nutrition_estimation/run_b6_pipeline.py",
+        "sha256": "78d56f672ff58f2efea71e7a624ce92a5168749b1b5ae5752131f17699ac842a"
+      },
+      "B_nutrition_estimation/prepare_b6_inputs.py": {
+        "package_path": "experiments/008-b-two-block-clip/code/B_nutrition_estimation/prepare_b6_inputs.py",
+        "sha256": "23e51c137c16877903b752cbbde2fd4e4b9ea96890a31b92b4f2fe35bcdbd2f7"
+      },
+      "tests/test_b6_two_block_clip.py": {
+        "package_path": "experiments/008-b-two-block-clip/code/tests/test_b6_two_block_clip.py",
+        "sha256": "6fd88fe8138416f3afcf362078fd3712453a0c4b0c71be75a57a95de2da67491"
+      }
+    },
+    "B7": {
+      "B_nutrition_estimation/train_full_visual_clip.py": {
+        "package_path": "experiments/009-b-full-visual-clip/code/B_nutrition_estimation/train_full_visual_clip.py",
+        "sha256": "bf9511ccffd72745241c275fb426b444a5f29394dcf60fbe933ff1a2effcc63a"
+      },
+      "B_nutrition_estimation/preflight_full_visual_clip.py": {
+        "package_path": "experiments/009-b-full-visual-clip/code/B_nutrition_estimation/preflight_full_visual_clip.py",
+        "sha256": "d72f1f7bb656608f9ba9ea367a1a53edf834dbf889bf25422da7b01e8d7066a8"
+      },
+      "B_nutrition_estimation/compare_full_visual_clip.py": {
+        "package_path": "experiments/009-b-full-visual-clip/code/B_nutrition_estimation/compare_full_visual_clip.py",
+        "sha256": "e42eecbb9e19b32b6000c66f25eab920208a1d3ad669c297a1bd3ab81726420f"
+      },
+      "B_nutrition_estimation/run_b7_pipeline.py": {
+        "package_path": "experiments/009-b-full-visual-clip/code/B_nutrition_estimation/run_b7_pipeline.py",
+        "sha256": "3feb2130bd951eab4759456233e95434661462881cca04a9050b1ab338f53e95"
+      },
+      "tests/test_b7_full_visual_clip.py": {
+        "package_path": "experiments/009-b-full-visual-clip/code/tests/test_b7_full_visual_clip.py",
+        "sha256": "5d6bb614e3f8df2ac76b85b7c6423503effa18d751c606da8ad11288e9052872"
+      }
+    },
+    "B8": {
+      "B_nutrition_estimation/train_gated_residual.py": {
+        "package_path": "experiments/010-b-gated-residual/code/B_nutrition_estimation/train_gated_residual.py",
+        "sha256": "d9312b83714bca7ebf95d177e19d8b950cf80e98781d24f0a9a632e8f3b4c0fd"
+      },
+      "B_nutrition_estimation/compare_gated_residual.py": {
+        "package_path": "experiments/010-b-gated-residual/code/B_nutrition_estimation/compare_gated_residual.py",
+        "sha256": "681ba77fedd97ffb0bf5a83570ca900438345fb9c6e4c23efa3186a6b28e844f"
+      },
+      "B_nutrition_estimation/verify_gated_residual_results.py": {
+        "package_path": "experiments/010-b-gated-residual/code/B_nutrition_estimation/verify_gated_residual_results.py",
+        "sha256": "fb9b992cea4aeec8a224c7b338618138abd895093b2075b769f9dab316eb693b"
+      },
+      "B_nutrition_estimation/run_b8_pipeline.py": {
+        "package_path": "experiments/010-b-gated-residual/code/B_nutrition_estimation/run_b8_pipeline.py",
+        "sha256": "e179adb21de62826222644c7a8898f8f7291471963c1b910aaa8191f3217268d"
+      },
+      "tests/test_b8_gated_residual.py": {
+        "package_path": "experiments/010-b-gated-residual/code/tests/test_b8_gated_residual.py",
+        "sha256": "2326004d2bfe521775c4d15331f73bfb027397095fafec5ef8c40149b5f37171"
+      }
+    },
+    "B9": {
+      "B_nutrition_estimation/train_log_huber.py": {
+        "package_path": "experiments/011-b-log-huber/code/B_nutrition_estimation/train_log_huber.py",
+        "sha256": "7ed18a3c1b4c480bd435338c954dd9dbd75d06fa1449d2daa9cc6032d0d08bc3"
+      },
+      "B_nutrition_estimation/compare_log_conditions.py": {
+        "package_path": "experiments/011-b-log-huber/code/B_nutrition_estimation/compare_log_conditions.py",
+        "sha256": "ad85ead7f248dad8e2d6e9612c3286f81319326adb261d27c63facd853f009ca"
+      },
+      "B_nutrition_estimation/verify_log_condition.py": {
+        "package_path": "experiments/011-b-log-huber/code/B_nutrition_estimation/verify_log_condition.py",
+        "sha256": "4676b5e92a3ede7ba44e4f7a24a5a461944cbc1f14c07f7e7a5dffc93964ce54"
+      },
+      "B_nutrition_estimation/run_log_condition.py": {
+        "package_path": "experiments/011-b-log-huber/code/B_nutrition_estimation/run_log_condition.py",
+        "sha256": "a70a5b9fb180b1fabbb4efad039c17c3e4c780461573d8621603ff7d6b8de2ed"
+      },
+      "tests/test_b9_b10_targets_losses.py": {
+        "package_path": "experiments/011-b-log-huber/code/tests/test_b9_b10_targets_losses.py",
+        "sha256": "fbc64980f89c505fb460bdb94f940e9cd782ef69bf2abc4e150a342a69c15e75"
+      }
+    },
+    "B10": {
+      "B_nutrition_estimation/train_energy_consistency.py": {
+        "package_path": "experiments/012-b-energy-consistency/code/B_nutrition_estimation/train_energy_consistency.py",
+        "sha256": "93baa75cd498276b27f3c1bcb67ca60e9392719b1ca32f6230b8cbf04f5c85d8"
+      }
+    }
+  },
+  "cases": {
+    "B6": {
+      "directory": "008-b-two-block-clip",
+      "primary": "B5",
+      "environment": "environment-008.json",
+      "comparison": "comparison-008.json"
+    },
+    "B7": {
+      "directory": "009-b-full-visual-clip",
+      "primary": "B6",
+      "environment": "environment-009.json",
+      "comparison": "comparison-009.json"
+    },
+    "B8": {
+      "directory": "010-b-gated-residual",
+      "primary": "B4",
+      "environment": "environment-010.json",
+      "comparison": "comparison-010.json"
+    },
+    "B9": {
+      "directory": "011-b-log-huber",
+      "primary": "B8",
+      "environment": "environment-011.json",
+      "comparison": "comparison-011.json"
+    },
+    "B10": {
+      "directory": "012-b-energy-consistency",
+      "primary": "B9",
+      "environment": "environment-012.json",
+      "comparison": "comparison-012.json"
+    }
+  },
+  "split_hashes": {
+    "train": "0fe38b0f6ff50e7031dea091da19675a76adfba533e44e2bff3276cd9e5b9fbd",
+    "dev": "c6462b3444676502915de5606891b4fbe162e248e186c3df7d7bd4d7ee179a31"
+  },
+  "baseline_files": {
+    "experiments/006-b-natural-crop/results/B4/metrics.json": "acfc041266c06bf92b6736789b72d320ee811893183bac6aac45e689770a2d10",
+    "experiments/006-b-natural-crop/results/B4/dev_predictions_seed1.csv": "b34474a928a090907a01ae7618b32d5fd988d9179a59e1bda9ffb13e4b997611",
+    "experiments/006-b-natural-crop/results/B4/dev_predictions_seed0.csv": "db4bd56d3fda34c905d7a428e82341b0f767eb78ecf7700308cf2a54cd71b347",
+    "experiments/006-b-natural-crop/results/B4/dev_predictions_seed2.csv": "6c80bf319bc4004ad9b70fea96d9e03e3bd97fe362b34ae33f2df1144915db8a",
+    "experiments/006-b-natural-crop/results/B4/training_log.csv": "988a32c67a0a7593c878711b66cc1aa241d10e4e9c396392ac4b8ed124da0c2b",
+    "experiments/007-b-partial-clip-finetune/results/B5/metrics.json": "68b17a8048c0dff48ad8d53e43152a6dcc62e64089ccc92194d1309fe9269dd4",
+    "experiments/007-b-partial-clip-finetune/results/B5/dev_predictions_seed1.csv": "c463b4728cbd162b0e650ede9055804181983b6ad78cbcce0059903ccb8751d5",
+    "experiments/007-b-partial-clip-finetune/results/B5/dev_predictions_seed0.csv": "9739b1b0c8a49f8ba1bc88039fd5fc1847eb8fa88dd73376facf67f981be9139",
+    "experiments/007-b-partial-clip-finetune/results/B5/dev_predictions_seed2.csv": "ab5a34efce58a5ad4452cc8652c904e1865530e3016724e2850cbbe36b58152c",
+    "experiments/007-b-partial-clip-finetune/results/B5/training_log.csv": "a5309f7ad25f29f480f1f4f6b8093be60a82c42bd404951b7148c007e0e2de0d"
+  }
+}

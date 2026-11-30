@@ -1,0 +1,56 @@
+# B7 - Full visual tower adaptation
+
+- Contributor: YifeiDorthy. Date: November 28, 2026, America/Chicago.
+- Status: Planned; protocol frozen before measured training.
+- Source: isolated required-file snapshot of existing server commit b45165e. No Git remotes
+  configured; exact local implementation commit captured by the runner.
+- User instruction: run B7 on the designated server; do not pull/push GitHub. This
+  overrides the handoff's remote synchronization requirements. No PR/merge planned.
+
+## Hypothesis and comparison
+
+Full visual adaptation with the predeclared lower visual LR may improve on B6.
+Primary B7-B6; secondary B7-B4. Eligibility: B5 or B6 must improve on B4 by at
+least .005 mean normalized MAE and have at least two paired intervals below zero.
+All gate values are recomputed from the retained development predictions.
+
+## Frozen setup
+
+- Same 2135 train / 538 dev, 182 dev plate groups, split and feature hashes in protocol.
+- Original RGB plus predicted-mask natural crop, same preprocessing and train-only
+  standardization. No SAM retraining, changed masks or new augmentation.
+- Fresh official OpenAI CLIP ViT-B/32 per seed, same head initialization as B6.
+  The selected B6 design is the implementation source and baseline, not an
+  additional pretrained checkpoint that receives another training budget.
+- All 87,849,216 visual parameters selected; text frozen and excluded from optimizer.
+- Same 66,309-parameter head, Softplus outputs, five-target train-mean-scaled L1.
+- AdamW: head LR .001, visual LR .000001, decay .001, dropout .5; 30 epochs,
+  first three head-only; physical batch 8 / accumulation 4 unless train-only
+  memory OOM requires batch 4 / accumulation 8 before any B7 dev scoring.
+- FP16 autocast/scaler; seeds 0/1/2, sequential on GPU 0. No data parallel change.
+- Per-seed minimum dev four-nutrient normalized MAE selects checkpoints.
+  Per-target MAEs, 1000-draw paired plate bootstrap (RNG 0), all seeds and failures retained.
+- Final-test images, labels, predictions and aggregates remain sealed.
+
+## Validation and evidence
+
+Run unit checks, train-only GPU memory/update check, all 2673 pair checksum/pixel
+checks, one-epoch smoke with 538 predictions/reload, then all 90 measured epochs.
+Capture exact environment, source hashes/clean status, protocol/batch choice, logs,
+metrics, ID-keyed predictions, paired comparison and external checkpoint hashes.
+Do not overwrite any failed attempt. Do not tune settings from development results.
+
+```bash
+CUDA_VISIBLE_DEVICES=0 PYTHONDONTWRITEBYTECODE=1 "$B6_ENV/bin/python" -u -B \
+  B_nutrition_estimation/run_b7_pipeline.py \
+  --input-root "$B6_INPUTS" --clip-cache "$CLIP_CACHE" \
+  --b6-results "$B6_RUN_ROOT/results/B6" --b5-results "$B5_RESULTS" \
+  --run-root "$B7_RUN_ROOT"
+```
+
+## Limitations and stop condition
+
+B7 changes visual depth and its prescribed visual LR together; do not isolate their
+individual effects. B6 matches this server environment, while historical B4 used
+Colab. Dev checkpoint selection is not final-test evidence. Stop after B7 and report
+all results, even if worse. No B8-B10, GitHub pull/push, PR or merge.

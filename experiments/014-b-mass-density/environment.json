@@ -1,0 +1,75 @@
+{
+  "git_head": "5bbcb2a85019db2ab199d3575afbaa36f321cf4b",
+  "git_status": "",
+  "git_remotes": "",
+  "dependencies": {
+    "torch": "2.8.0+cu128",
+    "torchvision": "0.23.0+cu128",
+    "open_clip_torch": "2.24.0",
+    "numpy": "2.0.2",
+    "Pillow": "11.3.0",
+    "timm": "1.0.27",
+    "ftfy": "6.3.1",
+    "regex": "2026.1.15",
+    "sentencepiece": "0.2.0",
+    "protobuf": "6.33.6",
+    "opencv-python-headless": "4.11.0.86"
+  },
+  "python": "3.9.25",
+  "cuda_device": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "cuda_runtime": "12.8",
+  "cuda_visible_devices": "0",
+  "source_sha256": {
+    "B_nutrition_estimation/train_mass_density.py": "ab20045d7203e0b3d488e98724802e453217235d5a7c94bb3c4c11506045d2b8",
+    "B_nutrition_estimation/compare_mass_density.py": "76f64ac91221b204222bbc7b2c4bdbf998a8eaef453f3099fa42c9d3327830dd",
+    "B_nutrition_estimation/run_mass_density_pipeline.py": "442dfb1dff65a099d4b684c9d43662e5393055612301f597ada206ca1c7b346d",
+    "B_nutrition_estimation/train_vitb16_clip.py": "82b5f4da6ef0d5ba5883de5bdbe25c4b3dff93bf4432028ca7faa850dd15484f",
+    "B_nutrition_estimation/train_two_block_clip.py": "48a0e644caa34e02798e9f0d4f5a0c51ddb977d97ce3448b6700002ec139f6c9",
+    "B_nutrition_estimation/compare_input_conditions.py": "4a3218579eb85ce1a128dd7716a7096a7374286b132d865b198d27a8d1ad13a5",
+    "B_nutrition_estimation/compare_full_visual_clip.py": "e42eecbb9e19b32b6000c66f25eab920208a1d3ad669c297a1bd3ab81726420f",
+    "B_nutrition_estimation/extract_clip_features.py": "2bbe0fcd0535a4951df5ed7ccf39beb4467e272f752cda04b5f5f39f59405cdb",
+    "B_nutrition_estimation/train_input_comparison.py": "b23b046edf2a7c1c0308a5c5745f14815f51f8ad17ddc0dda655e49f22272d75",
+    "src/evaluate.py": "1949ce6cf1955abd62d123c9551c4f4af64252d15ddebd3519140deaaae66a80",
+    "tests/test_b12_mass_density.py": "e7fd7299332731babd989caf7406ac59b6fed4edb44cc6af3567fa8adaf5d14d",
+    "experiments/014-b-mass-density/protocol.json": "2ab6dc79f24f0278cdf9c567bdf47e6df591afcc2840adfc7a18b1f685739726"
+  },
+  "baseline_B11_environment": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/environment.json",
+  "B11_metrics_sha256": "f12e048f0d5410bc13742091126ffa2ce488d7d446c4ccab7489491bd0c0eb6a",
+  "feature_manifest": {
+    "status": "passed",
+    "model": "ViT-B-16",
+    "checkpoint_sha256": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+    "n_train": 2135,
+    "n_dev": 538,
+    "feature_shape_each": [
+      2673,
+      512
+    ],
+    "precision": "float32",
+    "normalize_embedding": false,
+    "all_views_reencoded": true,
+    "only_train_fits_normalization": true,
+    "final_test_accessed": false,
+    "features": {
+      "original": {
+        "sha256": "e1e4b05826056fca4751779bfc3f7c843090a1ad1f3a790c789dc4aec78af774",
+        "bytes": 5638086,
+        "mean_absolute_difference_from_B32": 0.4223910868167877,
+        "train_mean_sha256": "faa086b78ca3093d9ad732fd33c2251fe632989b3f614b56b2982c9063fb6373",
+        "train_std_sha256": "9285eb4db0018a6413e48c0fb0b80f8f5b3887e0a103191d4b11c899e0b753df"
+      },
+      "crop": {
+        "sha256": "881f933eff7b9e1af4dc98e5b2588293f874fd132d6aaa0d6e67d3ab4490bafd",
+        "bytes": 5638070,
+        "mean_absolute_difference_from_B32": 0.4280059039592743,
+        "train_mean_sha256": "a1eb8c5a7377aabde0b38ad1291a8905acd53d1468aef43905c99d45ab0934e3",
+        "train_std_sha256": "31d2415da8294ca342aa5a237c3b6e7089453231885de435293beb4349b537c8"
+      }
+    },
+    "seconds": 18.67025498498697
+  },
+  "treatment": "Mass-density product parameterization plus density auxiliary L1 with weight 0.25. Not isolated attribution to either change.",
+  "head_initialization": "Same fresh B6 recipe weights as B11; positive output meanings change from totals to mass and densities.",
+  "true_mass_at_inference": false,
+  "final_test_accessed": false
+}

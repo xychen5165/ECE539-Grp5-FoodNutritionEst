@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "model": "ViT-B-16",
+  "checkpoint_sha256": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+  "n_train": 2135,
+  "n_dev": 538,
+  "feature_shape_each": [
+    2673,
+    512
+  ],
+  "precision": "float32",
+  "normalize_embedding": false,
+  "all_views_reencoded": true,
+  "only_train_fits_normalization": true,
+  "final_test_accessed": false,
+  "features": {
+    "original": {
+      "sha256": "e1e4b05826056fca4751779bfc3f7c843090a1ad1f3a790c789dc4aec78af774",
+      "bytes": 5638086,
+      "mean_absolute_difference_from_B32": 0.4223910868167877,
+      "train_mean_sha256": "faa086b78ca3093d9ad732fd33c2251fe632989b3f614b56b2982c9063fb6373",
+      "train_std_sha256": "9285eb4db0018a6413e48c0fb0b80f8f5b3887e0a103191d4b11c899e0b753df"
+    },
+    "crop": {
+      "sha256": "881f933eff7b9e1af4dc98e5b2588293f874fd132d6aaa0d6e67d3ab4490bafd",
+      "bytes": 5638070,
+      "mean_absolute_difference_from_B32": 0.4280059039592743,
+      "train_mean_sha256": "a1eb8c5a7377aabde0b38ad1291a8905acd53d1468aef43905c99d45ab0934e3",
+      "train_std_sha256": "31d2415da8294ca342aa5a237c3b6e7089453231885de435293beb4349b537c8"
+    }
+  },
+  "seconds": 18.67025498498697
+}

@@ -1,0 +1,201 @@
+{
+  "status": "completed",
+  "condition": "B11",
+  "code_commit": "94249505a0853cef0494b183ef976c11ec246384",
+  "model": "ViT-B-16",
+  "pretrained": "openai",
+  "encoder_config": {
+    "image_size": 224,
+    "patch_size": 16,
+    "patch_tokens": 196,
+    "embedding_dim": 512
+  },
+  "initialization_note": "B6 initial regression weights and post-initialization CPU RNG reconstructed from its frozen source, official B/32 weights and matching seed; no trained B6 weights used.",
+  "settings": {
+    "image_root": "/home/yuyf/cs539/b6-inputs",
+    "artifact_root": "/home/yuyf/cs539/b11-clip-vitb16-20261129/features",
+    "output_root": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/results",
+    "clip_cache": "/home/yuyf/cs539/b11-clip-vitb16-20261129/clip-cache",
+    "reference_clip_cache": "/home/yuyf/cs539/b6-clip-cache",
+    "epochs": 30,
+    "warmup_epochs": 3,
+    "batch_size": 8,
+    "accumulation_steps": 4,
+    "head_lr": 0.001,
+    "clip_lr": 1e-05,
+    "weight_decay": 0.001,
+    "workers": 2,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "n_train": 2135,
+  "n_dev": 538,
+  "target_order": [
+    "mass_g",
+    "energy_kcal",
+    "protein_g",
+    "carbohydrate_g",
+    "fat_g"
+  ],
+  "parameter_counts": {
+    "head": 66309,
+    "selected_visual": 14570496
+  },
+  "selected_visual_names": [
+    "proj",
+    "transformer.resblocks.10.ln_1.weight",
+    "transformer.resblocks.10.ln_1.bias",
+    "transformer.resblocks.10.attn.in_proj_weight",
+    "transformer.resblocks.10.attn.in_proj_bias",
+    "transformer.resblocks.10.attn.out_proj.weight",
+    "transformer.resblocks.10.attn.out_proj.bias",
+    "transformer.resblocks.10.ln_2.weight",
+    "transformer.resblocks.10.ln_2.bias",
+    "transformer.resblocks.10.mlp.c_fc.weight",
+    "transformer.resblocks.10.mlp.c_fc.bias",
+    "transformer.resblocks.10.mlp.c_proj.weight",
+    "transformer.resblocks.10.mlp.c_proj.bias",
+    "transformer.resblocks.11.ln_1.weight",
+    "transformer.resblocks.11.ln_1.bias",
+    "transformer.resblocks.11.attn.in_proj_weight",
+    "transformer.resblocks.11.attn.in_proj_bias",
+    "transformer.resblocks.11.attn.out_proj.weight",
+    "transformer.resblocks.11.attn.out_proj.bias",
+    "transformer.resblocks.11.ln_2.weight",
+    "transformer.resblocks.11.ln_2.bias",
+    "transformer.resblocks.11.mlp.c_fc.weight",
+    "transformer.resblocks.11.mlp.c_fc.bias",
+    "transformer.resblocks.11.mlp.c_proj.weight",
+    "transformer.resblocks.11.mlp.c_proj.bias",
+    "ln_post.weight",
+    "ln_post.bias"
+  ],
+  "inputs_sha256": {
+    "original": "e1e4b05826056fca4751779bfc3f7c843090a1ad1f3a790c789dc4aec78af774",
+    "crop": "881f933eff7b9e1af4dc98e5b2588293f874fd132d6aaa0d6e67d3ab4490bafd"
+  },
+  "environment": {
+    "python": "3.9.25",
+    "torch": "2.8.0+cu128",
+    "numpy": "2.0.2",
+    "platform": "Linux-5.14.0-687.15.1.el9_8.x86_64-x86_64-with-glibc2.34"
+  },
+  "per_seed": {
+    "0": {
+      "checkpoint_reload_verified": true,
+      "best_epoch": 21,
+      "seconds": 539.5570583549561,
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 36.301,
+          "energy_kcal": 57.482,
+          "protein_g": 5.274,
+          "carbohydrate_g": 4.826,
+          "fat_g": 4.429
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 16.7,
+          "energy_kcal": 22.2,
+          "protein_g": 28.8,
+          "carbohydrate_g": 26.0,
+          "fat_g": 32.8
+        },
+        "normalized_nutrient_mae": 0.2776,
+        "normalized_nutrient_mae_95ci": [
+          0.2435,
+          0.3151
+        ]
+      },
+      "initial_head_sha256": "2abca65d784f54892a0b44b3aa9e3c57bb7cc53ddd69a37585aa684486411836",
+      "parameter_checks": {
+        "head_initialization_matches_B6_recipe": true,
+        "head_only_warmup_verified": true,
+        "frozen_visual_unchanged": true,
+        "text_tower_unchanged": true,
+        "selected_visual_updated": true
+      }
+    },
+    "1": {
+      "checkpoint_reload_verified": true,
+      "best_epoch": 26,
+      "seconds": 542.3184577020584,
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 37.183,
+          "energy_kcal": 57.686,
+          "protein_g": 5.239,
+          "carbohydrate_g": 4.817,
+          "fat_g": 4.46
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 17.1,
+          "energy_kcal": 22.2,
+          "protein_g": 28.6,
+          "carbohydrate_g": 26.0,
+          "fat_g": 33.0
+        },
+        "normalized_nutrient_mae": 0.2779,
+        "normalized_nutrient_mae_95ci": [
+          0.2408,
+          0.3198
+        ]
+      },
+      "initial_head_sha256": "e754e42c35fd80adc8d616e5dfceca414750be1cf317f63837eb65c218d557f2",
+      "parameter_checks": {
+        "head_initialization_matches_B6_recipe": true,
+        "head_only_warmup_verified": true,
+        "frozen_visual_unchanged": true,
+        "text_tower_unchanged": true,
+        "selected_visual_updated": true
+      }
+    },
+    "2": {
+      "checkpoint_reload_verified": true,
+      "best_epoch": 29,
+      "seconds": 543.9000390620204,
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 37.549,
+          "energy_kcal": 56.821,
+          "protein_g": 5.13,
+          "carbohydrate_g": 5.067,
+          "fat_g": 4.419
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 17.3,
+          "energy_kcal": 21.9,
+          "protein_g": 28.0,
+          "carbohydrate_g": 27.3,
+          "fat_g": 32.7
+        },
+        "normalized_nutrient_mae": 0.278,
+        "normalized_nutrient_mae_95ci": [
+          0.2442,
+          0.3169
+        ]
+      },
+      "initial_head_sha256": "65fe316a19699a6a8544e3e26bf66d94f11824fdea10b79804df9b259cdf9343",
+      "parameter_checks": {
+        "head_initialization_matches_B6_recipe": true,
+        "head_only_warmup_verified": true,
+        "frozen_visual_unchanged": true,
+        "text_tower_unchanged": true,
+        "selected_visual_updated": true
+      }
+    }
+  },
+  "summary": {
+    "normalized_nutrient_mae_mean": 0.2778333333333333,
+    "normalized_nutrient_mae_std": 0.00020816659994661257,
+    "seconds": 1634.2007660819218
+  }
+}

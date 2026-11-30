@@ -1,0 +1,14 @@
+{
+  "results/B12/checkpoints/seed0.pt": {
+    "sha256": "848bc6ef8ab3c8a04e9a3e25f13f8c80c49289fc29ffe37f8360e9f62d405ea3",
+    "bytes": 58566041
+  },
+  "results/B12/checkpoints/seed1.pt": {
+    "sha256": "eb8fa6322574c331b6e272c8867b457053c07b2c2db93df8131d07dd411e8f2f",
+    "bytes": 58566041
+  },
+  "results/B12/checkpoints/seed2.pt": {
+    "sha256": "4cf1f4c2dfa76b0ec8ddfc53036c739f0434cf841a74c16d892acbb4d67b659d",
+    "bytes": 58566041
+  }
+}

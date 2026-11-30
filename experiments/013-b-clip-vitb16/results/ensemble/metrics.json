@@ -1,0 +1,51 @@
+{
+  "condition": "B11-seed-average",
+  "status": "completed_posthoc_diagnostic",
+  "n_train": 2135,
+  "n_dev": 538,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "n_models": 3,
+  "aggregation": "Arithmetic mean of three retained dish-keyed B11 prediction vectors; full precision retained.",
+  "source_prediction_sha256": {
+    "0": "b69d244486710921c8062d868a46e39b7b4da3ba4b5ddfcc62c2e5a6b23e8270",
+    "1": "6f797933b03f084a9583d345653c7c1047b8726d6b93be427fa2e54e7b080f26",
+    "2": "348d6d7dfa3632c5f7fa6108714d37069c766c2ce3416fd00a11d828ed52eb2c"
+  },
+  "dev": {
+    "n_dishes": 538,
+    "n_plates": 182,
+    "mae": {
+      "mass_g": 35.323,
+      "energy_kcal": 55.288,
+      "protein_g": 5.067,
+      "carbohydrate_g": 4.706,
+      "fat_g": 4.308
+    },
+    "mae_pct_of_mean": {
+      "mass_g": 16.3,
+      "energy_kcal": 21.3,
+      "protein_g": 27.6,
+      "carbohydrate_g": 25.4,
+      "fat_g": 31.9
+    },
+    "normalized_nutrient_mae": 0.2687,
+    "normalized_nutrient_mae_95ci": [
+      0.2352,
+      0.3062
+    ],
+    "normalized_nutrient_mae_full_precision": 0.2687386659639241,
+    "normalized_nutrient_mae_95ci_full_precision": [
+      0.23516823105980578,
+      0.3062082182168369
+    ]
+  },
+  "new_training": false,
+  "new_image_inference": false,
+  "test_accessed": false,
+  "not_mean_individual_model_error": true,
+  "selection_limit": "Post-hoc dev diagnostic, not independently tested and not the originally preregistered B11 single-run metric."
+}

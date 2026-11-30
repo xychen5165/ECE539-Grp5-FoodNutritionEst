@@ -1,0 +1,64 @@
+# B9 - Log1p targets and Huber loss
+
+- Contributor: YifeiDorthy. Date: November 28, 2026, America/Chicago.
+- Status: Completed; three seeds, 90 formal epochs and independent numeric verification passed.
+- Hypothesis: Does the train-standardized log1p/Huber target package improve B8?
+- Primary baseline: B8; secondary: B4. Exact saved baseline hashes recorded by runner.
+- Source: server-only B8-derived workspace; protocol committed locally before implementation/execution.
+  Exact implementation SHA and clean status will be captured in environment.json.
+
+## Frozen settings
+
+Same 2135 train / 538 dev; 182 inferred dev plate groups. Train/dev and original/crop
+feature hashes are retained in protocol.json. No final-test files or raw images loaded.
+Cached CLIP stays frozen; B8 gated fusion is unchanged. Linear output removes Softplus
+while retaining its existing initialized weights. Head remains 74,565 parameters.
+
+Fit log1p target means/std on train only; std adds 1e-6. Standardize five target logs,
+optimize equally weighted Huber/SmoothL1 beta=1.0. Invert with expm1 and clamp minimum
+zero. Store all target and feature normalization statistics in every checkpoint.
+No upper clipping or replacement of predicted energy by macro-derived energy.
+
+AdamW LR .001, decay .001, dropout .5, physical batch 32, FP32 CPU, one thread,
+30 epochs independently per condition, seeds 0/1/2. Fresh matching initialization;
+not another 30 epochs continuing a trained baseline. No warmup/augmentation.
+
+B9 uses only the standardized-log Huber loss.
+
+## Validation and evaluation
+
+Test train-only log statistics, log round trip including zero, a hand-computed Huber
+example, linear/finite nonnegative inverse outputs, exact energy relation, gradient
+flow and fixed coefficient. Use a separate one-epoch seed0 smoke with all 538 dev
+predictions and a checkpoint reload before the 90 formal epoch logs.
+
+Per-seed lowest dev four-nutrient normalized MAE selects checkpoints. Compute all
+per-target MAEs/percent, median/p90/p95 absolute errors and predicted energy-gap
+mean/median in kcal; diagnostics are never used for checkpoint selection. Report
+1000-draw paired bootstrap intervals over 182 dev plate groups (RNG 0), seed matched.
+Independent numeric verification recomputes metrics and comparisons from retained
+predictions; retain all seeds and any negative findings. Checkpoints stay external.
+
+```bash
+CUDA_VISIBLE_DEVICES='' OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 \
+  "$B6_ENV/bin/python" -u -B B_nutrition_estimation/run_log_condition.py B9 \
+  --input-root "$B6_INPUTS" --baseline "$PRIMARY_BASELINE_RESULTS" \
+  --run-root "$CONDITION_RUN_ROOT"
+```
+
+## Limits and stop policy
+
+B9's target transform and loss are a package; do not attribute results to one item
+alone. For B10 a smaller energy gap does not demonstrate lower nutrition error.
+Primary adjacent comparisons use the same runtime; historical B4 differs.
+Dev selection is not final-test evaluation. Preserve failures; do not tune parameters
+from dev scores. B10 may start only after B9 is complete and verified.
+
+User authorizes B9 then B10. Stop after B10. No GitHub pull/fetch/push, PR or merge.
+All later publication requires an explicit user instruction, even after both complete.
+
+## Completed result
+
+B9 had a higher dev mean than B8. Paired intervals favored B9 in 0/3 seeds and favored B8 in 0/3. This is not final-test evidence.
+
+Mean +/- sample SD: 0.3435 +/- 0.0019. Measured source: `04527bf045084a57019d4e61cc6b29377cd6d5d0`. See [completed report](../README.md), [metrics](../results/B9/metrics.json), [paired comparisons](../comparison.json), and [verification](../verification.json).

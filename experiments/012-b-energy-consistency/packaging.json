@@ -1,0 +1,16 @@
+{
+  "condition": "B10",
+  "base_main_commit": "94e6ba091545208d17358ef61220b5f0b40dc1cd",
+  "execution_commit": "04527bf045084a57019d4e61cc6b29377cd6d5d0",
+  "scope": "Record-only integration. No rerun; no model/data/split/product changes; no GitHub publication.",
+  "numeric_outputs": "Copied byte-for-byte; original execution environment/source SHA are retained.",
+  "code": "Verbatim executed files in code/; their original repository-relative layout is restored by the shared workspace preparer.",
+  "protocol": "Original frozen protocol copied unchanged. It describes the historical run, not this packaging commit.",
+  "raw_artifact_manifest": "Preserved as historical evidence; its old relative paths are not the new package layout.",
+  "source_files": {
+    "B_nutrition_estimation/train_energy_consistency.py": {
+      "package_path": "experiments/012-b-energy-consistency/code/B_nutrition_estimation/train_energy_consistency.py",
+      "sha256": "93baa75cd498276b27f3c1bcb67ca60e9392719b1ca32f6230b8cbf04f5c85d8"
+    }
+  }
+}

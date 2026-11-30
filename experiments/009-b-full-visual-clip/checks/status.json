@@ -1,0 +1,13 @@
+{
+  "experiment": "B7",
+  "stage": "B7_finished",
+  "git_head": "e0098733923487259c8f9e5b0b0b727a88660318",
+  "start_unix": 1795922872.0384114,
+  "measured_training_started": true,
+  "scope": "B7 only; no B8-B10; no GitHub pull/push",
+  "final_test_accessed": false,
+  "stop_after_B7": true,
+  "B8_B10_started": false,
+  "source_unchanged": true,
+  "elapsed_seconds": 1710.9847619533539
+}

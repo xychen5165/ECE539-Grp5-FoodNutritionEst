@@ -1,0 +1,132 @@
+{
+  "status": "passed",
+  "conditions": {
+    "B6": {
+      "status": "passed",
+      "execution_commit": "b45165e6824513989a65cad6edab3deb210ff9fc",
+      "training_log_rows": 90,
+      "n_dev": 538
+    },
+    "B7": {
+      "status": "passed",
+      "execution_commit": "e0098733923487259c8f9e5b0b0b727a88660318",
+      "training_log_rows": 90,
+      "n_dev": 538
+    },
+    "B8": {
+      "status": "passed",
+      "execution_commit": "7d594d3193c0a976133df47baf6cdc42c2199768",
+      "training_log_rows": 90,
+      "n_dev": 538
+    },
+    "B9": {
+      "status": "passed",
+      "execution_commit": "04527bf045084a57019d4e61cc6b29377cd6d5d0",
+      "training_log_rows": 90,
+      "n_dev": 538
+    },
+    "B10": {
+      "status": "passed",
+      "execution_commit": "04527bf045084a57019d4e61cc6b29377cd6d5d0",
+      "training_log_rows": 90,
+      "n_dev": 538
+    }
+  },
+  "new_training_started": false,
+  "model_weights_loaded": false,
+  "final_test_accessed": false,
+  "network_accessed": false,
+  "note": "Numeric verification of retained development evidence only.",
+  "base_main_commit": "94e6ba091545208d17358ef61220b5f0b40dc1cd",
+  "branch": "yifei/ab-combined-experiments",
+  "scope": "Only experiments/ additions plus its README index; existing 001-007, root implementation, splits and product files unchanged.",
+  "payload_integrity": {
+    "B6": {
+      "all_numeric_outputs_and_frozen_metadata_byte_preserved": true,
+      "files_sha256": {
+        "experiments/008-b-two-block-clip/results/B6/metrics.json": "44e9890790ccfd2c3688fbb2eb3c36b5a0df7a3df2711051525b73d6e0a6afb9",
+        "experiments/008-b-two-block-clip/results/B6/dev_predictions_seed1.csv": "9a665b2b8db5a10265c74abeea28de7534ff08048544b9501b08f164c20694da",
+        "experiments/008-b-two-block-clip/results/B6/dev_predictions_seed0.csv": "5e492a1195cc55ea1d52d5562705b55e72877fdb534fe9f3ca14a3e252513dd8",
+        "experiments/008-b-two-block-clip/results/B6/dev_predictions_seed2.csv": "9fc7410fb92c79f58477a1744a01b7702193b0687deebdad9b6ca6da7795895d",
+        "experiments/008-b-two-block-clip/results/B6/training_log.csv": "1c404b8c3a2f2b2c79764cc105b54c79b8c331503361ba99e412f71820f5057f",
+        "experiments/008-b-two-block-clip/protocol.json": "3f81e34de2bab1c952af6092b846a9810ba4cc9789ff325eba2f9ced7d549489",
+        "experiments/008-b-two-block-clip/environment-008.json": "ef369c6b4361c49ac452b4911180d0e35c54118d5291b11693644445efc9d038",
+        "experiments/008-b-two-block-clip/comparison-008.json": "6cdf27c5812a75765c7862c90a5843ad7d2c35e9edb9a91f9afa07248b0493e8"
+      }
+    },
+    "B7": {
+      "all_numeric_outputs_and_frozen_metadata_byte_preserved": true,
+      "files_sha256": {
+        "experiments/009-b-full-visual-clip/results/B7/metrics.json": "c9d918b223915397600bfcefaf28826769e9af3945042b9b5166dd17b6ebfb4e",
+        "experiments/009-b-full-visual-clip/results/B7/dev_predictions_seed1.csv": "df101138b1e007a614fca02b2e60cf503b6e3751c3d47c88aff0f4b47373119b",
+        "experiments/009-b-full-visual-clip/results/B7/dev_predictions_seed0.csv": "1ff544c6f97800650bd188dbfd893b63a925ce45d1f8ef5e8324caffcc243739",
+        "experiments/009-b-full-visual-clip/results/B7/dev_predictions_seed2.csv": "86bab2226a74c17521bdcb372db39e6c50f9399f012868f648d6b5b527391fb8",
+        "experiments/009-b-full-visual-clip/results/B7/training_log.csv": "b25ba80375c1221aef3c016df93f2e037ff6f2f9f6de08a8064ddb5477960ecc",
+        "experiments/009-b-full-visual-clip/protocol.json": "bed4acdaf7189385ef7e6e1fd00eddeecc35d7af09a4ae8cc6e3320ff6918b69",
+        "experiments/009-b-full-visual-clip/environment-009.json": "ad92a0292292e3b423a6eafba4c0294bff865fd561b1e45ebaebc260bbf2cadb",
+        "experiments/009-b-full-visual-clip/comparison-009.json": "afa310df93a62abb09f203319123b75b016d8036b28590fd55e554ed2341a2ec"
+      }
+    },
+    "B8": {
+      "all_numeric_outputs_and_frozen_metadata_byte_preserved": true,
+      "files_sha256": {
+        "experiments/010-b-gated-residual/results/B8/metrics.json": "e5909f890582930580ef388e1fed879a733008b48d17d7fbca46d4a20e747a96",
+        "experiments/010-b-gated-residual/results/B8/dev_predictions_seed1.csv": "e2159c6e43ca338e992f188320a2894a3328fa3249c458abb1217e579297d267",
+        "experiments/010-b-gated-residual/results/B8/dev_predictions_seed0.csv": "e04d4d19d0c73fd8a371bb53c5ce242d087e039f25acc4f887f028565493b8fe",
+        "experiments/010-b-gated-residual/results/B8/dev_predictions_seed2.csv": "74285c7d249701a81a6967d2c9130a6ef6a5f27fc6aeb397693d3f5c603331a4",
+        "experiments/010-b-gated-residual/results/B8/training_log.csv": "8a28fbbfb29863d23c5677a2278b28aed01228c1ac68939f8b655a26ddfacc70",
+        "experiments/010-b-gated-residual/protocol.json": "3907fddb159d840705fc9e366dae7247f1014c624a7b2a50941f600ccff33605",
+        "experiments/010-b-gated-residual/environment-010.json": "76e99ce1f1c97bdae36235e72e0045ee94222277a533a918187e5b403f32d45f",
+        "experiments/010-b-gated-residual/comparison-010.json": "c24bdce8d19135b06c385824ed558b9340565b88193d4f4e74cbe0fbe7043769"
+      }
+    },
+    "B9": {
+      "all_numeric_outputs_and_frozen_metadata_byte_preserved": true,
+      "files_sha256": {
+        "experiments/011-b-log-huber/results/B9/metrics.json": "955d75bf690767dcf9db7ec051f0ef14eb5b950c4dae4500091bbf7187300aa2",
+        "experiments/011-b-log-huber/results/B9/dev_predictions_seed1.csv": "f0781b8aec3f7033c8046f2e74dd5fea1be5a14a9aa5689017ba44c86f4fcb2b",
+        "experiments/011-b-log-huber/results/B9/dev_predictions_seed0.csv": "aab7fe792dd9e934c46201d0bd330ff836f8bc125563acf02cc53fc9b211e769",
+        "experiments/011-b-log-huber/results/B9/dev_predictions_seed2.csv": "42e9b686af49ed3456d5a66987174262a9c677ad25858fe5c720049f57f9d87d",
+        "experiments/011-b-log-huber/results/B9/training_log.csv": "f3dc5bcdea5643916566eb921bd20ccebe5089f0433d70b7d98f95839dde2509",
+        "experiments/011-b-log-huber/protocol.json": "df9223753a50b786af806bb4d155f4b5eaeda3184138c6ce0d4c08f4c4306e03",
+        "experiments/011-b-log-huber/environment-011.json": "8c724ca7a3339ab303dd252de36e8807f485f39c607e65669e57c17c52bd1354",
+        "experiments/011-b-log-huber/comparison-011.json": "ef123d02b9a8edacd36432624d2f5cbfb6d840952b8b0ea611cf38bf447c901b"
+      }
+    },
+    "B10": {
+      "all_numeric_outputs_and_frozen_metadata_byte_preserved": true,
+      "files_sha256": {
+        "experiments/012-b-energy-consistency/results/B10/metrics.json": "486a21ffd34c8df1a5a4b0c2ac959380a7a9aa21d91646dc52f29ed1f16a1b9f",
+        "experiments/012-b-energy-consistency/results/B10/dev_predictions_seed1.csv": "acd8e46ae5516ee9ac1ac689b32a6027a6f0746edc48e581fe046661e9acb248",
+        "experiments/012-b-energy-consistency/results/B10/dev_predictions_seed0.csv": "644028c360ae1428e308d88d2f4dad67320ca8c8aedde3f5bf8c260de28bc8a3",
+        "experiments/012-b-energy-consistency/results/B10/dev_predictions_seed2.csv": "822c091430f46249409788076726f06fb3c2c53b19460efa94459611cb616e4c",
+        "experiments/012-b-energy-consistency/results/B10/training_log.csv": "d5f36a3dca6ebe8225fb4aea427d14c63521e0641a783cddae565468a44a5978",
+        "experiments/012-b-energy-consistency/protocol.json": "1b13eab9e7d081db0b2b82278f9f365d3f2e8fe89947707c4124c330f5c4828f",
+        "experiments/012-b-energy-consistency/environment-012.json": "f86ffbf3055788bbe231d1576303b8d068529251bc41d5b468f12a10b38235f1",
+        "experiments/012-b-energy-consistency/comparison-012.json": "5fea17d8e6af81ab974b6f5fef30934d4836fb03f93f031111a7148c429e104d"
+      }
+    }
+  },
+  "workspace_preparer": {
+    "read_only_numeric_review": "passed",
+    "optional_private_git_initialization": "passed",
+    "shared_source_fingerprints": 30,
+    "verbatim_added_source_files": 22
+  },
+  "packaging_checks": {
+    "python_ast": "passed",
+    "json_parse": "passed",
+    "markdown_links": "passed",
+    "artifact_and_private_name_scan": "passed"
+  },
+  "historical_vs_packaging": "Original model/unit/smoke/reload evidence is retained; these are new numeric and packaging checks, not new model training.",
+  "git_push_performed": false,
+  "pr_opened": false,
+  "teammate_review": "pending",
+  "installed_layout_numeric_recheck": "passed",
+  "numeric_recheck_environment": {
+    "python": "3.10.12",
+    "numpy": "2.2.6",
+    "model_inference_performed": false
+  }
+}

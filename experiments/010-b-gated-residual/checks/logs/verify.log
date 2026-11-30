@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "execution_commit": "7d594d3193c0a976133df47baf6cdc42c2199768",
+  "all_three_seeds_verified": true,
+  "training_log_rows": 90,
+  "n_dev": 538,
+  "n_dev_groups": 182,
+  "final_test_accessed": false,
+  "csv_rounding_tolerances": {
+    "normalized_mae": 0.0001,
+    "physical_mae": 0.002,
+    "bootstrap_endpoints": 0.0002
+  },
+  "per_seed": {
+    "0": {
+      "normalized_nutrient_mae_from_csv": 0.3278473136902197,
+      "best_epoch": 27,
+      "n_dev_predictions": 538,
+      "paired_B4_comparison_recomputed": true
+    },
+    "1": {
+      "normalized_nutrient_mae_from_csv": 0.33113418302202324,
+      "best_epoch": 16,
+      "n_dev_predictions": 538,
+      "paired_B4_comparison_recomputed": true
+    },
+    "2": {
+      "normalized_nutrient_mae_from_csv": 0.33306569038054845,
+      "best_epoch": 21,
+      "n_dev_predictions": 538,
+      "paired_B4_comparison_recomputed": true
+    }
+  }
+}

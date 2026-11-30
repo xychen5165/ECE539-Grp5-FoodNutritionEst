@@ -1,0 +1,32 @@
+{
+  "condition": "B7",
+  "base_main_commit": "94e6ba091545208d17358ef61220b5f0b40dc1cd",
+  "execution_commit": "e0098733923487259c8f9e5b0b0b727a88660318",
+  "scope": "Record-only integration. No rerun; no model/data/split/product changes; no GitHub publication.",
+  "numeric_outputs": "Copied byte-for-byte; original execution environment/source SHA are retained.",
+  "code": "Verbatim executed files in code/; their original repository-relative layout is restored by the shared workspace preparer.",
+  "protocol": "Original frozen protocol copied unchanged. It describes the historical run, not this packaging commit.",
+  "raw_artifact_manifest": "Preserved as historical evidence; its old relative paths are not the new package layout.",
+  "source_files": {
+    "B_nutrition_estimation/train_full_visual_clip.py": {
+      "package_path": "experiments/009-b-full-visual-clip/code/B_nutrition_estimation/train_full_visual_clip.py",
+      "sha256": "bf9511ccffd72745241c275fb426b444a5f29394dcf60fbe933ff1a2effcc63a"
+    },
+    "B_nutrition_estimation/preflight_full_visual_clip.py": {
+      "package_path": "experiments/009-b-full-visual-clip/code/B_nutrition_estimation/preflight_full_visual_clip.py",
+      "sha256": "d72f1f7bb656608f9ba9ea367a1a53edf834dbf889bf25422da7b01e8d7066a8"
+    },
+    "B_nutrition_estimation/compare_full_visual_clip.py": {
+      "package_path": "experiments/009-b-full-visual-clip/code/B_nutrition_estimation/compare_full_visual_clip.py",
+      "sha256": "e42eecbb9e19b32b6000c66f25eab920208a1d3ad669c297a1bd3ab81726420f"
+    },
+    "B_nutrition_estimation/run_b7_pipeline.py": {
+      "package_path": "experiments/009-b-full-visual-clip/code/B_nutrition_estimation/run_b7_pipeline.py",
+      "sha256": "3feb2130bd951eab4759456233e95434661462881cca04a9050b1ab338f53e95"
+    },
+    "tests/test_b7_full_visual_clip.py": {
+      "package_path": "experiments/009-b-full-visual-clip/code/tests/test_b7_full_visual_clip.py",
+      "sha256": "5d6bb614e3f8df2ac76b85b7c6423503effa18d751c606da8ad11288e9052872"
+    }
+  }
+}

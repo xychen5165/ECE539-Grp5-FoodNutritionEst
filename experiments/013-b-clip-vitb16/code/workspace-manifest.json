@@ -1,0 +1,85 @@
+{
+  "source_files": {
+    "tests/test_b11_vitb16.py": {
+      "package_path": "experiments/013-b-clip-vitb16/code/tests/test_b11_vitb16.py",
+      "sha256": "7d8b38e8ba6ab5164ece51e8f26f462a33436c9c295456c921442fb979106dbb"
+    },
+    "B_nutrition_estimation/compare_vitb16.py": {
+      "package_path": "experiments/013-b-clip-vitb16/code/B_nutrition_estimation/compare_vitb16.py",
+      "sha256": "f57b760be9a8aab46359e2515f5821a95c285d1ef9a5e8f9bd6511f4b96ad017"
+    },
+    "B_nutrition_estimation/train_vitb16_clip.py": {
+      "package_path": "experiments/014-b-mass-density/code/B_nutrition_estimation/train_vitb16_clip.py",
+      "sha256": "82b5f4da6ef0d5ba5883de5bdbe25c4b3dff93bf4432028ca7faa850dd15484f"
+    },
+    "B_nutrition_estimation/verify_vitb16_results.py": {
+      "package_path": "experiments/013-b-clip-vitb16/code/B_nutrition_estimation/verify_vitb16_results.py",
+      "sha256": "2c552ff27cb8522c1fc0f746d442f27eab187598ce18f7ae6f223c4ea77f8bab"
+    },
+    "B_nutrition_estimation/run_vitb16_pipeline.py": {
+      "package_path": "experiments/013-b-clip-vitb16/code/B_nutrition_estimation/run_vitb16_pipeline.py",
+      "sha256": "c8ce11860fdc0e95cc5dd4e556186894718dc52aab1d920729fdce765c9bc861"
+    },
+    "B_nutrition_estimation/compare_full_visual_clip.py": {
+      "package_path": "experiments/014-b-mass-density/code/B_nutrition_estimation/compare_full_visual_clip.py",
+      "sha256": "e42eecbb9e19b32b6000c66f25eab920208a1d3ad669c297a1bd3ab81726420f"
+    },
+    "B_nutrition_estimation/verify_b6_inputs.py": {
+      "package_path": "experiments/013-b-clip-vitb16/code/B_nutrition_estimation/verify_b6_inputs.py",
+      "sha256": "edec524347021a43ef10c9179f484776114db9eb88d0ab2b24315000fa2708bd"
+    },
+    "B_nutrition_estimation/extract_vitb16_features.py": {
+      "package_path": "experiments/013-b-clip-vitb16/code/B_nutrition_estimation/extract_vitb16_features.py",
+      "sha256": "bd116c3be3937c39e00ebf6a08cdee51c1a85c42d1a5c103367dd64068870aec"
+    },
+    "B_nutrition_estimation/train_input_comparison.py": {
+      "package_path": "experiments/014-b-mass-density/code/B_nutrition_estimation/train_input_comparison.py",
+      "sha256": "b23b046edf2a7c1c0308a5c5745f14815f51f8ad17ddc0dda655e49f22272d75"
+    },
+    "B_nutrition_estimation/compare_input_conditions.py": {
+      "package_path": "experiments/014-b-mass-density/code/B_nutrition_estimation/compare_input_conditions.py",
+      "sha256": "4a3218579eb85ce1a128dd7716a7096a7374286b132d865b198d27a8d1ad13a5"
+    },
+    "B_nutrition_estimation/train_two_block_clip.py": {
+      "package_path": "experiments/014-b-mass-density/code/B_nutrition_estimation/train_two_block_clip.py",
+      "sha256": "48a0e644caa34e02798e9f0d4f5a0c51ddb977d97ce3448b6700002ec139f6c9"
+    },
+    "B_nutrition_estimation/extract_clip_features.py": {
+      "package_path": "experiments/014-b-mass-density/code/B_nutrition_estimation/extract_clip_features.py",
+      "sha256": "2bbe0fcd0535a4951df5ed7ccf39beb4467e272f752cda04b5f5f39f59405cdb"
+    },
+    "B_nutrition_estimation/preflight_vitb16.py": {
+      "package_path": "experiments/013-b-clip-vitb16/code/B_nutrition_estimation/preflight_vitb16.py",
+      "sha256": "c013e81a467f623cce029663eed11ede04f5f69a7c7c4eed65376aa7171f8a68"
+    },
+    "src/evaluate.py": {
+      "package_path": "experiments/014-b-mass-density/code/src/evaluate.py",
+      "sha256": "1949ce6cf1955abd62d123c9551c4f4af64252d15ddebd3519140deaaae66a80"
+    },
+    "experiments/014-b-mass-density/protocol.json": {
+      "package_path": "experiments/014-b-mass-density/protocol.json",
+      "sha256": "2ab6dc79f24f0278cdf9c567bdf47e6df591afcc2840adfc7a18b1f685739726"
+    },
+    "tests/test_b12_mass_density.py": {
+      "package_path": "experiments/014-b-mass-density/code/tests/test_b12_mass_density.py",
+      "sha256": "e7fd7299332731babd989caf7406ac59b6fed4edb44cc6af3567fa8adaf5d14d"
+    },
+    "B_nutrition_estimation/run_mass_density_pipeline.py": {
+      "package_path": "experiments/014-b-mass-density/code/B_nutrition_estimation/run_mass_density_pipeline.py",
+      "sha256": "442dfb1dff65a099d4b684c9d43662e5393055612301f597ada206ca1c7b346d"
+    },
+    "B_nutrition_estimation/compare_mass_density.py": {
+      "package_path": "experiments/014-b-mass-density/code/B_nutrition_estimation/compare_mass_density.py",
+      "sha256": "76f64ac91221b204222bbc7b2c4bdbf998a8eaef453f3099fa42c9d3327830dd"
+    },
+    "B_nutrition_estimation/train_mass_density.py": {
+      "package_path": "experiments/014-b-mass-density/code/B_nutrition_estimation/train_mass_density.py",
+      "sha256": "ab20045d7203e0b3d488e98724802e453217235d5a7c94bb3c4c11506045d2b8"
+    }
+  },
+  "cases": {
+    "B11": "013-b-clip-vitb16",
+    "B12": "014-b-mass-density"
+  },
+  "note": "Restores new exact sources over a separate workspace from the unchanged 008 preparer. Does not alter checkout, read final test, load weights or train."
+}
