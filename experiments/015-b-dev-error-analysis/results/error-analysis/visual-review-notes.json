@@ -1,0 +1,186 @@
+{
+  "n_cases": 20,
+  "n_distinct_groups": 20,
+  "observations": [
+    {
+      "dish_id": "dish_1563476577",
+      "plate_group": "group_01627",
+      "selection": "worst",
+      "observation": "Main visible food appears retained. No obvious loss of a major portion; exact pixel coverage cannot be established visually.",
+      "major_visible_food_loss_observed": false,
+      "neighboring_plate_food_in_crop_observed": false,
+      "not_a_ground_truth_pass_fail_label": true
+    },
+    {
+      "dish_id": "dish_1568401090",
+      "plate_group": "group_01942",
+      "selection": "worst",
+      "observation": "Main visible food appears retained. No obvious loss of a major portion; exact pixel coverage cannot be established visually.",
+      "major_visible_food_loss_observed": false,
+      "neighboring_plate_food_in_crop_observed": false,
+      "not_a_ground_truth_pass_fail_label": true
+    },
+    {
+      "dish_id": "dish_1565203094",
+      "plate_group": "group_01769",
+      "selection": "worst",
+      "observation": "Main visible food appears retained. No obvious loss of a major portion; exact pixel coverage cannot be established visually.",
+      "major_visible_food_loss_observed": false,
+      "neighboring_plate_food_in_crop_observed": false,
+      "not_a_ground_truth_pass_fail_label": true
+    },
+    {
+      "dish_id": "dish_1566501153",
+      "plate_group": "group_01855",
+      "selection": "worst",
+      "observation": "Main visible food appears retained. No obvious loss of a major portion; exact pixel coverage cannot be established visually.",
+      "major_visible_food_loss_observed": false,
+      "neighboring_plate_food_in_crop_observed": false,
+      "not_a_ground_truth_pass_fail_label": true
+    },
+    {
+      "dish_id": "dish_1563827482",
+      "plate_group": "group_01666",
+      "selection": "worst",
+      "observation": "Main visible food appears retained. No obvious loss of a major portion; exact pixel coverage cannot be established visually.",
+      "major_visible_food_loss_observed": false,
+      "neighboring_plate_food_in_crop_observed": false,
+      "not_a_ground_truth_pass_fail_label": true
+    },
+    {
+      "dish_id": "dish_1558379876",
+      "plate_group": "group_00905",
+      "selection": "worst",
+      "observation": "Main visible food appears retained. No obvious loss of a major portion; exact pixel coverage cannot be established visually.",
+      "major_visible_food_loss_observed": false,
+      "neighboring_plate_food_in_crop_observed": false,
+      "not_a_ground_truth_pass_fail_label": true
+    },
+    {
+      "dish_id": "dish_1558725193",
+      "plate_group": "group_01142",
+      "selection": "worst",
+      "observation": "Main visible food appears retained. No obvious loss of a major portion; exact pixel coverage cannot be established visually. Tiny peripheral items and exact edge coverage are uncertain.",
+      "major_visible_food_loss_observed": false,
+      "neighboring_plate_food_in_crop_observed": false,
+      "not_a_ground_truth_pass_fail_label": true
+    },
+    {
+      "dish_id": "dish_1563389153",
+      "plate_group": "group_01610",
+      "selection": "worst",
+      "observation": "Main visible food appears retained. No obvious loss of a major portion; exact pixel coverage cannot be established visually.",
+      "major_visible_food_loss_observed": false,
+      "neighboring_plate_food_in_crop_observed": false,
+      "not_a_ground_truth_pass_fail_label": true
+    },
+    {
+      "dish_id": "dish_1568666329",
+      "plate_group": "group_01950",
+      "selection": "worst",
+      "observation": "Main visible food appears retained. No obvious loss of a major portion; exact pixel coverage cannot be established visually.",
+      "major_visible_food_loss_observed": false,
+      "neighboring_plate_food_in_crop_observed": false,
+      "not_a_ground_truth_pass_fail_label": true
+    },
+    {
+      "dish_id": "dish_1562180157",
+      "plate_group": "group_01461",
+      "selection": "worst",
+      "observation": "Main visible food appears retained. No obvious loss of a major portion; exact pixel coverage cannot be established visually.",
+      "major_visible_food_loss_observed": false,
+      "neighboring_plate_food_in_crop_observed": false,
+      "not_a_ground_truth_pass_fail_label": true
+    },
+    {
+      "dish_id": "dish_1565118029",
+      "plate_group": "group_01760",
+      "selection": "worst",
+      "observation": "Main visible food appears retained. No obvious loss of a major portion; exact pixel coverage cannot be established visually.",
+      "major_visible_food_loss_observed": false,
+      "neighboring_plate_food_in_crop_observed": false,
+      "not_a_ground_truth_pass_fail_label": true
+    },
+    {
+      "dish_id": "dish_1566934487",
+      "plate_group": "group_01884",
+      "selection": "worst",
+      "observation": "Main visible food appears retained. No obvious loss of a major portion; exact pixel coverage cannot be established visually.",
+      "major_visible_food_loss_observed": false,
+      "neighboring_plate_food_in_crop_observed": false,
+      "not_a_ground_truth_pass_fail_label": true
+    },
+    {
+      "dish_id": "dish_1565370004",
+      "plate_group": "group_01775",
+      "selection": "regression",
+      "observation": "Main visible food appears retained. No obvious loss of a major portion; exact pixel coverage cannot be established visually.",
+      "major_visible_food_loss_observed": false,
+      "neighboring_plate_food_in_crop_observed": false,
+      "not_a_ground_truth_pass_fail_label": true
+    },
+    {
+      "dish_id": "dish_1565726949",
+      "plate_group": "group_01798",
+      "selection": "regression",
+      "observation": "Main visible food appears retained. No obvious loss of a major portion; exact pixel coverage cannot be established visually.",
+      "major_visible_food_loss_observed": false,
+      "neighboring_plate_food_in_crop_observed": false,
+      "not_a_ground_truth_pass_fail_label": true
+    },
+    {
+      "dish_id": "dish_1562691538",
+      "plate_group": "group_01491",
+      "selection": "regression",
+      "observation": "Main white food remains, but neighboring-plate food is visible on the left of the crop. Candidate confound; causal impact is untested.",
+      "major_visible_food_loss_observed": false,
+      "neighboring_plate_food_in_crop_observed": true,
+      "not_a_ground_truth_pass_fail_label": true
+    },
+    {
+      "dish_id": "dish_1558458584",
+      "plate_group": "group_00926",
+      "selection": "regression",
+      "observation": "Main visible food appears retained. No obvious loss of a major portion; exact pixel coverage cannot be established visually.",
+      "major_visible_food_loss_observed": false,
+      "neighboring_plate_food_in_crop_observed": false,
+      "not_a_ground_truth_pass_fail_label": true
+    },
+    {
+      "dish_id": "dish_1565638323",
+      "plate_group": "group_01783",
+      "selection": "improvement",
+      "observation": "Main visible food appears retained. No obvious loss of a major portion; exact pixel coverage cannot be established visually.",
+      "major_visible_food_loss_observed": false,
+      "neighboring_plate_food_in_crop_observed": false,
+      "not_a_ground_truth_pass_fail_label": true
+    },
+    {
+      "dish_id": "dish_1563567663",
+      "plate_group": "group_01650",
+      "selection": "improvement",
+      "observation": "Main visible food appears retained. No obvious loss of a major portion; exact pixel coverage cannot be established visually. Tiny peripheral items and exact edge coverage are uncertain.",
+      "major_visible_food_loss_observed": false,
+      "neighboring_plate_food_in_crop_observed": false,
+      "not_a_ground_truth_pass_fail_label": true
+    },
+    {
+      "dish_id": "dish_1562094730",
+      "plate_group": "group_01443",
+      "selection": "improvement",
+      "observation": "Main visible food appears retained. No obvious loss of a major portion; exact pixel coverage cannot be established visually.",
+      "major_visible_food_loss_observed": false,
+      "neighboring_plate_food_in_crop_observed": false,
+      "not_a_ground_truth_pass_fail_label": true
+    },
+    {
+      "dish_id": "dish_1563302420",
+      "plate_group": "group_01590",
+      "selection": "improvement",
+      "observation": "Main visible food appears retained. No obvious loss of a major portion; exact pixel coverage cannot be established visually.",
+      "major_visible_food_loss_observed": false,
+      "neighboring_plate_food_in_crop_observed": false,
+      "not_a_ground_truth_pass_fail_label": true
+    }
+  ]
+}

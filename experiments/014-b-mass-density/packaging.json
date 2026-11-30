@@ -1,0 +1,261 @@
+{
+  "condition": "B12",
+  "base_branch": "yifei/ab-combined-experiments",
+  "base_commit": "8907056ad10c46d270850d43547359df2801de87",
+  "execution_commit": "5bbcb2a85019db2ab199d3575afbaa36f321cf4b",
+  "scope": "Record-only integration into experiments/. No retraining, product changes, split changes or test evaluation.",
+  "copied_files": {
+    "protocol.json": {
+      "export_path": "b12/historical-experiment/protocol.json",
+      "sha256": "2ab6dc79f24f0278cdf9c567bdf47e6df591afcc2840adfc7a18b1f685739726",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/source/experiments/014-b-mass-density/protocol.json"
+    },
+    "checks/original-protocol-readme.md": {
+      "export_path": "b12/historical-experiment/README.md",
+      "sha256": "d594a6d90eb226ea51fc5afdb6ab93e8e8ea460100bea8f182ace1b34c02881d",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/source/experiments/014-b-mass-density/README.md"
+    },
+    "environment.json": {
+      "export_path": "b12/run/environment.json",
+      "sha256": "d6c3ae8f06758315976104224ec6bbfe315cda9c232e7be1655b7c68309ec364",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/run/environment.json"
+    },
+    "comparison.json": {
+      "export_path": "b12/run/comparison.json",
+      "sha256": "0ab10dc6231db2eb802f316d716d2e02b8869de8b3fd1d9d3ea69a80d7561358",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/run/comparison.json"
+    },
+    "checks/status.json": {
+      "export_path": "b12/run/status.json",
+      "sha256": "2285982c729cd013142a9fc5eb67ec6a08297f761d58bd15bd9584c961729270",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/run/status.json"
+    },
+    "checks/verification.json": {
+      "export_path": "b12/run/verification.json",
+      "sha256": "c885e1549944fe0f1026a41d923c8ede80a2cf22ff37418e4f116d6aac8480c8",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/run/verification.json"
+    },
+    "checks/data-preflight.json": {
+      "export_path": "b12/run/data-preflight.json",
+      "sha256": "3bc3e88733adc6d19c0d6bd6ae5b1cffd93e46c73189d4e63f5eb0f0428f6d18",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/run/data-preflight.json"
+    },
+    "checks/logs/whitespace.log": {
+      "export_path": "b12/run/logs/whitespace.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/run/logs/whitespace.log"
+    },
+    "checks/logs/unit_tests.log": {
+      "export_path": "b12/run/logs/unit_tests.log",
+      "sha256": "016d20908ac452f6e4c154ff2c7a982ef0b549863a74a16521c5d8cbb7b3bd0d",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/run/logs/unit_tests.log"
+    },
+    "checks/logs/smoke.log": {
+      "export_path": "b12/run/logs/smoke.log",
+      "sha256": "ca317db08cde3095d2394e0a8554f309eb4fb72d683b1e03426113e239ddfdd7",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/run/logs/smoke.log"
+    },
+    "checks/logs/compile.log": {
+      "export_path": "b12/run/logs/compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/run/logs/compile.log"
+    },
+    "checks/logs/verify_inputs.log": {
+      "export_path": "b12/run/logs/verify_inputs.log",
+      "sha256": "74af0fe175bea5445b3041eb165b21fd1310617175d9ec8fa16e4e6927da3244",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/run/logs/verify_inputs.log"
+    },
+    "checks/logs/train.log": {
+      "export_path": "b12/run/logs/train.log",
+      "sha256": "681b069db4518896ea018f15a504954c52aea18027dc2291b430389dae878177",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/run/logs/train.log"
+    },
+    "checks/logs/verify_compare.log": {
+      "export_path": "b12/run/logs/verify_compare.log",
+      "sha256": "0ab10dc6231db2eb802f316d716d2e02b8869de8b3fd1d9d3ea69a80d7561358",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/run/logs/verify_compare.log"
+    },
+    "checks/smoke_metrics.json": {
+      "export_path": "b12/smoke/metrics.json",
+      "sha256": "bccd42fc33b2b1eb130f043f57d9b225af85420545e2adf407eb91fd833b0a36",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/run/smoke/B12/metrics.json"
+    },
+    "results/B12/metrics.json": {
+      "export_path": "b12/run/results/B12/metrics.json",
+      "sha256": "cd9174ea47490f47c52476937aa47547a0c324d8f8e03554a63aef7497fb74c3",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/run/results/B12/metrics.json"
+    },
+    "results/B12/dev_predictions_seed1.csv": {
+      "export_path": "b12/run/results/B12/dev_predictions_seed1.csv",
+      "sha256": "da5b53f7fbcbc05db924ef8b902fd6cb566d0cb9a7da3793c608c6efcfcdd31d",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/run/results/B12/dev_predictions_seed1.csv"
+    },
+    "results/B12/dev_predictions_seed0.csv": {
+      "export_path": "b12/run/results/B12/dev_predictions_seed0.csv",
+      "sha256": "3b193ecaeca6c3f455fba139fc411e47ef89d7adcb53c6664535c53821ac7c55",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/run/results/B12/dev_predictions_seed0.csv"
+    },
+    "results/B12/dev_predictions_seed2.csv": {
+      "export_path": "b12/run/results/B12/dev_predictions_seed2.csv",
+      "sha256": "c787fba0ba9dd1617411a5322b87fe08755b7881b141015a13c529324aa756a7",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/run/results/B12/dev_predictions_seed2.csv"
+    },
+    "results/B12/training_log.csv": {
+      "export_path": "b12/run/results/B12/training_log.csv",
+      "sha256": "804c24204fc290ae6ebecad689f0763fe6608cec6dd29c2b67883aa85625ec95",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/run/results/B12/training_log.csv"
+    },
+    "results/B12/dev_density_seed0.csv": {
+      "export_path": "b12/run/results/B12/dev_density_seed0.csv",
+      "sha256": "1f3b2906ef4a6bde39a3d657c4f3f953560fbf31da08b2bf2caba6ed34f62408",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/run/results/B12/dev_density_seed0.csv"
+    },
+    "results/B12/dev_density_seed1.csv": {
+      "export_path": "b12/run/results/B12/dev_density_seed1.csv",
+      "sha256": "465959502ad8961c025a8e0016a98f67d16211f3a04fb02e2e157f86c44cc910",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/run/results/B12/dev_density_seed1.csv"
+    },
+    "results/B12/dev_density_seed2.csv": {
+      "export_path": "b12/run/results/B12/dev_density_seed2.csv",
+      "sha256": "a8760f38f43987ca9184b05a6dd92dbd0cde14cf8bc00c8205c689db3e449945",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/run/results/B12/dev_density_seed2.csv"
+    },
+    "checks/original-checkpoint-manifest.json": {
+      "export_path": "b12/run/checkpoint-manifest.json",
+      "sha256": "0f75127389945d13b8f803e435f8b0afe1739b8b24d673a44a9b6818794b963a",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/run/checkpoint-manifest.json"
+    },
+    "learning_curves.png": {
+      "export_path": "b12/report/development-curves.png",
+      "sha256": "a001aa59a9908ddf978cc887c9d25b4aab3f360091c03030ae25bfaa4e9529d1",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/report/development-curves.png"
+    },
+    "checks/original-result-report.md": {
+      "export_path": "b12/report/README.md",
+      "sha256": "86c15492ffae04a11112797e225c8ae0b08146f6ff70dd8da4c9a709edb0502b",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/report/README.md"
+    },
+    "checks/mass-strata-diagnostic.csv": {
+      "export_path": "b12/report/mass-strata-diagnostic.csv",
+      "sha256": "11cfcc19aebdd2b9fa6e2582b1f6ae296eaa5bb10d01d70cdc44b3a499374c46",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/report/mass-strata-diagnostic.csv"
+    },
+    "code/tests/test_b12_mass_density.py": {
+      "export_path": "b12/source/tests/test_b12_mass_density.py",
+      "sha256": "e7fd7299332731babd989caf7406ac59b6fed4edb44cc6af3567fa8adaf5d14d",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/source/tests/test_b12_mass_density.py"
+    },
+    "code/B_nutrition_estimation/run_mass_density_pipeline.py": {
+      "export_path": "b12/source/B_nutrition_estimation/run_mass_density_pipeline.py",
+      "sha256": "442dfb1dff65a099d4b684c9d43662e5393055612301f597ada206ca1c7b346d",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/source/B_nutrition_estimation/run_mass_density_pipeline.py"
+    },
+    "code/B_nutrition_estimation/compare_mass_density.py": {
+      "export_path": "b12/source/B_nutrition_estimation/compare_mass_density.py",
+      "sha256": "76f64ac91221b204222bbc7b2c4bdbf998a8eaef453f3099fa42c9d3327830dd",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/source/B_nutrition_estimation/compare_mass_density.py"
+    },
+    "code/B_nutrition_estimation/train_vitb16_clip.py": {
+      "export_path": "b12/source/B_nutrition_estimation/train_vitb16_clip.py",
+      "sha256": "82b5f4da6ef0d5ba5883de5bdbe25c4b3dff93bf4432028ca7faa850dd15484f",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/source/B_nutrition_estimation/train_vitb16_clip.py"
+    },
+    "code/B_nutrition_estimation/compare_full_visual_clip.py": {
+      "export_path": "b12/source/B_nutrition_estimation/compare_full_visual_clip.py",
+      "sha256": "e42eecbb9e19b32b6000c66f25eab920208a1d3ad669c297a1bd3ab81726420f",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/source/B_nutrition_estimation/compare_full_visual_clip.py"
+    },
+    "code/B_nutrition_estimation/train_mass_density.py": {
+      "export_path": "b12/source/B_nutrition_estimation/train_mass_density.py",
+      "sha256": "ab20045d7203e0b3d488e98724802e453217235d5a7c94bb3c4c11506045d2b8",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/source/B_nutrition_estimation/train_mass_density.py"
+    },
+    "code/B_nutrition_estimation/train_input_comparison.py": {
+      "export_path": "b12/source/B_nutrition_estimation/train_input_comparison.py",
+      "sha256": "b23b046edf2a7c1c0308a5c5745f14815f51f8ad17ddc0dda655e49f22272d75",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/source/B_nutrition_estimation/train_input_comparison.py"
+    },
+    "code/B_nutrition_estimation/compare_input_conditions.py": {
+      "export_path": "b12/source/B_nutrition_estimation/compare_input_conditions.py",
+      "sha256": "4a3218579eb85ce1a128dd7716a7096a7374286b132d865b198d27a8d1ad13a5",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/source/B_nutrition_estimation/compare_input_conditions.py"
+    },
+    "code/B_nutrition_estimation/train_two_block_clip.py": {
+      "export_path": "b12/source/B_nutrition_estimation/train_two_block_clip.py",
+      "sha256": "48a0e644caa34e02798e9f0d4f5a0c51ddb977d97ce3448b6700002ec139f6c9",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/source/B_nutrition_estimation/train_two_block_clip.py"
+    },
+    "code/B_nutrition_estimation/extract_clip_features.py": {
+      "export_path": "b12/source/B_nutrition_estimation/extract_clip_features.py",
+      "sha256": "2bbe0fcd0535a4951df5ed7ccf39beb4467e272f752cda04b5f5f39f59405cdb",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/source/B_nutrition_estimation/extract_clip_features.py"
+    },
+    "code/src/evaluate.py": {
+      "export_path": "b12/source/src/evaluate.py",
+      "sha256": "1949ce6cf1955abd62d123c9551c4f4af64252d15ddebd3519140deaaae66a80",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/source/src/evaluate.py"
+    },
+    "code/historical_scripts/launch.sh": {
+      "export_path": "b12/external-scripts/launch.sh",
+      "sha256": "dddb0005a57149335f3599ef9f9a0b5411b49ef575f6807fceb6e7a8dab34b4f",
+      "server_path": "/home/yuyf/cs539/b12-mass-density-20261129/launch.sh"
+    }
+  },
+  "source_files": {
+    "B_nutrition_estimation/train_vitb16_clip.py": {
+      "package_path": "experiments/014-b-mass-density/code/B_nutrition_estimation/train_vitb16_clip.py",
+      "sha256": "82b5f4da6ef0d5ba5883de5bdbe25c4b3dff93bf4432028ca7faa850dd15484f"
+    },
+    "B_nutrition_estimation/compare_full_visual_clip.py": {
+      "package_path": "experiments/014-b-mass-density/code/B_nutrition_estimation/compare_full_visual_clip.py",
+      "sha256": "e42eecbb9e19b32b6000c66f25eab920208a1d3ad669c297a1bd3ab81726420f"
+    },
+    "B_nutrition_estimation/train_input_comparison.py": {
+      "package_path": "experiments/014-b-mass-density/code/B_nutrition_estimation/train_input_comparison.py",
+      "sha256": "b23b046edf2a7c1c0308a5c5745f14815f51f8ad17ddc0dda655e49f22272d75"
+    },
+    "B_nutrition_estimation/compare_input_conditions.py": {
+      "package_path": "experiments/014-b-mass-density/code/B_nutrition_estimation/compare_input_conditions.py",
+      "sha256": "4a3218579eb85ce1a128dd7716a7096a7374286b132d865b198d27a8d1ad13a5"
+    },
+    "B_nutrition_estimation/train_two_block_clip.py": {
+      "package_path": "experiments/014-b-mass-density/code/B_nutrition_estimation/train_two_block_clip.py",
+      "sha256": "48a0e644caa34e02798e9f0d4f5a0c51ddb977d97ce3448b6700002ec139f6c9"
+    },
+    "B_nutrition_estimation/extract_clip_features.py": {
+      "package_path": "experiments/014-b-mass-density/code/B_nutrition_estimation/extract_clip_features.py",
+      "sha256": "2bbe0fcd0535a4951df5ed7ccf39beb4467e272f752cda04b5f5f39f59405cdb"
+    },
+    "src/evaluate.py": {
+      "package_path": "experiments/014-b-mass-density/code/src/evaluate.py",
+      "sha256": "1949ce6cf1955abd62d123c9551c4f4af64252d15ddebd3519140deaaae66a80"
+    },
+    "experiments/014-b-mass-density/protocol.json": {
+      "package_path": "experiments/014-b-mass-density/protocol.json",
+      "sha256": "2ab6dc79f24f0278cdf9c567bdf47e6df591afcc2840adfc7a18b1f685739726"
+    },
+    "tests/test_b12_mass_density.py": {
+      "package_path": "experiments/014-b-mass-density/code/tests/test_b12_mass_density.py",
+      "sha256": "e7fd7299332731babd989caf7406ac59b6fed4edb44cc6af3567fa8adaf5d14d"
+    },
+    "B_nutrition_estimation/run_mass_density_pipeline.py": {
+      "package_path": "experiments/014-b-mass-density/code/B_nutrition_estimation/run_mass_density_pipeline.py",
+      "sha256": "442dfb1dff65a099d4b684c9d43662e5393055612301f597ada206ca1c7b346d"
+    },
+    "B_nutrition_estimation/compare_mass_density.py": {
+      "package_path": "experiments/014-b-mass-density/code/B_nutrition_estimation/compare_mass_density.py",
+      "sha256": "76f64ac91221b204222bbc7b2c4bdbf998a8eaef453f3099fa42c9d3327830dd"
+    },
+    "B_nutrition_estimation/train_mass_density.py": {
+      "package_path": "experiments/014-b-mass-density/code/B_nutrition_estimation/train_mass_density.py",
+      "sha256": "ab20045d7203e0b3d488e98724802e453217235d5a7c94bb3c4c11506045d2b8"
+    }
+  },
+  "historical_flags": "No-publication/no-local-Git flags in original execution records describe execution time. They are not claims about this later owner-authorized publication.",
+  "omitted_external_artifacts": [
+    "RGB and crops",
+    "SAM and CLIP weights",
+    "checkpoints",
+    "feature arrays"
+  ]
+}

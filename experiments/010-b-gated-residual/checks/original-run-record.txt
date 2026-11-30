@@ -1,0 +1,57 @@
+# B8 - Gated residual fusion
+
+- Contributor: YifeiDorthy. Date: November 28, 2026, America/Chicago.
+- Status: Completed. All three seeds, 90 measured epochs and independent numeric checks passed. Settings were frozen before execution.
+- Hypothesis: a small learned crop correction may improve the B4 frozen-feature model.
+- Baseline: retained B4 development predictions; same IDs, inferred plate groups and metrics.
+- Source: isolated server-only local branch based on completed B7 code. Exact implementation
+  commit, source hashes and clean status captured in environment.json before training.
+
+## Exact change and matched conditions
+
+Use the architecture and zero-weight / -2-bias gate initialization in protocol.json.
+Original/crop 512->64 ReLU projections and 128->5 Softplus output retain B4 dimensions.
+Fusion becomes [h_original; h_original + sigmoid(W_gate[h_original;h_crop]+b_gate)*h_crop].
+B8 has 74,565 parameters versus B4's 66,309. No CLIP encoder is instantiated or updated.
+
+Canonical 2135 train / 538 dev; exact split/feature hashes in protocol. Separate per-view
+training-only standardization and train-only target means. Five-target scaled L1,
+AdamW .001, decay .001, dropout .5, batch 32, 30 epochs, seeds 0/1/2. FP32 CPU, one
+thread. Per-seed minimum dev four-nutrient normalized MAE selects checkpoints.
+
+## Validation and metrics
+
+Check exact gate initialization and residual formula, added parameter count, gate
+gradient/update, train-only normalization, finite nonnegative outputs and reload.
+Then a one-epoch seed0 smoke with all 538 aligned dev predictions, followed by
+three formal runs. Retain all 90 log rows, predictions, metrics, gate diagnostics,
+curves, environment, external checkpoint hashes and independent numeric checks.
+Gate mean/std and saturation are diagnostics only, never selection criteria.
+
+Primary comparison B8-B4 uses 1000 paired resamples of 182 dev plate groups, RNG 0,
+separately for each matched training seed. Report all seed values, best epochs,
+per-target MAE/percent and paired intervals, including any negative findings.
+
+```bash
+CUDA_VISIBLE_DEVICES='' OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 \
+  "$B6_ENV/bin/python" -u -B B_nutrition_estimation/run_b8_pipeline.py \
+  --input-root "$B6_INPUTS" --run-root "$B8_RUN_ROOT"
+```
+
+## Limitations and scope
+
+Historical B4 used Colab; server runtime, CPU/thread and Python/PyTorch differences
+are recorded, not claimed matched. Architecture and parameter capacity change
+together. Dev selection is not final-test evaluation. Do not read test.csv/images/labels.
+
+Preserve any failed attempt; never silently replace results or tune settings from dev.
+Stop after B8. No B9/B10, GitHub pull/fetch/push, PR or merge. The user explicitly
+requires all publication to await their instruction after the experiments.
+
+## Completed result
+
+B8 development normalized nutrient MAE: 0.3307 +/- 0.0027; retained B4: 0.3255 +/- 0.0020. B8 seed scores: 0.3278, 0.3311, 0.3331; best epochs: 27, 16, 21. All B8-minus-B4 paired 95% intervals include zero. No demonstrated improvement; numerical degradation alone does not prove a statistically significant difference.
+
+Measured clean implementation: `7d594d3193c0a976133df47baf6cdc42c2199768`. All 14 unit checks, input fingerprints, one-epoch smoke, formal checkpoint reloads, numeric recomputation, compile and whitespace checks passed. B6/B7 were preserved. No final test or B9/B10 was used, and no GitHub pull/fetch/push was performed. Publication must await the user instruction.
+
+See [completed report](../README.md), [metrics](../results/B8/metrics.json), [paired comparison](../comparison.json), [numeric verification](../verification.json) and [external checkpoint manifest](../artifact-manifest.json).

@@ -1,0 +1,22 @@
+{
+  "condition": "B7",
+  "code_commit": "e0098733923487259c8f9e5b0b0b727a88660318",
+  "protocol_sha256": "bed4acdaf7189385ef7e6e1fd00eddeecc35d7af09a4ae8cc6e3320ff6918b69",
+  "epochs": 30,
+  "warmup_epochs": 3,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "head_lr": 0.001,
+  "clip_lr": 1e-06,
+  "weight_decay": 0.001,
+  "batch_size": 8,
+  "accumulation_steps": 4,
+  "effective_batch_size": 32,
+  "selected_baseline": "B6",
+  "memory_decision_before_smoke_or_measured_dev_scores": true,
+  "initialization": "official pretrained CLIP; not the already-trained B6 checkpoint",
+  "final_test_accessed": false
+}

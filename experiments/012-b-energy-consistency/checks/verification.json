@@ -1,0 +1,71 @@
+{
+  "status": "passed",
+  "condition": "B10",
+  "execution_commit": "04527bf045084a57019d4e61cc6b29377cd6d5d0",
+  "training_log_rows": 90,
+  "n_dev": 538,
+  "n_dev_groups": 182,
+  "per_seed": {
+    "0": {
+      "normalized_nutrient_mae_from_csv": 0.3418217441742789,
+      "best_epoch": 19,
+      "prediction_rows": 538,
+      "tails_and_energy_gap_recomputed": true,
+      "checkpoint_reload_verified": true
+    },
+    "1": {
+      "normalized_nutrient_mae_from_csv": 0.34093874591860707,
+      "best_epoch": 30,
+      "prediction_rows": 538,
+      "tails_and_energy_gap_recomputed": true,
+      "checkpoint_reload_verified": true
+    },
+    "2": {
+      "normalized_nutrient_mae_from_csv": 0.34560748750048276,
+      "best_epoch": 27,
+      "prediction_rows": 538,
+      "tails_and_energy_gap_recomputed": true,
+      "checkpoint_reload_verified": true
+    }
+  },
+  "paired_comparisons_recomputed": [
+    {
+      "comparison": "B10_minus_B9",
+      "seed": 0,
+      "passed": true
+    },
+    {
+      "comparison": "B10_minus_B9",
+      "seed": 1,
+      "passed": true
+    },
+    {
+      "comparison": "B10_minus_B9",
+      "seed": 2,
+      "passed": true
+    },
+    {
+      "comparison": "B10_minus_B4",
+      "seed": 0,
+      "passed": true
+    },
+    {
+      "comparison": "B10_minus_B4",
+      "seed": 1,
+      "passed": true
+    },
+    {
+      "comparison": "B10_minus_B4",
+      "seed": 2,
+      "passed": true
+    }
+  ],
+  "csv_tolerances": {
+    "normalized_mae": 0.0001,
+    "mae_and_tails": 0.002,
+    "bootstrap": 0.0002,
+    "energy_gap_kcal": 0.011
+  },
+  "train_log_statistics_recomputed": true,
+  "final_test_accessed": false
+}

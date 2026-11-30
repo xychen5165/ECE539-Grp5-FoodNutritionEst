@@ -1,0 +1,18 @@
+{
+  "server_roots": [
+    "/home/yuyf/cs539/b11-clip-vitb16-20261129/error-analysis-20261129",
+    "/home/yuyf/cs539/b12-mass-density-20261129/neighbor-diagnostic"
+  ],
+  "external_only": [
+    "RGB/crop contact sheets",
+    "raw/predicted/annotated mask pixels",
+    "edited intervention images"
+  ],
+  "access": "Request approved access from the project owner. Historical manifests retain hashes; this package does not include image pixels.",
+  "retained_original_manifests": [
+    "results/error-analysis/artifact-manifest.json",
+    "results/error-analysis/provenance.json",
+    "results/neighbor/provenance.json"
+  ],
+  "data_exported_to_git": "Small dish/group-keyed predictions, summaries, manifests and own-data scatter/learning plots only."
+}

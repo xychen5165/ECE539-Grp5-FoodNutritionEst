@@ -1,0 +1,101 @@
+{
+  "status": "completed",
+  "primary_comparison": "B11_minus_B6",
+  "comparisons": {
+    "B11_minus_B6": {
+      "0": {
+        "mae_delta": {
+          "mass_g": -3.3422713754646622,
+          "energy_kcal": -2.762377695167295,
+          "protein_g": -0.12513271375464807,
+          "carbohydrate_g": -1.0623278810408943,
+          "fat_g": -0.22390074349441758
+        },
+        "normalized_nutrient_mae_delta": -0.022617733133902695,
+        "paired_plate_bootstrap_95ci": [
+          -0.039894186193355816,
+          -0.0059765735159193895
+        ]
+      },
+      "1": {
+        "mae_delta": {
+          "mass_g": -2.3438754646839968,
+          "energy_kcal": -4.374254275092966,
+          "protein_g": -0.19424572490706193,
+          "carbohydrate_g": -0.7534405204461017,
+          "fat_g": -0.15630074349442324
+        },
+        "normalized_nutrient_mae_delta": -0.019784947671383668,
+        "paired_plate_bootstrap_95ci": [
+          -0.03567729914267097,
+          -0.004124754359786588
+        ]
+      },
+      "2": {
+        "mae_delta": {
+          "mass_g": -2.7968085501859363,
+          "energy_kcal": -2.0719654275093404,
+          "protein_g": -0.3611899628252786,
+          "carbohydrate_g": -0.8582702602230503,
+          "fat_g": -0.2417940520446038
+        },
+        "normalized_nutrient_mae_delta": -0.022847173113890618,
+        "paired_plate_bootstrap_95ci": [
+          -0.03859948412301185,
+          -0.008015780434455225
+        ]
+      }
+    },
+    "B11_minus_B4": {
+      "0": {
+        "mae_delta": {
+          "mass_g": -8.361362453531612,
+          "energy_kcal": -6.3683639405204815,
+          "protein_g": -0.7771449814126425,
+          "carbohydrate_g": -1.4565516728624548,
+          "fat_g": -0.6137881040892195
+        },
+        "normalized_nutrient_mae_delta": -0.04778938627884566,
+        "paired_plate_bootstrap_95ci": [
+          -0.06722715877709444,
+          -0.02924279082261532
+        ]
+      },
+      "1": {
+        "mae_delta": {
+          "mass_g": -6.77044237918215,
+          "energy_kcal": -9.553337174721214,
+          "protein_g": -0.8382914498141334,
+          "carbohydrate_g": -1.3229828996282587,
+          "fat_g": -0.5953468401486974
+        },
+        "normalized_nutrient_mae_delta": -0.04963211837000964,
+        "paired_plate_bootstrap_95ci": [
+          -0.06679028722949919,
+          -0.032613068441368395
+        ]
+      },
+      "2": {
+        "mae_delta": {
+          "mass_g": -9.208819702602277,
+          "energy_kcal": -8.495047583643071,
+          "protein_g": -0.8145858736059495,
+          "carbohydrate_g": -1.322872490706322,
+          "fat_g": -0.458879925650554
+        },
+        "normalized_nutrient_mae_delta": -0.045592094962995544,
+        "paired_plate_bootstrap_95ci": [
+          -0.062318375309255186,
+          -0.030474383977157876
+        ]
+      }
+    }
+  },
+  "n_dev": 538,
+  "n_dev_groups": 182,
+  "bootstrap_draws": 1000,
+  "bootstrap_seed": 0,
+  "final_test_accessed": false,
+  "interpretation": "Negative deltas favor B11. This compares pretrained encoder packages, not patch size in isolation.",
+  "limitations": "B/16 features newly encoded FP32 on this server; B/32 feature cache was historical Colab. Inputs, B6 training runtime/recipe and reconstructed head initialization otherwise match."
+}

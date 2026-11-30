@@ -1,0 +1,57 @@
+{
+  "status": "completed",
+  "primary_comparison": "B8_minus_B4",
+  "comparisons": {
+    "B8_minus_B4": {
+      "0": {
+        "mae_delta": {
+          "mass_g": 2.523838289962839,
+          "energy_kcal": 2.479785873605948,
+          "protein_g": 0.13906988847583612,
+          "carbohydrate_g": -0.08924014869888452,
+          "fat_g": -0.03694572490706616
+        },
+        "normalized_nutrient_mae_delta": 0.0024250123897874287,
+        "paired_plate_bootstrap_95ci": [
+          -0.010649547570845254,
+          0.013844474049947889
+        ]
+      },
+      "1": {
+        "mae_delta": {
+          "mass_g": 2.5630353159850756,
+          "energy_kcal": 3.068168029739695,
+          "protein_g": 0.20472676579924975,
+          "carbohydrate_g": -0.09366802973978317,
+          "fat_g": -0.046384758364309775
+        },
+        "normalized_nutrient_mae_delta": 0.0036486197402049725,
+        "paired_plate_bootstrap_95ci": [
+          -0.006991786516292788,
+          0.014828497169715033
+        ]
+      },
+      "2": {
+        "mae_delta": {
+          "mass_g": -1.5092806691449638,
+          "energy_kcal": 2.1336412639405893,
+          "protein_g": 0.3470773234200717,
+          "carbohydrate_g": -0.10295539033457324,
+          "fat_g": 0.2051267657992648
+        },
+        "normalized_nutrient_mae_delta": 0.009492316185644278,
+        "paired_plate_bootstrap_95ci": [
+          -0.0016817325311957092,
+          0.02015795878383304
+        ]
+      }
+    }
+  },
+  "n_dev": 538,
+  "n_dev_groups": 182,
+  "bootstrap_draws": 1000,
+  "bootstrap_seed": 0,
+  "final_test_accessed": false,
+  "interpretation": "Negative candidate-minus-baseline deltas favor B8",
+  "runtime_limitation": "Historical B4 used Colab; B8 uses server CPU/PyTorch recorded in environment.json."
+}

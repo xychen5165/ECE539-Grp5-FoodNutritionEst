@@ -1,0 +1,89 @@
+{
+  "condition": "B12",
+  "owner": "YifeiDorthy",
+  "registered_date": "2026-11-29",
+  "scope": "Server-only; no local project repository or GitHub modifications",
+  "primary_baseline": "B11",
+  "secondary_baseline": "B6",
+  "base_source": "94249505a0853cef0494b183ef976c11ec246384",
+  "model": "ViT-B-16",
+  "pretrained": "openai",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "epochs": 30,
+  "warmup_epochs": 3,
+  "batch_size": 8,
+  "accumulation_steps": 4,
+  "head_lr": 0.001,
+  "clip_lr": 1e-05,
+  "weight_decay": 0.001,
+  "density_loss_weight": 0.25,
+  "workers": 2,
+  "dropout": 0.5,
+  "head_parameters": 66309,
+  "selected_visual_parameters": 14570496,
+  "visual_subset": [
+    "blocks.10",
+    "blocks.11",
+    "ln_post",
+    "proj"
+  ],
+  "parameterization": "q = Softplus(head); normalized mass = q0; normalized nutrient totals = q0 * qj. Physical density scale = training mean nutrient / training mean mass.",
+  "supervision": "Training normalized totals five-target L1 + 0.25 * training four-density L1. Density target = normalized nutrient total / normalized mass.",
+  "checkpoint_selection": "lowest dev normalized nutrient MAE within each run",
+  "train_count": 2135,
+  "dev_count": 538,
+  "dev_groups": 182,
+  "features": "Reuse official FP32 B11 ViT-B/16 feature cache unchanged; training-only normalization",
+  "head_initialization": "Same fresh B6 recipe parameter weights as B11; outputs intentionally reinterpret four totals as densities. No trained B11 weights initialize B12.",
+  "mass_at_inference": "Predicted from RGB, never true mass",
+  "normalizers_fit_on": "train only",
+  "hyperparameter_policy": "Frozen before training; do not tune auxiliary loss weight or other settings after dev outcomes",
+  "paired_bootstrap": {
+    "draws": 1000,
+    "seed": 0,
+    "unit": "plate_group"
+  },
+  "no_test_access": true,
+  "neighbor_diagnostic": {
+    "separate_from_B12_training": true,
+    "model": "Retained B11 checkpoints",
+    "case": "dish_1562691538",
+    "neighbor_roi_xyxy": [
+      0,
+      150,
+      110,
+      420
+    ],
+    "equal_area_sham_roi_xyxy": [
+      170,
+      150,
+      280,
+      420
+    ],
+    "fills": [
+      [
+        122,
+        116,
+        104
+      ],
+      [
+        200,
+        200,
+        200
+      ]
+    ],
+    "variants": [
+      "baseline",
+      "neighbor_crop_only",
+      "neighbor_original_only",
+      "neighbor_both",
+      "sham_both"
+    ],
+    "interpretation": "Manual image-only ROI sensitivity diagnosis on a dev-selected failure; not a generic automated method or a new generalization score",
+    "baseline_reload": "Verify all 538 dev predictions for each B11 seed against retained CSVs before interventions"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "official_dataset_repository": "https://github.com/google-research-datasets/Nutrition5k",
+  "official_license": "Creative Commons V4.0; official README permits sharing and adapting",
+  "n_public_images_verified": 20,
+  "all_match_public_official_rgb": true,
+  "records": [
+    {
+      "dish_id": "dish_1563476577",
+      "official_public_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1563476577/rgb.png",
+      "public_rgb_sha256": "bd496b73722fc7afe148f4f9ed775901b6ffc2d9dee86f4cdef853b649e1508a",
+      "server_rgb_sha256": "bd496b73722fc7afe148f4f9ed775901b6ffc2d9dee86f4cdef853b649e1508a",
+      "matched": true
+    },
+    {
+      "dish_id": "dish_1568401090",
+      "official_public_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1568401090/rgb.png",
+      "public_rgb_sha256": "649c8fc5f715f1cf3dd8b2525d298888aaab3d6a118202dcf1372dc34d79cfa6",
+      "server_rgb_sha256": "649c8fc5f715f1cf3dd8b2525d298888aaab3d6a118202dcf1372dc34d79cfa6",
+      "matched": true
+    },
+    {
+      "dish_id": "dish_1565203094",
+      "official_public_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1565203094/rgb.png",
+      "public_rgb_sha256": "90d5c8617603d3280a1cc3b51c14b03e5008459661b676a4036b52c3d516187a",
+      "server_rgb_sha256": "90d5c8617603d3280a1cc3b51c14b03e5008459661b676a4036b52c3d516187a",
+      "matched": true
+    },
+    {
+      "dish_id": "dish_1566501153",
+      "official_public_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1566501153/rgb.png",
+      "public_rgb_sha256": "d2158774d2d72a00bfb7f63c121ac8885c733c0d0c94fb72350aec1849981929",
+      "server_rgb_sha256": "d2158774d2d72a00bfb7f63c121ac8885c733c0d0c94fb72350aec1849981929",
+      "matched": true
+    },
+    {
+      "dish_id": "dish_1563827482",
+      "official_public_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1563827482/rgb.png",
+      "public_rgb_sha256": "07eea4c786d23fcd77a2099ca9291752fe73de325cee22d8b0d453d07e04996e",
+      "server_rgb_sha256": "07eea4c786d23fcd77a2099ca9291752fe73de325cee22d8b0d453d07e04996e",
+      "matched": true
+    },
+    {
+      "dish_id": "dish_1558379876",
+      "official_public_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1558379876/rgb.png",
+      "public_rgb_sha256": "0d38dd00fd01b32e4d6287253ad1d2d34e5c950ca75482bc12bf79892ae0af9e",
+      "server_rgb_sha256": "0d38dd00fd01b32e4d6287253ad1d2d34e5c950ca75482bc12bf79892ae0af9e",
+      "matched": true
+    },
+    {
+      "dish_id": "dish_1558725193",
+      "official_public_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1558725193/rgb.png",
+      "public_rgb_sha256": "abff0506288a8b0287b20e65f737a17be3b1bd8fba0be93597e693922d361e08",
+      "server_rgb_sha256": "abff0506288a8b0287b20e65f737a17be3b1bd8fba0be93597e693922d361e08",
+      "matched": true
+    },
+    {
+      "dish_id": "dish_1563389153",
+      "official_public_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1563389153/rgb.png",
+      "public_rgb_sha256": "4f62e77ab39c581ec0dd5846ff18a0b99211f496c65374374baf4a119e988bec",
+      "server_rgb_sha256": "4f62e77ab39c581ec0dd5846ff18a0b99211f496c65374374baf4a119e988bec",
+      "matched": true
+    },
+    {
+      "dish_id": "dish_1568666329",
+      "official_public_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1568666329/rgb.png",
+      "public_rgb_sha256": "a9379dc8962c4d37993c263b02fcf227640998a2a0dd784121db6bae73cd689d",
+      "server_rgb_sha256": "a9379dc8962c4d37993c263b02fcf227640998a2a0dd784121db6bae73cd689d",
+      "matched": true
+    },
+    {
+      "dish_id": "dish_1562180157",
+      "official_public_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1562180157/rgb.png",
+      "public_rgb_sha256": "08df88b5c202570ca7379390b7fb36d8f72d129bcc3324e6f321b26300262dda",
+      "server_rgb_sha256": "08df88b5c202570ca7379390b7fb36d8f72d129bcc3324e6f321b26300262dda",
+      "matched": true
+    },
+    {
+      "dish_id": "dish_1565118029",
+      "official_public_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1565118029/rgb.png",
+      "public_rgb_sha256": "8e92c1003126ff86409119b432b22019056d70c9a6393253222f6843c643fdb8",
+      "server_rgb_sha256": "8e92c1003126ff86409119b432b22019056d70c9a6393253222f6843c643fdb8",
+      "matched": true
+    },
+    {
+      "dish_id": "dish_1566934487",
+      "official_public_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1566934487/rgb.png",
+      "public_rgb_sha256": "ce2b36df984e7d1c69a31cf85cb10242381edd126926463d724556c4898d0cf2",
+      "server_rgb_sha256": "ce2b36df984e7d1c69a31cf85cb10242381edd126926463d724556c4898d0cf2",
+      "matched": true
+    },
+    {
+      "dish_id": "dish_1565370004",
+      "official_public_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1565370004/rgb.png",
+      "public_rgb_sha256": "b2c76942a0fa7bfc54d8d287340d54f0363d433925498fa0d1e187e15aabd357",
+      "server_rgb_sha256": "b2c76942a0fa7bfc54d8d287340d54f0363d433925498fa0d1e187e15aabd357",
+      "matched": true
+    },
+    {
+      "dish_id": "dish_1565726949",
+      "official_public_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1565726949/rgb.png",
+      "public_rgb_sha256": "bb37a93cc8286a481fe470f4f7f333a4ae23f04e6df7205c1c8084c236a3cba4",
+      "server_rgb_sha256": "bb37a93cc8286a481fe470f4f7f333a4ae23f04e6df7205c1c8084c236a3cba4",
+      "matched": true
+    },
+    {
+      "dish_id": "dish_1562691538",
+      "official_public_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1562691538/rgb.png",
+      "public_rgb_sha256": "90bd748e0f74bdd2db1c6007c089a60dd9d2143f75d02b29a189991a8354403e",
+      "server_rgb_sha256": "90bd748e0f74bdd2db1c6007c089a60dd9d2143f75d02b29a189991a8354403e",
+      "matched": true
+    },
+    {
+      "dish_id": "dish_1558458584",
+      "official_public_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1558458584/rgb.png",
+      "public_rgb_sha256": "27e2e98efc5f5065b4f7233ddf06fd25e2aaccd87069b38762548b072a140730",
+      "server_rgb_sha256": "27e2e98efc5f5065b4f7233ddf06fd25e2aaccd87069b38762548b072a140730",
+      "matched": true
+    },
+    {
+      "dish_id": "dish_1565638323",
+      "official_public_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1565638323/rgb.png",
+      "public_rgb_sha256": "6006dbf959c00f3f048917b4e6733cf880ec06109067a41e3fc2933a443bc10d",
+      "server_rgb_sha256": "6006dbf959c00f3f048917b4e6733cf880ec06109067a41e3fc2933a443bc10d",
+      "matched": true
+    },
+    {
+      "dish_id": "dish_1563567663",
+      "official_public_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1563567663/rgb.png",
+      "public_rgb_sha256": "96725c00ab715aa45d9bac79809f7990fb8f3e9e2cc5bb83e81f763b14c083ee",
+      "server_rgb_sha256": "96725c00ab715aa45d9bac79809f7990fb8f3e9e2cc5bb83e81f763b14c083ee",
+      "matched": true
+    },
+    {
+      "dish_id": "dish_1562094730",
+      "official_public_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1562094730/rgb.png",
+      "public_rgb_sha256": "1dbffeaa5cb44e1711a0b61d70e1b28c6fa094f56a692237ab732acb55bdb242",
+      "server_rgb_sha256": "1dbffeaa5cb44e1711a0b61d70e1b28c6fa094f56a692237ab732acb55bdb242",
+      "matched": true
+    },
+    {
+      "dish_id": "dish_1563302420",
+      "official_public_url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1563302420/rgb.png",
+      "public_rgb_sha256": "4717f3d0fc3004019c7d09e928e053ef73a9d87987b9122255506aa4d9de350a",
+      "server_rgb_sha256": "4717f3d0fc3004019c7d09e928e053ef73a9d87987b9122255506aa4d9de350a",
+      "matched": true
+    }
+  ]
+}

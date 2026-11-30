@@ -1,0 +1,108 @@
+{
+  "condition": "B10",
+  "status": "planned_frozen_before_execution",
+  "contributor": "YifeiDorthy",
+  "date": "2026-11-28 America/Chicago",
+  "question": "Does a fixed 0.1 log-energy-consistency penalty improve B9 predictive MAE?",
+  "data": {
+    "train_count": 2135,
+    "dev_count": 538,
+    "train_sha256": "0fe38b0f6ff50e7031dea091da19675a76adfba533e44e2bff3276cd9e5b9fbd",
+    "dev_sha256": "c6462b3444676502915de5606891b4fbe162e248e186c3df7d7bd4d7ee179a31",
+    "test_policy": "Do not read final-test images or labels"
+  },
+  "inputs": {
+    "features": [
+      "clip_original.npz",
+      "clip_crop.npz"
+    ],
+    "sha256": {
+      "clip_original.npz": "307f2e7cdad43bb635d88e1e0e49b237631e76d0ff32d16fdf8a1098e2aabaa2",
+      "clip_crop.npz": "3e7d4a418445c3914f29fd2eb4b13115fc124b94f8c6ebebb26460e748ea55fd"
+    },
+    "fit": "Separate train-only means and std for each view; no changed masks/crops/features; no raw image reads."
+  },
+  "model": {
+    "formula": [
+      "h_original = ReLU(W_original z_original)",
+      "h_crop = ReLU(W_crop z_crop)",
+      "gate = sigmoid(W_gate [h_original; h_crop] + b_gate)",
+      "h_fused = [h_original; h_original + gate * h_crop]",
+      "z_prediction = W_out Dropout(h_fused) + b_out"
+    ],
+    "dimensions": {
+      "input_each": 512,
+      "hidden_each": 64,
+      "gate": 64,
+      "fused": 128,
+      "output": 5
+    },
+    "gate_initialization": {
+      "weights": 0,
+      "bias": -2
+    },
+    "CLIP": "Frozen cached features; no encoder is instantiated or optimized.",
+    "parameter_counts": {
+      "B8": 74565,
+      "B9": 74565,
+      "B10": 74565
+    },
+    "parameter_matched": true,
+    "output": "Linear five-output head; same gated fusion and existing Linear initialization as B8, Softplus removed."
+  },
+  "training": {
+    "loss": "Equally weighted SmoothL1/Huber over five standardized log targets; beta/delta=1.0 + 0.1 * consistency",
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "dropout": 0.5,
+    "batch_size": 32,
+    "epochs": 30,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "warmup_epochs": 0,
+    "device": "cpu",
+    "threads": 1,
+    "precision": "float32",
+    "selection": "Lowest dev normalized nutrient MAE independently per seed; gate diagnostics not used for selection.",
+    "consistency_weight": 0.1,
+    "initialization": "Fresh seed-matched gated head; no continuation from a trained baseline checkpoint. Same 30-epoch budget independently for each condition.",
+    "consistency": "SmoothL1(log1p(pred_energy), log1p(4*pred_protein+4*pred_carb+9*pred_fat), beta=1.0)",
+    "coefficient_policy": "Fixed before B9/B10 execution; do not tune on dev; never replace predicted energy by macro energy."
+  },
+  "evaluation": {
+    "primary_comparison": "B10_minus_B9",
+    "n_dev": 538,
+    "n_dev_groups": 182,
+    "primary_metric": "Mean of energy/protein/carbohydrate/fat MAE divided by training means; mass reported separately.",
+    "uncertainty": "Seed-matched paired 1000-draw plate-group bootstrap, RNG seed 0.",
+    "additional": "Per-target MAE/percent, median/p90/p95 absolute errors, gate diagnostics and predicted energy-consistency gap mean/median in kcal.",
+    "secondary_comparison": "B10_minus_B4"
+  },
+  "execution": {
+    "scope": "Authorized B9 followed by B10 only; no GitHub pull/fetch/push. Wait for explicit user publication instruction after experiments.",
+    "source": "Separate server-only workspace/branch based on completed B8 result commit 0a874a412d3ec9f6d32bd2fbbfe65ff5df735130. Primary baseline recorded with hashes.",
+    "version_control": "No remotes configured; protocol and implementation committed locally before the measured run.",
+    "preflight": "Feature/split hashes, finite arrays and exact IDs; unit tests; one-epoch seed0 smoke with full dev IDs and checkpoint reload.",
+    "failure_policy": "Preserve failures separately; no hidden retries or settings tuning from dev scores.",
+    "dependency": "B9 must have three-seed metrics, saved predictions and passed verification before B10 starts."
+  },
+  "limitations": [
+    "Adjacent primary comparisons share the same server runtime; historical B4 runtime differs.",
+    "B9 log1p, target standardization, linear output and Huber form one declared package; do not isolate their individual effects.",
+    "For B10 a reduced consistency gap is not sufficient if predictive MAE worsens.",
+    "All evidence is development checkpoint selection; final test stays sealed."
+  ],
+  "target_transform": {
+    "fit": "train only",
+    "u": "log1p(y)",
+    "mean": "mean(u_train)",
+    "std": "std(u_train)+1e-6",
+    "standardized_label": "(u - mean) / std",
+    "inverse": "clamp(expm1(z_pred * std + mean), min=0)",
+    "statistics": "Computed from training labels in NumPy float64, stored/used as float32 tensors in each checkpoint."
+  }
+}

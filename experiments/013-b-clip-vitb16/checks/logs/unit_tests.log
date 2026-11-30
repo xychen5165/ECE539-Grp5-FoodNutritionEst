@@ -1,0 +1,37 @@
+/home/yuyf/heart-vit-env/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+test_initial_head_matches_frozen_b6_recipe_and_encoder_outputs_512 (test_b11_vitb16.B11Tests) ... /home/yuyf/cs539/b6-env/lib64/python3.9/site-packages/open_clip/pretrained.py:514: ResourceWarning: unclosed file <_io.BufferedReader name='/home/yuyf/cs539/b6-clip-cache/ViT-B-32.pt'>
+  if hashlib.sha256(open(download_target, "rb").read()).hexdigest().startswith(expected_sha256):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/yuyf/cs539/b6-env/lib64/python3.9/site-packages/open_clip/pretrained.py:514: ResourceWarning: unclosed file <_io.BufferedReader name='/home/yuyf/cs539/b11-clip-vitb16-20261129/clip-cache/ViT-B-16.pt'>
+  if hashlib.sha256(open(download_target, "rb").read()).hexdigest().startswith(expected_sha256):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_patch_grid_and_exact_b6_parameter_subset (test_b11_vitb16.B11Tests) ... ok
+test_shared_visual_update_freeze_and_checkpoint_reload (test_b6_two_block_clip.B6Tests) ... ok
+test_two_blocks_selected_and_block_nine_frozen (test_b6_two_block_clip.B6Tests) ... ok
+test_exact_real_visual_selection_and_text_exclusion (test_b7_full_visual_clip.B7Tests) ... ok
+test_warmup_update_shared_encoder_and_reload (test_b7_full_visual_clip.B7Tests) ... ok
+test_dev_changes_cannot_change_training_statistics (test_b8_gated_residual.B8Tests) ... ok
+test_gate_initialization_and_exact_residual_equation (test_b8_gated_residual.B8Tests) ... ok
+test_gate_receives_gradient_and_checkpoint_restores_outputs (test_b8_gated_residual.B8Tests) ... /home/yuyf/cs539/b11-clip-vitb16-20261129/source/tests/test_b8_gated_residual.py:37: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  self.assertGreater(float(model.gate.weight.abs().sum()),0)
+ok
+test_consistency_formula_gradient_and_no_energy_replacement (test_b9_b10_targets_losses.TargetLossTests) ... ok
+test_huber_hand_calculation (test_b9_b10_targets_losses.TargetLossTests) ... ok
+test_linear_output_inverse_and_same_gated_parameters (test_b9_b10_targets_losses.TargetLossTests) ... ok
+test_only_b10_adds_fixed_penalty (test_b9_b10_targets_losses.TargetLossTests) ... ok
+test_train_log_statistics_and_round_trip_include_zero (test_b9_b10_targets_losses.TargetLossTests) ... ok
+test_b5_selects_only_last_visual_block_and_post_projection (test_b_input_comparison.InputComparisonTests) ... ok
+test_geometry_has_declared_order_and_values (test_b_input_comparison.InputComparisonTests) ... ok
+test_models_have_expected_interfaces_and_matched_capacity (test_b_input_comparison.InputComparisonTests) ... ok
+test_natural_crop_rejects_degenerate_masks (test_b_input_comparison.InputComparisonTests) ... ok
+test_natural_crop_uses_mask_bbox_margin_and_clamps (test_b_input_comparison.InputComparisonTests) ... ok
+test_selection_reads_only_train_and_dev (test_b_input_comparison.InputComparisonTests) ... ok
+test_standardization_fits_training_only (test_b_input_comparison.InputComparisonTests) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 4.898s
+
+OK

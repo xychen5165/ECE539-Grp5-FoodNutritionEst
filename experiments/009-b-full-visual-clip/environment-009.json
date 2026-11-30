@@ -1,0 +1,38 @@
+{
+  "git_head": "e0098733923487259c8f9e5b0b0b727a88660318",
+  "git_status": "",
+  "git_remotes": "",
+  "base_snapshot_commit": "b45165e6824513989a65cad6edab3deb210ff9fc",
+  "python": "3.9.25",
+  "platform": "Linux-5.14.0-687.15.1.el9_8.x86_64-x86_64-with-glibc2.34",
+  "cuda_runtime": "12.8",
+  "cuda_device": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "cuda_visible_devices": "0",
+  "cpu_count": 128,
+  "dependencies": {
+    "torch": "2.8.0+cu128",
+    "torchvision": "0.23.0+cu128",
+    "open_clip_torch": "2.24.0",
+    "numpy": "2.0.2",
+    "Pillow": "11.3.0",
+    "timm": "1.0.27",
+    "ftfy": "6.3.1",
+    "regex": "2026.1.15",
+    "sentencepiece": "0.2.0",
+    "protobuf": "6.33.6",
+    "opencv-python-headless": "4.11.0.86"
+  },
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 590.48.01, 97887 MiB\nNVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 590.48.01, 97887 MiB",
+  "source_sha256": {
+    "train_full_visual_clip.py": "bf9511ccffd72745241c275fb426b444a5f29394dcf60fbe933ff1a2effcc63a",
+    "preflight_full_visual_clip.py": "d72f1f7bb656608f9ba9ea367a1a53edf834dbf889bf25422da7b01e8d7066a8",
+    "compare_full_visual_clip.py": "e42eecbb9e19b32b6000c66f25eab920208a1d3ad669c297a1bd3ab81726420f",
+    "run_b7_pipeline.py": "3feb2130bd951eab4759456233e95434661462881cca04a9050b1ab338f53e95",
+    "verify_b6_inputs.py": "edec524347021a43ef10c9179f484776114db9eb88d0ab2b24315000fa2708bd",
+    "train_two_block_clip.py": "48a0e644caa34e02798e9f0d4f5a0c51ddb977d97ce3448b6700002ec139f6c9",
+    "train_clip_finetune.py": "85608963a0440f61e4f6e5e1e982d735d352a1d7a9dfc7adfb7eea4e27367a43"
+  },
+  "clip_checkpoint_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+  "final_test_accessed": false,
+  "baseline_environment_note": "B6 used the same server environment and physical GPU 0; B4 was historical Colab."
+}

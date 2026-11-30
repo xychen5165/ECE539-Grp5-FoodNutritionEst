@@ -1,0 +1,100 @@
+{
+  "status": "passed",
+  "execution_commit": "94249505a0853cef0494b183ef976c11ec246384",
+  "training_log_rows": 90,
+  "canonical_dev_dishes": 538,
+  "dev_plate_groups": 182,
+  "all_three_seeds_verified": true,
+  "source_matches_clean_execution_snapshot": true,
+  "csv_rounding_tolerances": {
+    "normalized_mae": 0.0001,
+    "physical_mae": 0.002,
+    "bootstrap_endpoints": 0.0002
+  },
+  "seeds": {
+    "0": {
+      "normalized_nutrient_mae_from_csv": 0.2776329150215866,
+      "mae_from_csv": {
+        "mass_g": 36.301174721189604,
+        "energy_kcal": 57.48156468401484,
+        "protein_g": 5.273897026022303,
+        "carbohydrate_g": 4.826497026022307,
+        "fat_g": 4.4285604089219355
+      },
+      "bootstrap_95ci_from_csv": [
+        0.24350664458056367,
+        0.3151375052825473
+      ],
+      "best_epoch": 21,
+      "prediction_rows": 538,
+      "parameter_and_reload_checks": true
+    },
+    "1": {
+      "normalized_nutrient_mae_from_csv": 0.27785344491180863,
+      "mae_from_csv": {
+        "mass_g": 37.18284014869891,
+        "energy_kcal": 57.6855695167286,
+        "protein_g": 5.239044609665428,
+        "carbohydrate_g": 4.817454275092933,
+        "fat_g": 4.459706133828997
+      },
+      "bootstrap_95ci_from_csv": [
+        0.2407863886872336,
+        0.31982611588720805
+      ],
+      "best_epoch": 26,
+      "prediction_rows": 538,
+      "parameter_and_reload_checks": true
+    },
+    "2": {
+      "normalized_nutrient_mae_from_csv": 0.27798127923190863,
+      "mae_from_csv": {
+        "mass_g": 37.5493921933085,
+        "energy_kcal": 56.82110483271376,
+        "protein_g": 5.1302382899628265,
+        "carbohydrate_g": 5.067461710037172,
+        "fat_g": 4.418937732342008
+      },
+      "bootstrap_95ci_from_csv": [
+        0.24424117253356295,
+        0.31688096042769354
+      ],
+      "best_epoch": 29,
+      "prediction_rows": 538,
+      "parameter_and_reload_checks": true
+    }
+  },
+  "paired_comparisons_recomputed": [
+    {
+      "comparison": "B11_minus_B4",
+      "seed": 0,
+      "passed": true
+    },
+    {
+      "comparison": "B11_minus_B4",
+      "seed": 1,
+      "passed": true
+    },
+    {
+      "comparison": "B11_minus_B4",
+      "seed": 2,
+      "passed": true
+    },
+    {
+      "comparison": "B11_minus_B6",
+      "seed": 0,
+      "passed": true
+    },
+    {
+      "comparison": "B11_minus_B6",
+      "seed": 1,
+      "passed": true
+    },
+    {
+      "comparison": "B11_minus_B6",
+      "seed": 2,
+      "passed": true
+    }
+  ],
+  "test_images_or_labels_read": false
+}

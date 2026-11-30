@@ -1,0 +1,12 @@
+{
+  "record_type": "Retrospective diagnostic record; not a preregistered trained condition",
+  "owner": "YifeiDorthy",
+  "B11_error_analysis": "All 538 dev dishes, aggregate absolute errors across seeds, training-derived portion bins; 103 annotated dev crops; 45 exact archived predicted-mask hash matches.",
+  "neighbor_diagnostic": "One dev-selected failure, three retained B11 checkpoints, fixed image-only ROIs and two fill colors; separate original/crop/both and equal-area sham interventions.",
+  "actual_pre_inference_protocol": "neighbor-protocol.json",
+  "initial_ROI_proposal": "../014-b-mass-density/protocol.json",
+  "ROI_amendment": "Corrected before any intervention inference after an image-only visual check found target-food bits inside the proposed sham. No training setting changed.",
+  "oracle_mass": "True dev mass rescaling is label-assisted diagnosis, not a deployable model or valid performance improvement claim.",
+  "test_accessed": false,
+  "new_training": false
+}

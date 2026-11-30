@@ -1,0 +1,10 @@
+{
+  "B6_matching_fields": {
+    "python": true,
+    "dependencies": true,
+    "cuda_runtime": true,
+    "cuda_device": true,
+    "gpu": true,
+    "clip_checkpoint_sha256": true
+  }
+}

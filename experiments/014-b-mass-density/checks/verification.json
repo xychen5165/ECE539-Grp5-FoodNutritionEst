@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "all_three_seeds_recomputed": true,
+  "checkpoint_reloads_verified": true,
+  "all_sources_match_execution_snapshot": true,
+  "test_accessed": false
+}

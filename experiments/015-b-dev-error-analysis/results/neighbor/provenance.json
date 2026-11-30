@@ -1,0 +1,59 @@
+{
+  "script_sha256": "e582513c6555e0186808f314ba80a3cf82d598b4e6aa20b4e8df63446c514063",
+  "protocol_sha256": "f7a9494448596921daac9363fede902b509a052a3c348cb0815e13f132815877",
+  "protocol": {
+    "separate_from_B12_training": true,
+    "model": "Retained B11 checkpoints",
+    "case": "dish_1562691538",
+    "neighbor_roi_xyxy": [
+      0,
+      150,
+      90,
+      420
+    ],
+    "equal_area_sham_roi_xyxy": [
+      110,
+      150,
+      200,
+      420
+    ],
+    "fills": [
+      [
+        122,
+        116,
+        104
+      ],
+      [
+        200,
+        200,
+        200
+      ]
+    ],
+    "variants": [
+      "baseline",
+      "neighbor_crop_only",
+      "neighbor_original_only",
+      "neighbor_both",
+      "sham_both"
+    ],
+    "interpretation": "Manual image-only ROI sensitivity diagnosis on a dev-selected failure; not a generic automated method or a new generalization score",
+    "baseline_reload": "Verify all 538 dev predictions for each B11 seed against retained CSVs before interventions",
+    "amendment_before_any_intervention": "Visual ROI check found small target-food bits inside the proposed sham. Both strips narrowed to 90 pixels and sham shifted to adjacent bare table/plate area before any intervention inference.",
+    "initial_protocol_sha256": "2ab6dc79f24f0278cdf9c567bdf47e6df591afcc2840adfc7a18b1f685739726",
+    "roi_ground_truth_labels_used": false,
+    "visual_roi_check_passed_before_inference": true,
+    "visual_check": "Both strips are 90x270 px, lie fully within the existing crop and do not cover target white food in the RGB preview; sham includes bare tray/plate context."
+  },
+  "image_sha256": "90bd748e0f74bdd2db1c6007c089a60dd9d2143f75d02b29a189991a8354403e",
+  "crop_sha256": "fa2e27e2d119cd3a63f543980a35e83c7c73cad1b81b5b021403bec16b8cc0f2",
+  "official_weights_sha256": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+  "checkpoint_sha256": {
+    "0": "6146065b65ebcc68de35c036fef92d0669ba7f7b283cac3641300d8f28ed61d4",
+    "1": "45e28a9aa0814d95cd32db8abef2f86ec12a193858a8e5913cd1c66633f9cc09",
+    "2": "af48aa0714ad3df7af2e08fdb082e6bfbbbaab9cdbb8fc8647b6fd276d2d5d7c"
+  },
+  "input_food_rois_manually_checked_before_inference": true,
+  "roi_ground_truth_labels_used": false,
+  "labels_used_only_for_posthoc_evaluation": true,
+  "limitation": "Single dev-selected case; manually selected image-only ROIs; not an automatic method, not a new generalization score. Sham controls some occlusion effects but cannot isolate all context/appearance changes."
+}

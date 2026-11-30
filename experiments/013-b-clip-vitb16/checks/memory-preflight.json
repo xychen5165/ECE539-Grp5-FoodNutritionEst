@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "physical_batch": 8,
+  "formal_accumulation_steps": 4,
+  "development_labels_read": false,
+  "final_test_accessed": false,
+  "model": "ViT-B-16",
+  "patch_grid": [
+    14,
+    14
+  ],
+  "output_shape": [
+    8,
+    5
+  ],
+  "selected_visual_parameters": 14570496,
+  "head_parameters": 66309,
+  "reference_initial_head_sha256": "2abca65d784f54892a0b44b3aa9e3c57bb7cc53ddd69a37585aa684486411836",
+  "frozen_visual_unchanged": true,
+  "text_tower_unchanged": true,
+  "optimizer_excludes_text": true,
+  "both_selected_blocks_updated": true,
+  "peak_allocated_bytes": 652337152,
+  "peak_reserved_bytes": 763363328,
+  "loss": 0.53262859582901,
+  "seconds": 3.1367585191037506
+}

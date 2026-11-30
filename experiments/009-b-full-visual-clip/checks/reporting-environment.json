@@ -1,0 +1,10 @@
+{
+  "plot_runtime": {
+    "python": "3.10.12",
+    "matplotlib": "3.9.2",
+    "numpy": "1.26.4"
+  },
+  "plot_visually_inspected": true,
+  "reported_metrics_source": "unchanged server training outputs; independent recomputation passed",
+  "github_contacted": false
+}

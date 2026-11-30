@@ -1,0 +1,13 @@
+# Observed historical pins, not a transitive environment lock.
+# Python 3.9.25; CUDA torch wheels and legacy test prerequisites require the documented server environment.
+torch==2.8.0+cu128
+torchvision==0.23.0+cu128
+open_clip_torch==2.24.0
+numpy==2.0.2
+Pillow==11.3.0
+timm==1.0.27
+ftfy==6.3.1
+regex==2026.1.15
+sentencepiece==0.2.0
+protobuf==6.33.6
+opencv-python-headless==4.11.0.86
