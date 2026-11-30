@@ -1,0 +1,539 @@
+dish_id,true_top_ingredients_g,predicted_top_ingredients_g
+dish_1557853229,eggs 126,eggs 87; cauliflower 42; scrambled eggs 8; corn on the cob 2; egg whites 1
+dish_1557861697,eggplant 53,chicken 19; cauliflower 5; beef 4; eggplant 4; fish 3
+dish_1557863012,cucumbers 31,cucumbers 15; bok choy 11; avocado 6; honeydew melons 1
+dish_1558028690,honeydew melons 66,honeydew melons 28; bok choy 1; cantaloupe 1; deprecated 1; pineapple 1
+dish_1558028772,honeydew melons 66; deprecated 65; cantaloupe 61,cantaloupe 79; honeydew melons 44; pineapple 12; berries 10; deprecated 9
+dish_1558029518,yam 111,yam 50; sweet potato 17; potatoes 1; cantaloupe 1
+dish_1558030910,bacon 15,bacon 11
+dish_1558030971,honeydew melons 49,bok choy 5; honeydew melons 5; pineapple 4; avocado 3; cauliflower 3
+dish_1558031019,yam 72; deprecated 61; honeydew melons 49; bacon 15,cantaloupe 62; yam 33; honeydew melons 20; sweet potato 19; pineapple 16
+dish_1558114441,sausage 75,sausage 43; almonds 2
+dish_1558114937,mixed greens 49,mixed greens 16; spinach (raw) 11; garden salad 1; olive oil 1
+dish_1558115512,sausage 126,sausage 103; almonds 5; chicken apple sausage 2
+dish_1558115825,grapes 62,grapes 83
+dish_1558116201,sausage 91,sausage 69; almonds 2; chicken apple sausage 1
+dish_1558372525,almonds 42,almonds 36
+dish_1558372650,grapes 83,grapes 90; cherry tomatoes 1
+dish_1558379128,grapes 53,grapes 38; cherry tomatoes 3
+dish_1558379639,sausage 112,sausage 68; almonds 5; chicken apple sausage 1
+dish_1558379712,almonds 119,almonds 75; eggs 1
+dish_1558379876,deprecated 143; almonds 119; sausage 112,almonds 93; sausage 90; scrambled eggs 16; chicken apple sausage 11; grapes 8
+dish_1558380464,almonds 48,almonds 43
+dish_1558380527,sausage 112,sausage 43; almonds 9; bacon 5; sweet potato 1; yam 1
+dish_1558380557,sausage 112; grapes 52; almonds 48,sausage 93; almonds 35; grapes 11; chicken apple sausage 9; scrambled eggs 5
+dish_1558457530,cauliflower 64,cauliflower 73; chicken 6; potatoes 2; eggs 1
+dish_1558458541,almonds 51,almonds 48
+dish_1558458584,grapes 77; almonds 51; spinach (raw) 14,grapes 50; almonds 20; spinach (raw) 13; olives 13; mixed greens 7
+dish_1558458737,white rice 32,white rice 12; chicken 12; corn on the cob 6; cauliflower 6; hash browns 6
+dish_1558459276,white rice 79,white rice 24; chicken 23; mixed greens 7; hash browns 3; cauliflower 2
+dish_1558462036,spinach (raw) 13,spinach (raw) 22; mixed greens 6
+dish_1558462106,grapes 37,grapes 27; cherry tomatoes 2
+dish_1558462228,white rice 17,white rice 7; mixed greens 6; cauliflower 2; chicken 2; wheat berry 1
+dish_1558463429,grapes 61,grapes 35
+dish_1558544427,eggs 103,scrambled eggs 78; eggs 44; cauliflower 1
+dish_1558546918,white rice 54,white rice 38; chicken 2; cauliflower 2; wheat berry 1; mixed greens 1
+dish_1558547008,potatoes 96,potatoes 33; sweet potato 19; yam 4; roasted potatoes 3; cantaloupe 1
+dish_1558549150,grapes 66,grapes 44
+dish_1558549214,cherry tomatoes 115; potatoes 95; white rice 75; grapes 66; spinach (raw) 10,cherry tomatoes 29; cauliflower 18; cantaloupe 16; white rice 14; egg whites 12
+dish_1558550181,grapes 42,grapes 8; cherry tomatoes 7; berries 1
+dish_1558550218,apple 142; grapes 42; almonds 22,apple 36; grapes 21; cantaloupe 12; berries 11; deprecated 10
+dish_1558629818,almonds 27,almonds 38; sausage 3; chicken apple sausage 1; grapes 1
+dish_1558632921,apple 155,apple 124; pears 2; deprecated 2; mandarin oranges 1
+dish_1558635865,corn on the cob 19,corn on the cob 44
+dish_1558639221,cauliflower 98,cauliflower 67; egg whites 2
+dish_1558639907,cherry tomatoes 58,cherry tomatoes 54; tomatoes 2
+dish_1558640267,grapes 92,cherry tomatoes 55; grapes 23; berries 1
+dish_1558640671,cantaloupe 95,cantaloupe 47
+dish_1558640705,apple 116; cantaloupe 95; cherry tomatoes 23,cantaloupe 141; deprecated 6; apple 5; pineapple 4; carrot 4
+dish_1558640882,cantaloupe 95,cantaloupe 57
+dish_1558640917,cauliflower 21,cauliflower 46
+dish_1558641989,cauliflower 55,cauliflower 66
+dish_1558642021,apple 154; corn on the cob 110; cherry tomatoes 102; cauliflower 55,cherry tomatoes 144; apple 124; cauliflower 37; carrot 15; corn on the cob 13
+dish_1558720289,cauliflower 80,cauliflower 66
+dish_1558721323,cantaloupe 93,cantaloupe 48; carrot 15
+dish_1558721700,cantaloupe 56,cantaloupe 26; carrot 14
+dish_1558721726,apple 143,apple 112; deprecated 5
+dish_1558721904,apple 143,apple 100; deprecated 1; pears 1
+dish_1558723047,cantaloupe 93,cantaloupe 64; carrot 1
+dish_1558723449,apple 143,apple 83; deprecated 1; pears 1
+dish_1558723537,cauliflower 58,cauliflower 31
+dish_1558723568,apple 143; cantaloupe 67; cauliflower 58; corn on the cob 49; carrot 39,carrot 87; apple 63; cantaloupe 33; corn on the cob 24; cauliflower 17
+dish_1558723639,cauliflower 41,cauliflower 45
+dish_1558723777,apple 143,apple 86; deprecated 1
+dish_1558723960,cauliflower 52,cauliflower 24
+dish_1558724005,cantaloupe 93,cantaloupe 38; carrot 1
+dish_1558724031,cherry tomatoes 107; cantaloupe 93; cauliflower 52; almonds 51,cantaloupe 56; grapes 37; cherry tomatoes 26; almonds 24; carrot 15
+dish_1558724689,cauliflower 79,cauliflower 70
+dish_1558724723,broccoli 112,broccoli 92
+dish_1558724912,carrot 75,carrot 76; cantaloupe 20
+dish_1558725049,brussels sprouts 100,brussels sprouts 58
+dish_1558725193,almonds 132,almonds 71; sausage 5; chicken apple sausage 1
+dish_1558725226,cauliflower 79,cauliflower 43
+dish_1558725403,almonds 50,almonds 31
+dish_1558725576,cauliflower 79,cauliflower 61
+dish_1558725621,brussels sprouts 94; cauliflower 79; almonds 50,cauliflower 24; carrot 22; almonds 19; brussels sprouts 18; cherry tomatoes 15
+dish_1558725734,carrot 75,carrot 76; cantaloupe 1
+dish_1559061675,watermelon 83,cantaloupe 30; deprecated 10; carrot 4; watermelon 3; strawberries 2
+dish_1559061752,eggs 124,eggs 66; scrambled eggs 42; cauliflower 2; strawberries 1
+dish_1559062051,sweet potato 74,sweet potato 36; potatoes 8; roasted potatoes 2; yam 2; cauliflower 2
+dish_1559062082,eggs 124; watermelon 83; sweet potato 74; turkey bacon 30,scrambled eggs 78; eggs 50; egg whites 24; berries 17; strawberries 11
+dish_1559233102,scrambled eggs 124,scrambled eggs 61; eggs 39
+dish_1559233144,scrambled eggs 124; garden salad 39; bacon 35,scrambled eggs 196; eggs 45; bacon 10; broccoli 8; chicken apple sausage 3
+dish_1559235639,strawberries 103,strawberries 75; berries 17; watermelon 1
+dish_1559235690,eggs 111,scrambled eggs 55; eggs 26; cauliflower 2
+dish_1559245848,orange 127,orange 65; corn on the cob 6; apple 5; mandarin oranges 4; carrot 4
+dish_1559245920,cauliflower 57,cauliflower 69; egg whites 1
+dish_1559589873,mushroom 54,almonds 12; mushroom 7; olives 5; sweet potato 3; sausage 2
+dish_1559589902,mushroom 54; asparagus 22,brussels sprouts 23; bok choy 11; asparagus 8; green beans 7; eggplant 6
+dish_1559589942,pizza 103; mushroom 54; asparagus 22,cheese pizza 60; caesar salad 17; pizza 12; chicken 10; pepperoni pizza 9
+dish_1559590005,pizza 103; mushroom 54; spinach (raw) 39; asparagus 22; olive oil 6,cheese pizza 27; pizza 17; beef 15; chicken 12; caesar salad 8
+dish_1559590031,pizza 103; mushroom 54; spinach (raw) 39; asparagus 22; kale 14,cheese pizza 28; beef 21; chicken 20; caesar salad 19; broccoli 16
+dish_1559667948,bagels 46; cream cheese 11,bagels 41; cheese pizza 11; corn on the cob 9; cream cheese 1
+dish_1559667973,scrambled eggs 122; bagels 46; cream cheese 11,scrambled eggs 27; corn on the cob 26; bagels 25; sausage 16; eggs 9
+dish_1559667994,scrambled eggs 122; bagels 46; hash browns 34; cream cheese 11,scrambled eggs 17; bagels 16; corn on the cob 13; eggs 11; sausage 10
+dish_1559668016,scrambled eggs 122; honeydew melons 66; bagels 46; hash browns 34; cream cheese 11,scrambled eggs 16; egg whites 12; sausage 11; grapes 10; broccoli 10
+dish_1559674689,honeydew melons 177,honeydew melons 67; bok choy 1; pineapple 1
+dish_1559674781,honeydew melons 177; grapes 26,honeydew melons 94; bok choy 1
+dish_1559674866,honeydew melons 177; caesar salad 100; grapes 26,honeydew melons 110; broccoli 15; potatoes 14; caesar salad 9; cantaloupe 7
+dish_1559678083,mixed greens 35; cherry tomatoes 9; cucumbers 7; olive oil 7; carrot 4,mixed greens 99; olives 15; broccoli 13; avocado 6; lettuce 6
+dish_1559678104,broccoli 69; mixed greens 35; cherry tomatoes 9; olive oil 7; cucumbers 7,broccoli 165; mixed greens 28; spinach (raw) 3; olives 3; lettuce 2
+dish_1559678127,broccoli 69; eggplant 35; mixed greens 35; cherry tomatoes 9; olive oil 7,mixed greens 74; broccoli 40; chicken 14; arugula 12; lettuce 11
+dish_1559678146,beef 87; broccoli 69; eggplant 35; mixed greens 35; millet 12,mixed greens 57; broccoli 51; beef 39; chicken 20; spinach (raw) 12
+dish_1559845745,pears 201; potatoes 121,potatoes 145; pears 17; mandarin oranges 10; cantaloupe 9; pineapple 8
+dish_1559845767,pears 201; potatoes 121; mandarin oranges 53,potatoes 49; pears 36; cantaloupe 26; mandarin oranges 22; pineapple 16
+dish_1559846311,pears 201,pears 176; apple 6; mandarin oranges 2; orange 1
+dish_1559846334,pears 201; broccoli 32,pears 144; broccoli 33; brussels sprouts 15; mandarin oranges 11; apple 6
+dish_1559846363,pears 201; mandarin oranges 53; broccoli 32,pears 71; mandarin oranges 61; orange 9; broccoli 5; apple 4
+dish_1559846450,pears 201,pears 122; apple 22; mandarin oranges 4; orange 2; deprecated 1
+dish_1559846504,pears 201; broccoli 32,pears 131; apple 26; mandarin oranges 25; broccoli 11; orange 4
+dish_1559846528,pears 201; almonds 34; broccoli 32,almonds 33; pears 33; mandarin oranges 16; sausage 14; potatoes 7
+dish_1559846585,pears 201,pears 118; apple 3; mandarin oranges 3; orange 2
+dish_1559846825,pizza 95,cheese pizza 58; pizza 18; pepperoni pizza 2; caesar salad 2; chicken 2
+dish_1559925037,bacon 10,bacon 10
+dish_1559925083,sweet potato 36; yam 36; bacon 10,yam 41; sweet potato 25; bacon 9; carrot 6; cantaloupe 2
+dish_1560369080,spinach (raw) 31; olive oil 5; blueberries 5; radishes 5; vinegar 2,mixed greens 16; arugula 10; olives 9; lettuce 7; olive oil 7
+dish_1560369102,asparagus 72; spinach (raw) 31; radishes 5; olive oil 5; blueberries 5,mixed greens 57; spinach (raw) 10; onions 8; avocado 8; asparagus 8
+dish_1560369122,asparagus 72; honeydew melons 62; spinach (raw) 31; olive oil 5; radishes 5,broccoli 58; mixed greens 41; chicken 18; cucumbers 12; olives 11
+dish_1560369146,pork 136; asparagus 72; honeydew melons 62; spinach (raw) 31; brown rice 18,chicken 58; mixed greens 30; olives 20; spinach (raw) 17; fish 15
+dish_1560370804,,corn on the cob 39; orange with peel 1; pineapple 1
+dish_1560370833,frozen yogurt 93,bagels 8; corn on the cob 6; cookies 3; eggplant 3; mushroom 3
+dish_1560445069,grapefruit juice 243,grapefruit juice 101; tomatoes 4; cherry tomatoes 4; grapes 1; berries 1
+dish_1560454488,mixed greens 22; cherry tomatoes 5; cucumbers 4; olive oil 4; carrot 3,mixed greens 9; spinach (raw) 8; arugula 3; cucumbers 3; olive oil 3
+dish_1560454513,mixed greens 22; green beans 20; cherry tomatoes 5; olive oil 4; cucumbers 4,asparagus 14; cherry tomatoes 12; mixed greens 9; bell peppers 6; spinach (raw) 6
+dish_1560454539,wild rice 57; mixed greens 22; green beans 20; cherry tomatoes 5; cucumbers 4,olives 13; cherry tomatoes 11; spinach (raw) 11; mixed greens 8; tofu 7
+dish_1560454562,fish 118; wild rice 57; corn 24; mixed greens 22; green beans 20,salmon 39; chicken 32; fish 23; beef 19; chicken thighs 17
+dish_1560454970,cherry tomatoes 55,cherry tomatoes 44; tomatoes 1
+dish_1560455000,cherry tomatoes 55; cucumbers 29,cherry tomatoes 56; honeydew melons 19; cucumbers 4; bok choy 1; brussels sprouts 1
+dish_1560455030,cherry tomatoes 55; cucumbers 29,cherry tomatoes 62; bell peppers 11; carrot 7; cucumbers 4; tomatoes 2
+dish_1560455059,cherry tomatoes 55; celery 31; cucumbers 29,cherry tomatoes 63; bell peppers 22; carrot 11; tomatoes 6; cucumbers 2
+dish_1560455090,cherry tomatoes 55; celery 31; cucumbers 29; chicken 21,cherry tomatoes 94; bell peppers 44; carrot 23; tomatoes 11; cucumbers 6
+dish_1560455158,arugula 19; mixed greens 13; lettuce 6; carrot 5; olive oil 5,mixed greens 14; arugula 13; spinach (raw) 12; olive oil 5; kale 4
+dish_1560455179,honeydew melons 95; arugula 19; mixed greens 13; lettuce 6; carrot 5,honeydew melons 39; bok choy 14; cucumbers 12; arugula 7; spinach (raw) 6
+dish_1560455203,honeydew melons 95; green beans 38; arugula 19; mixed greens 13; lettuce 6,honeydew melons 28; bok choy 27; green beans 11; cucumbers 11; arugula 7
+dish_1560455224,honeydew melons 95; wild rice 56; green beans 38; arugula 19; mixed greens 13,cucumbers 41; mixed greens 18; olives 16; spinach (raw) 13; sausage 11
+dish_1560455263,honeydew melons 95; chicken 91; wild rice 56; green beans 38; arugula 19,chicken 34; mixed greens 28; olives 23; cucumbers 19; arugula 19
+dish_1560455343,spinach (raw) 27; blueberries 5; olive oil 4; carrot 2; vinegar 1,spinach (raw) 8; mixed greens 8; olives 4; cherry tomatoes 3; cucumbers 2
+dish_1560455380,chard 37; spinach (raw) 27; blueberries 5; olive oil 4; carrot 2,mixed greens 19; arugula 12; olive oil 10; spinach (raw) 9; lettuce 7
+dish_1560455399,fish 46; chard 37; spinach (raw) 27; corn 9; olive oil 6,fish 19; cherry tomatoes 12; arugula 12; salmon 10; mixed greens 10
+dish_1560455421,fish 46; corn on the cob 40; chard 37; spinach (raw) 27; corn 9,salmon 20; fish 20; chicken 17; caesar salad 12; cherry tomatoes 8
+dish_1560455442,pizza 104; fish 46; corn on the cob 40; chard 37; spinach (raw) 27,fish 36; caesar salad 29; chicken 20; cheese pizza 17; salmon 12
+dish_1560456794,fish 123; corn 25; arugula 6; carrot 6; sour cream 6,chicken 15; tofu 12; squash 11; salmon 8; fish 6
+dish_1560456814,fish 123; wild rice 95; corn 25; carrot 6; arugula 6,wheat berry 25; tofu 15; salmon 12; beef 10; pork 9
+dish_1560456833,fish 123; broccoli 95; wild rice 95; corn 25; carrot 6,broccoli 39; wheat berry 31; pork 26; fish 13; salmon 12
+dish_1560456853,fish 123; caesar salad 123; broccoli 95; wild rice 95; corn 25,caesar salad 88; broccoli 53; fish 19; chicken 18; tomatoes 13
+dish_1560527950,watermelon 77,watermelon 60; pineapple 1; deprecated 1; honeydew melons 1
+dish_1560541680,arugula 52; chard 9; olive oil 7; blueberries 4; walnuts 2,arugula 22; olive oil 8; spinach (raw) 7; mixed greens 6; mustard greens 6
+dish_1560541706,cauliflower 63; arugula 52; chard 9; olive oil 7; blueberries 4,mixed greens 20; cauliflower 18; arugula 15; caesar salad 15; broccoli 13
+dish_1560541760,chicken 192; cauliflower 63; arugula 52; white rice 19; chard 9,fish 40; beef 34; caesar salad 28; pork 19; broccoli 16
+dish_1560541793,chicken 192; carrot 89; cauliflower 63; arugula 52; white rice 19,broccoli 25; fish 16; caesar salad 15; cauliflower 13; pork 11
+dish_1560799113,pizza 37,cheese pizza 52; pizza 5; pepperoni pizza 2
+dish_1560799277,pizza 37; broccoli 36,cheese pizza 29; pizza 13; caesar salad 5; broccoli 4; carrot 3
+dish_1560799558,pizza 74,cheese pizza 63; pizza 11; pepperoni pizza 4; watermelon 3; caesar salad 1
+dish_1560799590,pizza 74; spinach (raw) 56; olive oil 9; onions 9; apple 4,pork 14; fish 13; spinach (raw) 10; pizza 9; beef 8
+dish_1560799615,squash 118; pizza 74; spinach (raw) 56; olive oil 10; onions 9,pineapple 22; watermelon 12; broccoli 12; roasted potatoes 12; berries 11
+dish_1560799647,pork 146; squash 118; pizza 74; spinach (raw) 56; white rice 20,broccoli 31; pork 27; beef 22; arugula 21; cucumbers 20
+dish_1560802562,kale 2; chickpeas 1; bulgur 1,mixed greens 9; arugula 7; olive oil 2; spinach (raw) 1; cucumbers 1
+dish_1560802730,chicken breast 48; wheat berry 5; cherry tomatoes 2; kale 2; spinach (raw) 1,arugula 18; spinach (raw) 6; fish 5; caesar salad 4; mixed greens 3
+dish_1560802764,chicken breast 48; squash 35; wheat berry 5; cherry tomatoes 2; kale 2,fish 24; tofu 15; eggplant 14; caesar salad 6; squash 4
+dish_1560802853,chicken breast 48; squash 35; white rice 19; wheat berry 5; cherry tomatoes 2,fish 27; eggplant 11; tofu 9; caesar salad 9; pizza 6
+dish_1561049320,bacon 19,bacon 35
+dish_1561049373,scrambled eggs 127; bacon 19,scrambled eggs 58; bacon 41; eggs 2; turkey bacon 1; chicken 1
+dish_1561049409,scrambled eggs 127; raspberries 51; bacon 19,scrambled eggs 71; bacon 37; sausage 2; eggs 2; turkey bacon 1
+dish_1561049435,scrambled eggs 127; cantaloupe 60; raspberries 51; bacon 19,scrambled eggs 133; bacon 19; broccoli 16; eggs 5; sausage 4
+dish_1561148303,cheese pizza 45,cheese pizza 49; pepperoni pizza 3; pizza 1
+dish_1561148336,cheese pizza 45; arugula 7; mustard greens 5; cherry tomatoes 2; tomatoes 2,cheese pizza 60; pizza 7; caesar salad 4; pepperoni pizza 3; beef 1
+dish_1561148481,ground turkey 50; cheese pizza 45; arugula 7; mushroom 7; white rice 7,cheese pizza 33; fish 29; pork 16; beef 9; chicken 8
+dish_1561392512,berries 75,berries 57; watermelon 3
+dish_1561392543,berries 75; cucumbers 11; bell peppers 11; olive oil 9; radishes 9,berries 76; watermelon 4; strawberries 2; cherry tomatoes 1; mixed greens 1
+dish_1561392570,berries 75; broccoli 68; bell peppers 11; cucumbers 11; olive oil 9,berries 82; broccoli 8; arugula 4; watermelon 4; mixed greens 4
+dish_1561392593,scrambled eggs 138; berries 75; broccoli 68; cucumbers 11; bell peppers 11,scrambled eggs 67; broccoli 26; brussels sprouts 10; berries 10; eggs 10
+dish_1561392632,scrambled eggs 138; berries 75; broccoli 68; bacon 27; cucumbers 11,scrambled eggs 90; broccoli 40; sausage 22; eggs 13; bacon 8
+dish_1561407208,chicken 24; white rice 2; spinach (raw) 1; broccoli 1; green beans 1,bacon 14; chicken 2; fish 1
+dish_1561407249,chicken 24; mixed greens 15; pears 3; olive oil 3; cherry tomatoes 2,fish 8; arugula 6; lentils 4; olive oil 4; mixed greens 2
+dish_1561407283,carrot 30; chicken 24; mixed greens 15; pears 3; olive oil 3,fish 14; wheat berry 8; salmon 7; carrot 6; brown rice 5
+dish_1561407312,couscous 35; carrot 30; chicken 24; mixed greens 15; pears 3,caesar salad 13; chicken thighs 10; fish 7; fried rice 7; salmon 7
+dish_1561480391,berries 113,berries 109; watermelon 12; blackberries 2; grapes 2; oatmeal 1
+dish_1561480414,berries 113; turkey bacon 16,berries 100; watermelon 4; grapes 1; sausage 1; sweet potato 1
+dish_1561480439,berries 113; pineapple 60; turkey bacon 16,berries 77; pineapple 17; watermelon 16; yam 12; sweet potato 9
+dish_1561480460,berries 113; scrambled eggs 88; pineapple 60; turkey bacon 16,berries 70; pineapple 19; cottage cheese 16; watermelon 16; scrambled eggs 15
+dish_1561567053,watermelon 87,watermelon 59; pineapple 1
+dish_1561567086,yam 94; watermelon 87,yam 42; sweet potato 38; cantaloupe 31; watermelon 14; berries 11
+dish_1561574600,eggplant 98; olive oil 1; salt 1,eggplant 28; roasted potatoes 23; sweet potato 11; tofu 6; squash 3
+dish_1561574623,eggplant 98; chicken 40; wheat berry 4; mushroom 2; cream 2,eggplant 29; chicken 18; roasted potatoes 16; pork 15; tofu 8
+dish_1561574974,eggplant 149; olive oil 1; salt 1,eggplant 35; roasted potatoes 14; sweet potato 11; tofu 7; squash 4
+dish_1561575033,eggplant 149; chicken 146; wheat berry 15; mushroom 7; cream 6,beef 31; chicken 27; pork 24; salmon 20; tofu 12
+dish_1561575068,eggplant 149; chicken 146; lettuce 41; cucumbers 21; wheat berry 15,olives 22; beef 20; chicken 18; cherry tomatoes 12; pork 10
+dish_1561576590,squash 100; olive oil 1,squash 42; tofu 7; cauliflower 6; eggplant 6; roasted potatoes 5
+dish_1561576618,squash 100; eggplant 85; olive oil 2; salt 1,roasted potatoes 29; eggplant 26; squash 11; pork 11; cauliflower 9
+dish_1561576652,cauliflower 134; squash 100; eggplant 85; olive oil 2; salt 1,cauliflower 61; eggplant 49; roasted potatoes 23; tofu 13; brussels sprouts 11
+dish_1561576680,cauliflower 134; chicken 104; squash 100; eggplant 85; wheat berry 10,cauliflower 50; beef 38; roasted potatoes 24; pork 19; eggplant 15
+dish_1561576707,cauliflower 134; chicken 104; squash 100; eggplant 85; caesar salad 37,caesar salad 37; cauliflower 30; chicken 27; roasted potatoes 22; beef 21
+dish_1561576737,cauliflower 134; chicken 104; squash 100; eggplant 85; caesar salad 37,caesar salad 30; cauliflower 29; chicken 25; eggplant 21; pork 16
+dish_1561576767,cauliflower 134; chicken 104; pineapple 102; squash 100; eggplant 85,caesar salad 62; broccoli 29; cauliflower 25; chicken 23; roasted potatoes 17
+dish_1561576794,cauliflower 134; chicken 104; pineapple 102; squash 100; beef 89,broccoli 43; caesar salad 34; chicken 30; pork 19; brussels sprouts 18
+dish_1561654707,scrambled eggs 135,scrambled eggs 115; eggs 12; watermelon 1
+dish_1561654732,scrambled eggs 135; sweet potato 56,scrambled eggs 81; chicken apple sausage 10; sweet potato 8; sausage 6; eggs 5
+dish_1561654756,scrambled eggs 135; sweet potato 56; brussels sprouts 34,scrambled eggs 109; broccoli 12; sweet potato 8; brussels sprouts 6; fried rice 5
+dish_1561663990,chicken 91; carrot 9; brown rice 9; chard 2; olive oil 2,chicken 25; salmon 16; pork 7; chicken thighs 6; beef 2
+dish_1561664013,chicken 91; pork 32; carrot 9; brown rice 9; white rice 5,pork 42; salmon 26; chicken 15; beef 7; chicken thighs 5
+dish_1561664042,chicken 91; cucumbers 46; pork 32; carrot 9; brown rice 9,chicken 54; pork 19; salmon 15; bok choy 11; squash 9
+dish_1561664061,chicken 91; green beans 60; cucumbers 46; pork 32; carrot 9,chicken 53; squash 41; bok choy 30; green beans 17; salmon 11
+dish_1561664977,green beans 47,green beans 43
+dish_1561665024,green beans 47; mixed greens 44; apple 9; millet 7; olive oil 7,green beans 54; kale 16; spinach (raw) 5; caesar salad 4; olive oil 4
+dish_1561665065,chicken 144; green beans 47; mixed greens 44; carrot 14; brown rice 14,quinoa 76; pork 11; fish 10; caesar salad 10; salmon 10
+dish_1561666761,cheese pizza 43,cheese pizza 34; pepperoni pizza 4; bacon 1
+dish_1561666794,caesar salad 54; cheese pizza 43,caesar salad 83; cheese pizza 24; broccoli 14; cauliflower 3; roasted potatoes 3
+dish_1561666821,caesar salad 54; cheese pizza 43; mixed greens 26; lettuce 17; cucumbers 9,caesar salad 56; cheese pizza 24; broccoli 19; chicken 9; pepperoni pizza 9
+dish_1561666849,corn on the cob 128; caesar salad 54; cheese pizza 43; mixed greens 26; lettuce 17,caesar salad 41; chicken 12; broccoli 11; cheese pizza 10; corn on the cob 8
+dish_1561666875,corn on the cob 128; caesar salad 54; chicken 48; cheese pizza 43; mixed greens 26,caesar salad 35; broccoli 16; quinoa 15; chicken 11; cheese pizza 9
+dish_1561666897,corn on the cob 128; caesar salad 54; chicken 48; cheese pizza 43; pork 29,caesar salad 19; quinoa 13; broccoli 10; cauliflower 10; chicken 9
+dish_1561666923,corn on the cob 128; caesar salad 54; chicken 48; cheese pizza 43; pork 29,caesar salad 34; broccoli 22; quinoa 16; chicken 15; cheese pizza 11
+dish_1562010048,pork 145; wheat berry 19; cabbage 19; carrot 5; mayonnaise 4,pork 36; wheat berry 25; tofu 21; beef 21; fish 19
+dish_1562010085,pork 145; brussels sprouts 64; wheat berry 19; cabbage 19; carrot 5,pork 23; tofu 23; wheat berry 20; beef 17; brussels sprouts 15
+dish_1562010130,pork 145; brussels sprouts 64; chickpeas 56; wheat berry 19; cabbage 19,broccoli 42; pork 27; caesar salad 18; chicken 18; quinoa 18
+dish_1562011727,pork 133; wheat berry 18; cabbage 18; carrot 4; mayonnaise 4,wheat berry 40; pork 31; fish 18; salmon 16; tofu 15
+dish_1562011765,pork 133; brussels sprouts 99; wheat berry 18; cabbage 18; carrot 4,pork 37; tofu 19; chicken 18; steak 17; fish 17
+dish_1562011794,pork 133; brussels sprouts 99; couscous 81; wheat berry 18; cabbage 18,wheat berry 26; pork 19; brussels sprouts 17; broccoli 16; caesar salad 13
+dish_1562086037,berries 121,berries 118; grapes 7; watermelon 1
+dish_1562086067,berries 121; yam 88,berries 56; yam 31; sweet potato 28; watermelon 19; grapes 10
+dish_1562086116,berries 121; yam 88; scrambled eggs 76,scrambled eggs 36; berries 24; yam 18; sweet potato 9; sausage 8
+dish_1562086501,scrambled eggs 132,scrambled eggs 112; eggs 15; cauliflower 1; sweet potato 1
+dish_1562086564,scrambled eggs 132,berries 53; pineapple 26; sweet potato 24; broccoli 20; grapes 18
+dish_1562086595,scrambled eggs 132; yogurt 37,berries 47; pineapple 35; watermelon 31; egg whites 27; sweet potato 18
+dish_1562094621,green beans 34,green beans 35
+dish_1562094694,mixed greens 56; green beans 34; cherry tomatoes 14; olive oil 11; cucumbers 11,mixed greens 107; arugula 27; spinach (raw) 21; avocado 16; olive oil 11
+dish_1562094730,chicken thighs 149; mixed greens 56; green beans 34; quinoa 15; cherry tomatoes 14,fish 95; chicken 53; mixed greens 23; beef 20; pork 17
+dish_1562095283,spinach (raw) 118; cucumbers 24; olive oil 19; onions 14; vinegar 9,arugula 15; mustard greens 15; mixed greens 14; olive oil 13; cherry tomatoes 13
+dish_1562095340,pizza 184; spinach (raw) 118; cucumbers 24; olive oil 19; onions 14,fish 32; chicken 20; mixed greens 19; arugula 16; wheat berry 14
+dish_1562096343,cucumbers 62,cucumbers 18; bok choy 16; squash 8; zucchini 7; brussels sprouts 2
+dish_1562096372,chicken thighs 173; cucumbers 62; quinoa 17; squash 9; eggplant 9,chicken 85; squash 29; quinoa 20; salmon 20; bok choy 20
+dish_1562096401,chicken thighs 173; green beans 65; cucumbers 62; quinoa 17; mushroom 9,chicken 67; quinoa 48; squash 37; green beans 34; caesar salad 33
+dish_1562097624,wheat berry 66; olive oil 2,mixed greens 15; wheat berry 3; olives 2; arugula 2; almonds 2
+dish_1562097653,wheat berry 66; arugula 17; olive oil 5; lettuce 4; carrot 3,mixed greens 32; arugula 12; olive oil 3; spinach (raw) 3; olives 2
+dish_1562097673,fish 140; wheat berry 66; white beans 28; arugula 22; olive oil 11,chicken 52; fish 47; salmon 18; pork 10; brown rice 10
+dish_1562180025,chicken 140; bacon 36; vegetable oil 35; buttermilk 28; flour 14,bacon 94; sausage 21; scrambled eggs 19; turkey bacon 11; pork 7
+dish_1562180089,squash 179; chicken 140; bacon 36; vegetable oil 35; buttermilk 28,scrambled eggs 42; bacon 23; chicken 23; salmon 14; pork 13
+dish_1562180157,squash 179; chicken 140; spinach (raw) 78; bacon 36; vegetable oil 35,broccoli 26; mixed greens 25; scrambled eggs 21; spinach (raw) 18; egg whites 18
+dish_1562602803,milk 55; greek yogurt 52; chia seeds 13,chicken 21; olives 8; white rice 7; pork 5; mushroom 2
+dish_1562602832,strawberries 68; milk 55; greek yogurt 52; chia seeds 13,berries 75; watermelon 2; strawberries 1; blackberries 1; cherry tomatoes 1
+dish_1562602860,watermelon 70; strawberries 68; milk 55; greek yogurt 52; chia seeds 13,berries 107; watermelon 18; sweet potato 4; strawberries 4; blackberries 1
+dish_1562602888,egg whites 85; watermelon 70; strawberries 68; milk 55; greek yogurt 52,berries 104; egg whites 70; watermelon 11; cottage cheese 11; cherry tomatoes 10
+dish_1562602918,egg whites 85; sweet potato 74; watermelon 70; strawberries 68; milk 55,berries 101; egg whites 91; sweet potato 61; watermelon 20; pineapple 18
+dish_1562602945,egg whites 85; berries 75; sweet potato 74; watermelon 70; strawberries 68,berries 145; egg whites 68; sweet potato 32; pineapple 21; watermelon 14
+dish_1562611580,pepperoni pizza 50,cheese pizza 58; pepperoni pizza 2; pizza 1
+dish_1562611620,pepperoni pizza 50; steak 20; white rice 3; onions 2; pineapple 1,cheese pizza 14; pepperoni pizza 12; beef 11; roasted potatoes 11; pork 4
+dish_1562611649,pepperoni pizza 50; spinach (raw) 44; steak 20; olive oil 7; blueberries 7,beef 24; chicken 6; pork 6; chicken breast 6; bacon 5
+dish_1562611680,caesar salad 110; pepperoni pizza 50; spinach (raw) 44; steak 20; olive oil 7,beef 26; chicken 16; cheese pizza 15; caesar salad 14; fish 11
+dish_1562614895,broccoli 148,broccoli 52; caesar salad 30; cauliflower 2; bok choy 1; brussels sprouts 1
+dish_1562614952,broccoli 148; chicken thighs 117; steak 89; white rice 12; brown rice 12,broccoli 96; beef 37; pork 23; steak 17; chicken 14
+dish_1562614980,broccoli 148; chicken thighs 117; steak 89; mushroom 82; white rice 12,broccoli 90; beef 25; pork 22; steak 19; fish 15
+dish_1562691538,egg whites 96,egg whites 59; broccoli 40; cauliflower 31; sweet potato 15; chicken 8
+dish_1562691566,egg whites 96; broccoli 89; olive oil 2,broccoli 44; caesar salad 13; chicken 12; cauliflower 10; white rice 10
+dish_1562691613,egg whites 96; broccoli 89; sweet potato 56; yam 56; olive oil 2,broccoli 103; egg whites 46; sweet potato 28; chicken breast 10; scrambled eggs 9
+dish_1562691674,egg whites 96; broccoli 89; sweet potato 56; yam 56; chicken apple sausage 45,broccoli 104; egg whites 36; cauliflower 26; roasted potatoes 25; chicken 23
+dish_1562691705,watermelon 119; egg whites 96; broccoli 89; sweet potato 56; yam 56,broccoli 148; egg whites 30; cauliflower 18; berries 18; sweet potato 17
+dish_1562691737,pineapple 146; watermelon 119; egg whites 96; broccoli 89; sweet potato 56,pineapple 110; broccoli 84; berries 60; cantaloupe 43; roasted potatoes 19
+dish_1562698100,squash 82; olive oil 1,squash 15; zucchini 14; bok choy 10; caesar salad 4; cucumbers 3
+dish_1562698132,squash 82; fish 64; lentils 13; olive oil 3; corn 3,fish 15; pork 10; brussels sprouts 10; broccoli 8; caesar salad 7
+dish_1562698209,beef 103; millet 14; shallots 7; bok choy 3; onions 3,steak 33; pork 25; beef 11; chicken 4; bacon 3
+dish_1562698239,beef 103; white rice 95; millet 14; shallots 7; bok choy 3,white rice 44; pork 44; cauliflower 13; beef 13; chicken 13
+dish_1562698276,beef 103; white rice 95; broccoli 77; millet 14; shallots 7,broccoli 82; white rice 30; pork 21; beef 18; cauliflower 16
+dish_1562699570,brown rice 22,white rice 17; scrambled eggs 4; chicken 3; cauliflower 2; wheat berry 2
+dish_1562699612,quinoa 50; brown rice 22; olive oil 2,hash browns 13; wheat berry 12; pork 10; scrambled eggs 9; white rice 9
+dish_1562699652,quinoa 50; brown rice 22; spinach (raw) 17; olive oil 4; cucumbers 3,spinach (raw) 51; white rice 14; broccoli 9; mixed greens 5; wheat berry 4
+dish_1562699699,beef 87; quinoa 50; brown rice 22; spinach (raw) 17; millet 12,beef 57; white rice 22; pork 21; salmon 19; broccoli 19
+dish_1562700685,mushroom 110,pork 31; chicken 19; wheat berry 7; beef 7; salmon 4
+dish_1562700718,beef 111; mushroom 110; millet 15; shallots 7; bok choy 4,pork 56; beef 41; steak 22; chicken 12; wheat berry 6
+dish_1562700760,cauliflower 163; beef 111; mushroom 110; millet 15; shallots 7,cauliflower 67; beef 56; pork 21; roasted potatoes 19; chicken 8
+dish_1562775212,oatmeal 136,oatmeal 88; chicken 3; berries 3; yogurt 2; cottage cheese 2
+dish_1562775241,oatmeal 136; berries 84,berries 112; oatmeal 8; watermelon 3; strawberries 2; grapes 1
+dish_1562775275,oatmeal 136; cantaloupe 98; berries 84,cantaloupe 148; sweet potato 12; yam 10; watermelon 9; berries 7
+dish_1562784242,pizza 32,cheese pizza 38; pizza 12; pepperoni pizza 5; caesar salad 1
+dish_1562784266,corn on the cob 44; pizza 32,corn on the cob 31; cheese pizza 31; pineapple 8; pizza 5; pepperoni pizza 4
+dish_1562784307,eggplant 79; corn on the cob 44; pizza 32; olive oil 1; salt 1,corn on the cob 29; cheese pizza 24; roasted potatoes 13; sweet potato 10; tofu 7
+dish_1562784347,eggplant 79; corn on the cob 44; mustard greens 37; pizza 32; arugula 25,caesar salad 24; cheese pizza 14; fish 14; broccoli 14; chicken thighs 9
+dish_1562784388,pilaf 94; eggplant 79; corn on the cob 44; mustard greens 37; pizza 32,wheat berry 13; broccoli 13; caesar salad 10; mixed greens 10; tofu 9
+dish_1562785328,mustard greens 32; arugula 21; apple 11; bulgur 11; olive oil 8,mixed greens 41; arugula 8; lettuce 4; olive oil 4; spinach (raw) 2
+dish_1562785369,pork 109; mustard greens 32; arugula 21; brown rice 15; olive oil 11,mixed greens 26; olives 20; chicken 20; onions 12; grilled chicken 11
+dish_1562859116,scrambled eggs 98,scrambled eggs 119; eggs 6
+dish_1562860045,scrambled eggs 98; bacon 25,scrambled eggs 108; bacon 21; eggs 3; sausage 1; broccoli 1
+dish_1562860073,berries 136; scrambled eggs 98; bacon 25,berries 144; scrambled eggs 44; bacon 7; yam 5; strawberries 5
+dish_1562860700,pineapple 47,pineapple 28; cantaloupe 9; watermelon 1
+dish_1562860723,berries 113; pineapple 47,berries 136; watermelon 17; pineapple 10; strawberries 5; sweet potato 2
+dish_1562873790,mixed greens 26; lettuce 17; cucumbers 9; cherry tomatoes 7; olive oil 7,spinach (raw) 38; broccoli 4; bok choy 2; mixed greens 2; olive oil 1
+dish_1562873814,green beans 58; mixed greens 26; lettuce 17; cucumbers 9; olive oil 8,green beans 57; spinach (raw) 26; mixed greens 8; bok choy 6; broccoli 2
+dish_1562873838,chicken 164; green beans 58; mixed greens 26; lettuce 17; wheat berry 16,broccoli 44; chicken 39; salmon 29; fish 29; quinoa 22
+dish_1562874049,cheese pizza 155,cheese pizza 96; pepperoni pizza 9; pizza 9; corn on the cob 2; beef 2
+dish_1562945779,mixed greens 19; granola 5; vinaigrette 2; blackberries 2; raspberries 2,mixed greens 50; arugula 10; broccoli 5; lettuce 3; spinach (raw) 2
+dish_1562945803,honeydew melons 35; mixed greens 19; granola 5; vinaigrette 2; raspberries 2,mixed greens 31; arugula 16; broccoli 16; mushroom 11; cucumbers 7
+dish_1562945823,cantaloupe 35; honeydew melons 35; mixed greens 19; granola 5; raspberries 2,broccoli 51; mixed greens 22; cantaloupe 15; arugula 14; lettuce 12
+dish_1562945851,berries 51; cantaloupe 35; honeydew melons 35; mixed greens 19; granola 5,broccoli 39; cantaloupe 29; honeydew melons 17; mixed greens 16; carrot 15
+dish_1562945879,berries 51; cantaloupe 35; honeydew melons 35; mixed greens 19; granola 5,broccoli 29; mixed greens 15; tofu 12; arugula 11; olives 10
+dish_1562945900,berries 51; roasted potatoes 47; cantaloupe 35; honeydew melons 35; mixed greens 19,broccoli 35; pineapple 20; cherry tomatoes 18; mixed greens 16; olives 16
+dish_1562946006,scrambled eggs 120; sausage 104,scrambled eggs 77; sausage 74; chicken apple sausage 37; eggs 3; bacon 3
+dish_1562946075,scrambled eggs 120; sausage 104; watermelon 73,chicken apple sausage 60; scrambled eggs 58; sausage 28; berries 15; roasted potatoes 6
+dish_1562946106,scrambled eggs 120; sausage 104; watermelon 73; cantaloupe 62,scrambled eggs 77; chicken apple sausage 28; berries 23; sausage 23; broccoli 14
+dish_1562947020,scrambled eggs 317; cheese 16,scrambled eggs 178; eggs 4; egg whites 1; sweet potato 1; bacon 1
+dish_1562959485,arugula 13; mixed greens 8; lettuce 4; carrot 3; olive oil 3,arugula 21; spinach (raw) 6; olive oil 5; mixed greens 5; cucumbers 4
+dish_1562959517,arugula 13; spinach (raw) 12; mixed greens 8; chard 8; olive oil 7,arugula 18; spinach (raw) 10; olive oil 8; chard 6; mixed greens 4
+dish_1562959547,fish 47; arugula 15; spinach (raw) 12; quinoa 9; olive oil 9,arugula 28; chard 15; tofu 12; squash 12; spinach (raw) 12
+dish_1562959570,pork 47; fish 47; arugula 15; spinach (raw) 12; quinoa 9,arugula 19; quinoa 17; tofu 15; spinach (raw) 9; squash 9
+dish_1562959599,roasted potatoes 65; pork 47; fish 47; arugula 15; spinach (raw) 12,arugula 32; tofu 24; mixed greens 11; mustard greens 11; olive oil 11
+dish_1562963583,pizza 52,cheese pizza 46; pepperoni pizza 2; pizza 1
+dish_1562963612,caesar salad 104; pizza 52,caesar salad 53; cheese pizza 14; broccoli 11; pepperoni pizza 10; chicken 5
+dish_1562963648,caesar salad 104; pizza 52; rice noodles 35; mixed greens 18; cabbage 18,caesar salad 45; cheese pizza 24; beef 14; roasted potatoes 6; chicken 6
+dish_1562963676,caesar salad 104; roasted potatoes 103; pizza 52; rice noodles 35; cabbage 18,roasted potatoes 18; caesar salad 17; beef 13; broccoli 11; chicken 9
+dish_1562963704,caesar salad 104; roasted potatoes 103; pork 86; pizza 52; rice noodles 35,caesar salad 34; beef 32; chicken 17; cheese pizza 14; pork 14
+dish_1563218201,grilled chicken 156,chicken 72; grilled chicken 43; pork 14; onions 11; salmon 9
+dish_1563302315,mushroom 63,sausage 22; almonds 14; mushroom 5; olives 4; chicken apple sausage 2
+dish_1563302345,chicken 130; mushroom 63; wheat berry 13; spinach (raw) 3; olive oil 3,pork 42; roasted potatoes 8; beef 8; sausage 7; salmon 5
+dish_1563302391,chicken 130; roasted potatoes 96; mushroom 63; wheat berry 13; spinach (raw) 3,roasted potatoes 60; sweet potato 27; eggplant 21; cauliflower 10; pork 10
+dish_1563302420,chicken 130; roasted potatoes 96; carrot 69; mushroom 63; wheat berry 13,carrot 62; roasted potatoes 36; chicken thighs 23; sweet potato 12; cauliflower 9
+dish_1563302447,chicken 130; roasted potatoes 96; carrot 69; mushroom 63; lettuce 26,broccoli 73; carrot 47; cauliflower 31; chicken thighs 21; quinoa 19
+dish_1563303298,chicken 88; wheat berry 9; spinach (raw) 2; olive oil 2; parsley 1,fish 33; salmon 11; chicken thighs 8; chicken 4; pork 4
+dish_1563303350,chicken 88; carrot 63; wheat berry 9; olive oil 2; spinach (raw) 2,carrot 155; chicken thighs 6; sweet potato 3; roasted potatoes 3; yam 2
+dish_1563303386,chicken 88; carrot 63; roasted potatoes 51; wheat berry 9; olive oil 2,carrot 53; sweet potato 29; roasted potatoes 27; yam 13; cauliflower 10
+dish_1563304261,kale 29; caesar dressing 5; parmesan cheese 3,arugula 8; broccoli 6; kale 5; spinach (raw) 4; cucumbers 4
+dish_1563304301,roasted potatoes 114; kale 29; caesar dressing 5; parmesan cheese 3,roasted potatoes 57; sweet potato 18; cauliflower 11; broccoli 10; eggplant 7
+dish_1563304333,chicken 134; roasted potatoes 114; kale 29; wheat berry 13; caesar dressing 5,beef 30; quinoa 26; chicken 23; fish 22; chicken thighs 20
+dish_1563304369,chicken 134; roasted potatoes 114; kale 29; eggplant 18; wheat berry 13,caesar salad 33; fish 26; beef 25; chicken thighs 23; quinoa 23
+dish_1563305837,kale 11; caesar dressing 2; parmesan cheese 1,arugula 7; mixed greens 6; broccoli 3; cucumbers 2; olive oil 2
+dish_1563305883,spinach (raw) 40; kale 11; olive oil 6; onions 6; apple 3,arugula 14; olive oil 7; mixed greens 6; mustard greens 5; broccoli 4
+dish_1563305913,spinach (raw) 40; mushroom 30; kale 11; olive oil 6; onions 6,arugula 14; broccoli 8; cucumbers 6; caesar salad 5; olive oil 5
+dish_1563305948,chicken 61; spinach (raw) 41; mushroom 30; kale 11; olive oil 8,chicken 39; salmon 16; broccoli 14; mixed greens 11; onions 8
+dish_1563305982,chicken 61; roasted potatoes 47; spinach (raw) 41; mushroom 30; kale 11,broccoli 25; salmon 19; chicken 17; pork 14; fish 11
+dish_1563306039,beef 78; chicken 61; roasted potatoes 47; spinach (raw) 41; mushroom 30,chicken 19; beef 17; salmon 15; fish 13; broccoli 12
+dish_1563389042,carrot 61; olive oil 1,carrot 33; bell peppers 4; cherry tomatoes 2; olive oil 1; cucumbers 1
+dish_1563389079,carrot 61; broccoli 57; olive oil 1,cauliflower 13; squash 12; cucumbers 9; broccoli 7; bell peppers 7
+dish_1563389114,carrot 61; broccoli 57; arugula 20; chard 3; olive oil 3,mixed greens 16; arugula 11; lettuce 6; spinach (raw) 6; olive oil 5
+dish_1563389153,bulgur 76; carrot 61; broccoli 57; arugula 20; chard 3,broccoli 13; mixed greens 12; wheat berry 12; arugula 11; carrot 11
+dish_1563389199,bulgur 76; carrot 61; tofu 60; broccoli 57; arugula 20,wheat berry 23; broccoli 21; cherry tomatoes 18; carrot 17; white rice 10
+dish_1563393148,broccoli 39; squash 39; zucchini 39,carrot 38; cantaloupe 13; broccoli 10; strawberries 2; caesar salad 1
+dish_1563393182,cucumbers 75; broccoli 39; zucchini 39; squash 39,broccoli 32; honeydew melons 22; caesar salad 20; cantaloupe 19; bok choy 15
+dish_1563393217,cucumbers 75; broccoli 39; zucchini 39; squash 39; onions 35,cherry tomatoes 10; cucumbers 9; berries 8; radishes 7; mixed greens 7
+dish_1563393244,cucumbers 75; radishes 52; zucchini 39; broccoli 39; squash 39,mixed greens 12; radishes 10; berries 7; onions 7; arugula 6
+dish_1563393341,broccoli 40; squash 40; zucchini 40,cantaloupe 49; broccoli 18; carrot 5; watermelon 3; caesar salad 3
+dish_1563393366,broccoli 40; squash 40; zucchini 40; fish 39; quinoa 8,broccoli 14; caesar salad 12; fish 8; lettuce 4; arugula 4
+dish_1563393403,broccoli 78; squash 40; zucchini 40; fish 39; quinoa 8,broccoli 25; caesar salad 18; fish 7; pineapple 6; bok choy 6
+dish_1563475788,pineapple 78,pineapple 77; watermelon 1
+dish_1563475826,honeydew melons 98; pineapple 78,pineapple 79; bok choy 11; honeydew melons 10; watermelon 3; zucchini 1
+dish_1563475874,honeydew melons 98; pineapple 78; cauliflower 75,pineapple 177; cantaloupe 16; egg whites 14; watermelon 11; honeydew melons 11
+dish_1563475921,honeydew melons 98; pineapple 78; cauliflower 75; salmon 70; brown rice 14,pineapple 72; squash 47; honeydew melons 37; bok choy 27; zucchini 22
+dish_1563475953,honeydew melons 98; pineapple 78; cauliflower 75; salmon 70; beef 46,squash 34; pineapple 33; broccoli 29; cauliflower 28; chicken 17
+dish_1563476267,brownies 51,sweet potato 19; roasted potatoes 14; onions 5; beef 4; bok choy 3
+dish_1563476323,salmon 209; brownies 51; brown rice 42; spinach (raw) 10; garlic 6,chicken 60; fish 25; beef 19; salmon 17; caesar salad 11
+dish_1563476408,salmon 209; beef 76; pasta 61; brownies 51; brown rice 42,chicken 38; caesar salad 34; beef 24; cauliflower 21; salmon 18
+dish_1563476463,salmon 209; beef 76; pasta 61; brownies 51; brown rice 42,caesar salad 59; cauliflower 37; chicken 30; beef 22; broccoli 21
+dish_1563476551,salmon 209; beef 76; broccoli 69; squash 69; zucchini 69,caesar salad 58; broccoli 53; cauliflower 39; chicken 38; fish 17
+dish_1563476577,salmon 209; spinach (raw) 86; beef 76; broccoli 69; squash 69,broccoli 47; caesar salad 39; cauliflower 36; chicken 20; mixed greens 17
+dish_1563550950,scrambled eggs 80; bacon 9; cheese 4,scrambled eggs 62; bacon 25; eggs 5; chicken 2; pepperoni pizza 2
+dish_1563550976,scrambled eggs 80; roasted potatoes 72; bacon 9; cheese 4,scrambled eggs 119; bacon 9; eggs 9; sausage 2; sweet potato 2
+dish_1563551006,scrambled eggs 80; roasted potatoes 72; country rice 48; bacon 9; cheese 4,scrambled eggs 69; brussels sprouts 15; sausage 12; hash browns 10; wheat berry 8
+dish_1563567599,arugula 105; chard 19; olive oil 15; blueberries 7; pecans 4,arugula 16; olives 12; mixed greens 6; olive oil 5; spinach (raw) 2
+dish_1563567626,arugula 105; corn on the cob 92; chard 19; olive oil 15; blueberries 7,arugula 9; mustard greens 8; cherry tomatoes 7; chard 5; kale 5
+dish_1563567663,fish 149; arugula 105; corn on the cob 92; wheat berry 30; chard 25,chicken 10; cherry tomatoes 10; arugula 10; olives 9; mixed greens 8
+dish_1563567722,fish 149; wheat berry 142; arugula 105; corn on the cob 92; chard 25,chicken 14; fish 13; salmon 10; mixed greens 10; cherry tomatoes 9
+dish_1563567978,fish 80; wheat berry 16; kale 4; cherry tomatoes 3; olive oil 3,fish 18; caesar salad 15; lentils 14; brussels sprouts 5; arugula 2
+dish_1563568003,fish 80; bok choy 20; wheat berry 16; kale 4; olive oil 4,fish 42; caesar salad 8; lentils 6; chicken 6; salmon 3
+dish_1563568025,corn on the cob 112; fish 80; bok choy 20; wheat berry 16; kale 4,brussels sprouts 41; caesar salad 19; fish 16; squash 7; corn on the cob 5
+dish_1563813221,brussels sprouts 37,olives 17; brussels sprouts 6; mushroom 6; cherry tomatoes 2; onions 1
+dish_1563813308,bacon 38; brussels sprouts 37,bacon 19; brussels sprouts 13; chicken 12; sausage 8; squash 7
+dish_1563813395,pineapple 87; bacon 38; brussels sprouts 37; sausage 30,chicken 16; bacon 15; sausage 6; chicken breast 6; salmon 5
+dish_1563813436,pineapple 87; sweet potato 48; bacon 38; brussels sprouts 37; sausage 30,sweet potato 17; bacon 17; pineapple 16; chicken 13; roasted potatoes 12
+dish_1563813501,scrambled eggs 164; pineapple 87; sweet potato 48; bacon 38; brussels sprouts 37,scrambled eggs 69; pineapple 41; sweet potato 21; yam 18; roasted potatoes 14
+dish_1563824065,broccoli 22; squash 22; zucchini 22,squash 20; zucchini 14; chayote squash 10; pineapple 5; bok choy 5
+dish_1563824092,turnips 68; broccoli 22; zucchini 22; squash 22; olive oil 1,squash 60; zucchini 22; bok choy 10; chayote squash 7; chicken 5
+dish_1563824130,turnips 68; couscous 67; broccoli 22; squash 22; zucchini 22,zucchini 31; squash 21; bok choy 17; chayote squash 17; chicken 17
+dish_1563824155,steak 116; turnips 68; couscous 67; wheat berry 23; zucchini 22,squash 21; chicken 21; salmon 18; quinoa 17; broccoli 16
+dish_1563826223,steak 102; wheat berry 20; cauliflower 14; garlic 1; lime 1,steak 37; beef 35; pork 15; salmon 6; chicken 4
+dish_1563826272,pepperoni pizza 122; steak 102; wheat berry 20; cauliflower 14; garlic 1,beef 57; cheese pizza 21; bacon 9; pork 9; steak 7
+dish_1563826306,pepperoni pizza 122; steak 102; brownies 51; wheat berry 20; cauliflower 14,beef 46; cheese pizza 26; pork 7; steak 7; bacon 5
+dish_1563827425,caesar salad 138,caesar salad 56; broccoli 25; bok choy 5; cucumbers 5; mixed greens 3
+dish_1563827454,caesar salad 138; broccoli 37; squash 37; zucchini 37,broccoli 103; caesar salad 22; cucumbers 16; zucchini 14; brussels sprouts 11
+dish_1563827482,steak 273; caesar salad 138; wheat berry 55; broccoli 37; squash 37,chicken 44; cauliflower 38; broccoli 36; caesar salad 28; squash 17
+dish_1563900120,sweet potato 48; olive oil 1,sweet potato 43; roasted potatoes 11; yam 2; potatoes 1
+dish_1563900150,scrambled eggs 105; sweet potato 48; olive oil 1,scrambled eggs 136; sweet potato 6; yam 6; eggs 4; chicken apple sausage 4
+dish_1563900172,scrambled eggs 105; cantaloupe 101; sweet potato 48; olive oil 1,scrambled eggs 118; sweet potato 18; chicken apple sausage 17; strawberries 16; cantaloupe 14
+dish_1563900205,scrambled eggs 105; cantaloupe 101; sweet potato 48; broccoli 45; olive oil 2,broccoli 59; scrambled eggs 40; roasted potatoes 29; egg whites 14; sweet potato 14
+dish_1563911156,chicken 55; millet 14; bell peppers 7; tomatoes 7; onions 3,salmon 18; chicken thighs 16; pork 14; chicken 7; bacon 5
+dish_1563911185,chicken 55; green beans 36; millet 14; bell peppers 7; tomatoes 7,chicken 21; fish 16; quinoa 13; chicken thighs 12; carrot 11
+dish_1563911215,chicken 55; fried rice 37; green beans 36; millet 14; bell peppers 7,caesar salad 11; scrambled eggs 11; pineapple 9; carrot 8; chicken thighs 8
+dish_1563911255,chicken 55; fried rice 37; green beans 36; spinach (raw) 36; millet 14,caesar salad 27; scrambled eggs 21; fish 20; quinoa 16; brussels sprouts 15
+dish_1563996596,caesar salad 90,caesar salad 87; bok choy 3; broccoli 2; brussels sprouts 2; cucumbers 1
+dish_1563996625,steak 91; caesar salad 90; brown rice 18; tatsoi 5; olive oil 4,caesar salad 44; beef 30; pork 26; fish 21; broccoli 10
+dish_1563996656,steak 91; caesar salad 90; carrot 68; brown rice 18; tatsoi 5,carrot 23; broccoli 17; caesar salad 14; brussels sprouts 14; cauliflower 13
+dish_1563997327,spinach (raw) 78; blueberries 16; olive oil 12; carrot 6; vinegar 3,mixed greens 21; spinach (raw) 17; arugula 14; olive oil 9; vinegar 7
+dish_1563997386,carrot 123; spinach (raw) 78; blueberries 16; olive oil 14; vinegar 3,carrot 111; broccoli 36; cucumbers 12; spinach (raw) 11; olive oil 10
+dish_1563997418,carrot 123; steak 118; spinach (raw) 78; brown rice 24; olive oil 18,beef 64; broccoli 21; fish 19; steak 17; chicken 14
+dish_1564000202,cheese pizza 149,cheese pizza 51; pepperoni pizza 15; chicken 8; pizza 6; beef 5
+dish_1564170836,salmon 101; brown rice 20; pepper 5; arugula 4; olive oil 4,salmon 33; fish 12; pork 11; chicken 9; brown rice 7
+dish_1564170880,salmon 101; wheat berry 92; brown rice 20; olive oil 7; pepper 5,salmon 36; chicken thighs 20; fish 13; pork 12; chicken 12
+dish_1564170923,salmon 101; wheat berry 92; kale 44; chard 44; brown rice 20,broccoli 45; salmon 24; pork 16; chicken 16; fish 13
+dish_1564170967,salmon 101; wheat berry 92; kale 44; chard 44; squash 30,broccoli 47; chicken 24; salmon 21; pork 15; fish 14
+dish_1564514906,fish 122; white beans 24; artichokes 6; onions 6; olive oil 5,fish 34; caesar salad 19; chicken thighs 11; salmon 9; wheat berry 8
+dish_1564514953,fish 122; carrot 102; white beans 24; onions 6; artichokes 6,carrot 92; chicken thighs 38; salmon 12; chicken 11; fish 10
+dish_1564514997,fish 122; wheat berry 112; carrot 102; white beans 24; olive oil 9,wheat berry 43; carrot 31; chicken thighs 27; cauliflower 18; white rice 17
+dish_1564515049,fish 122; wheat berry 112; carrot 102; broccoli 72; zucchini 72,broccoli 46; squash 37; chicken thighs 35; chicken 33; salmon 27
+dish_1564518454,cheese pizza 62,cheese pizza 56; pepperoni pizza 1
+dish_1564518488,cheese pizza 62; chicken thighs 42; quinoa 4; squash 2; mushroom 2,cheese pizza 63; pepperoni pizza 9; beef 2; pizza 2; chicken 1
+dish_1564518512,cheese pizza 62; carrot 45; chicken thighs 42; quinoa 4; squash 2,cheese pizza 24; carrot 23; roasted potatoes 16; sweet potato 7; pepperoni pizza 6
+dish_1564518542,cheese pizza 62; carrot 45; chicken thighs 42; mixed greens 25; lettuce 17,beef 10; cheese pizza 9; pork 8; carrot 6; olive oil 6
+dish_1564518586,cheese pizza 62; carrot 45; chicken thighs 42; squash 29; broccoli 27,squash 13; cherry tomatoes 13; bok choy 11; chicken 9; green beans 9
+dish_1564590115,sweet potato 118; olive oil 3,sweet potato 64; roasted potatoes 15; yam 11; potatoes 3; pineapple 1
+dish_1564590146,sweet potato 118; watermelon 84; olive oil 3,sweet potato 79; watermelon 18; pineapple 11; yam 9; berries 9
+dish_1564590190,sweet potato 118; berries 93; watermelon 84; olive oil 3,sweet potato 82; watermelon 44; berries 15; roasted potatoes 14; pineapple 12
+dish_1564590226,sweet potato 118; berries 93; watermelon 84; cantaloupe 78; olive oil 3,berries 67; watermelon 61; sweet potato 48; egg whites 39; cantaloupe 30
+dish_1564590254,sweet potato 118; berries 93; watermelon 84; cantaloupe 78; pineapple 56,egg whites 128; sweet potato 74; pineapple 64; watermelon 40; berries 38
+dish_1564590288,egg whites 416; sweet potato 118; berries 93; watermelon 84; cantaloupe 78,egg whites 233; sweet potato 116; watermelon 37; berries 32; broccoli 25
+dish_1564590352,egg whites 416; sweet potato 118; salsa 114; berries 93; watermelon 84,egg whites 254; sweet potato 92; watermelon 41; salsa 26; broccoli 24
+dish_1564601470,turnips 73,bok choy 10; cauliflower 6; egg whites 6; pineapple 4; cantaloupe 3
+dish_1564601528,roasted potatoes 90; turnips 73,sweet potato 30; roasted potatoes 18; squash 11; potatoes 8; egg whites 7
+dish_1564601569,brussels sprouts 126; roasted potatoes 90; turnips 73; olive oil 1; salt 1,squash 83; brussels sprouts 24; broccoli 18; zucchini 17; cauliflower 15
+dish_1564601600,brussels sprouts 126; chicken 91; roasted potatoes 90; turnips 73; vegetable oil 23,squash 45; brussels sprouts 40; broccoli 39; egg whites 28; cauliflower 27
+dish_1564601638,brussels sprouts 126; chicken 91; roasted potatoes 90; fish 75; turnips 73,cauliflower 58; egg whites 57; broccoli 42; caesar salad 33; brussels sprouts 28
+dish_1564685360,steak 101; millet 13; ketchup 5; onions 3; spinach (raw) 3,fish 19; pork 14; wheat berry 13; salmon 4; tofu 4
+dish_1564685406,steak 101; mixed greens 22; lettuce 15; millet 13; cucumbers 7,mixed greens 13; beef 11; fish 9; arugula 9; tofu 9
+dish_1564685450,steak 101; pizza 96; mixed greens 22; lettuce 15; millet 13,beef 46; fish 16; pizza 13; cheese pizza 13; chicken 9
+dish_1564685482,steak 101; pizza 96; brownies 49; mixed greens 22; lettuce 15,beef 45; fish 15; pizza 12; cheese pizza 11; tofu 10
+dish_1564761388,egg whites 105,egg whites 61; cauliflower 28; chicken 1
+dish_1564761426,egg whites 105; fried rice 97,scrambled eggs 36; cauliflower 23; egg whites 16; hash browns 11; chicken 10
+dish_1564761457,egg whites 105; fried rice 97; turkey bacon 21,scrambled eggs 29; egg whites 15; bacon 13; chicken 11; hash browns 10
+dish_1564761488,honeydew melons 113; egg whites 105; fried rice 97; turkey bacon 21,egg whites 58; cauliflower 18; scrambled eggs 18; sausage 12; white rice 12
+dish_1564775147,salmon 93; lentils 19; mayonnaise 15; arugula 5; kale 5,fish 17; chicken 14; salmon 7; pork 3; chicken thighs 3
+dish_1564775182,broccoli 123; salmon 93; lentils 19; mayonnaise 15; olive oil 7,broccoli 89; fish 14; steak 13; caesar salad 11; pork 10
+dish_1564775216,broccoli 123; salmon 93; beef 48; lentils 19; mayonnaise 15,broccoli 74; pork 23; steak 20; fish 18; caesar salad 14
+dish_1565024675,turkey bacon 34,bacon 38; sausage 11; sweet potato 10; yam 5; almonds 2
+dish_1565024707,scrambled eggs 115; turkey bacon 34,scrambled eggs 96; yam 13; sweet potato 11; eggs 9; sausage 8
+dish_1565024741,scrambled eggs 115; roasted potatoes 43; turkey bacon 34,scrambled eggs 59; sweet potato 22; yam 21; sausage 16; eggs 13
+dish_1565032680,arugula 129; strawberries 26; olive oil 21; figs 21; vinegar 10,cucumbers 10; mixed greens 9; olive oil 9; arugula 8; bell peppers 6
+dish_1565032714,arugula 129; squash 120; strawberries 26; olive oil 22; figs 21,roasted potatoes 34; broccoli 19; carrot 15; arugula 14; squash 12
+dish_1565032748,arugula 129; squash 120; beef 81; strawberries 26; olive oil 23,broccoli 15; chicken 14; caesar salad 13; fish 12; salmon 11
+dish_1565107066,scrambled eggs 86,scrambled eggs 96; pineapple 6; corn on the cob 5; cantaloupe 2; eggs 2
+dish_1565107092,egg whites 358; scrambled eggs 86,egg whites 261; sweet potato 14; cauliflower 11; scrambled eggs 4; eggs 3
+dish_1565107119,egg whites 358; sweet potato 115; scrambled eggs 86; olive oil 3,egg whites 116; cauliflower 47; sweet potato 46; quinoa 17; roasted potatoes 16
+dish_1565107143,egg whites 358; sweet potato 115; watermelon 93; scrambled eggs 86; olive oil 3,egg whites 172; sweet potato 50; watermelon 38; cauliflower 29; salsa 16
+dish_1565107171,egg whites 358; sweet potato 115; watermelon 93; scrambled eggs 86; grapes 69,egg whites 204; sweet potato 75; watermelon 45; berries 37; cottage cheese 22
+dish_1565107211,egg whites 358; sweet potato 115; watermelon 93; scrambled eggs 86; salsa 75,egg whites 156; sweet potato 54; berries 51; salsa 26; watermelon 20
+dish_1565117892,tuna 102,cherry tomatoes 27; carrot 25; chicken thighs 19; tuna 15; chicken 14
+dish_1565117934,chicken breast 133; tuna 102,chicken thighs 101; chicken 59; salmon 28; tuna 23; carrot 19
+dish_1565117962,chicken breast 133; tuna 102; bell peppers 69,chicken 89; salmon 40; cherry tomatoes 36; chicken breast 25; tuna 21
+dish_1565117990,chicken breast 133; tuna 102; cheese pizza 76; bell peppers 69,chicken 42; cherry tomatoes 36; salmon 27; chicken breast 24; fish 20
+dish_1565118029,chicken breast 133; tuna 102; cheese pizza 76; cherry tomatoes 73; bell peppers 69,cherry tomatoes 104; chicken 45; carrot 27; salmon 26; fish 24
+dish_1565118067,chicken breast 133; tuna 102; cheese pizza 76; cherry tomatoes 73; carrot 69,broccoli 39; chicken 34; caesar salad 31; chicken thighs 29; carrot 27
+dish_1565118096,chicken breast 133; tuna 102; cheese pizza 76; cherry tomatoes 73; carrot 69,broccoli 43; caesar salad 41; chicken 30; quinoa 25; pineapple 24
+dish_1565118999,lettuce 123; cucumbers 61; cherry tomatoes 31; vinaigrette 25; onions 12,mixed greens 80; olives 41; broccoli 18; onions 13; cherry tomatoes 13
+dish_1565203015,chicken 341; brown rice 34; chard 9; olive oil 6; garlic 2,beef 53; pork 49; chicken 39; cauliflower 25; broccoli 22
+dish_1565203094,chicken 341; pizza 88; brown rice 34; chard 9; olive oil 6,caesar salad 48; broccoli 37; quinoa 28; chicken 24; pork 22
+dish_1565369938,bacon 31,bacon 40; sweet potato 2
+dish_1565369971,green beans 100; bacon 31; olive oil 3,green beans 79; bacon 12; bok choy 2; mixed greens 2; chard 2
+dish_1565370004,scrambled eggs 236; green beans 100; bacon 31; olive oil 3,scrambled eggs 161; chicken 18; green beans 11; egg whites 10; broccoli 10
+dish_1565638287,pork 134; white rice 18; zucchini 9; onions 6; arugula 4,pork 84; beef 56; steak 25; chicken 9; fish 8
+dish_1565638323,pork 134; brown rice 99; white rice 18; zucchini 9; onions 6,fish 47; pork 45; beef 35; wheat berry 32; steak 15
+dish_1565638365,pork 134; brown rice 99; arugula 45; mixed greens 27; white rice 18,beef 31; fish 31; pork 18; wheat berry 18; broccoli 17
+dish_1565640528,arugula 32; mustard greens 21; tomatoes 11; cherry tomatoes 11; cucumbers 11,caesar salad 15; cucumbers 7; bell peppers 6; squash 5; brussels sprouts 5
+dish_1565640549,asparagus 34; arugula 32; mustard greens 21; cherry tomatoes 11; tomatoes 11,cherry tomatoes 18; cucumbers 8; bell peppers 7; brussels sprouts 7; caesar salad 5
+dish_1565640576,pork 98; arugula 35; asparagus 34; mustard greens 21; white rice 13,chicken 49; caesar salad 33; pork 14; beef 14; squash 13
+dish_1565640601,pork 98; chicken breast 54; arugula 35; asparagus 34; mustard greens 21,chicken 54; squash 21; caesar salad 16; pork 12; salmon 12
+dish_1565724050,arugula 48; olive oil 8; onions 8; vinegar 4; cranberries 4,arugula 13; mixed greens 13; olive oil 7; spinach (raw) 6; kale 4
+dish_1565724087,chicken 75; arugula 48; olive oil 9; onions 8; wheat berry 8,arugula 31; mixed greens 23; quinoa 13; olive oil 13; spinach (raw) 12
+dish_1565724196,broccoli 80; olive oil 2,broccoli 115
+dish_1565724235,chicken 109; broccoli 80; wheat berry 11; olive oil 4; spinach (raw) 3,broccoli 48; pork 14; white rice 13; caesar salad 13; fish 12
+dish_1565724269,chicken 109; pizza 102; broccoli 80; wheat berry 11; olive oil 4,broccoli 36; caesar salad 33; quinoa 22; cheese pizza 19; white rice 17
+dish_1565726812,broccoli 63; olive oil 2,broccoli 24; caesar salad 2; cucumbers 2; mixed greens 2; spinach (raw) 1
+dish_1565726848,broccoli 63; arugula 37; olive oil 7; onions 6; vinegar 3,arugula 12; mixed greens 10; mustard greens 7; spinach (raw) 6; broccoli 4
+dish_1565726887,broccoli 63; roasted potatoes 51; arugula 37; olive oil 7; onions 6,arugula 20; mixed greens 9; mustard greens 9; olive oil 8; spinach (raw) 7
+dish_1565726915,squash 78; broccoli 63; roasted potatoes 51; arugula 37; olive oil 8,arugula 24; squash 20; mustard greens 14; tofu 10; quinoa 10
+dish_1565726949,beef 92; squash 78; broccoli 63; roasted potatoes 51; arugula 37,beef 51; steak 16; broccoli 15; chicken 12; mixed greens 12
+dish_1565811529,spinach (raw) 66; olive oil 11; blueberries 11; radishes 11; vinegar 5,mixed greens 26; arugula 10; lettuce 6; olive oil 5; greek salad 4
+dish_1565811588,chicken thighs 119; spinach (raw) 66; cabbage 12; olive oil 11; radishes 11,fish 18; beef 17; pork 14; arugula 13; chicken thighs 11
+dish_1566316496,bell peppers 16; cucumbers 16; olive oil 12; radishes 12; vinegar 6,spinach (raw) 15; mixed greens 13; olive oil 9; arugula 8; lettuce 5
+dish_1566316525,bacon 19; cucumbers 16; bell peppers 16; olive oil 12; radishes 12,mixed greens 18; olive oil 10; spinach (raw) 10; radishes 7; lettuce 7
+dish_1566316558,scrambled eggs 180; bacon 19; cucumbers 16; bell peppers 16; olive oil 12,scrambled eggs 188; eggs 20; chicken 6; spinach (raw) 4; mixed greens 4
+dish_1566316587,scrambled eggs 180; hash browns 48; bacon 19; bell peppers 16; cucumbers 16,scrambled eggs 135; broccoli 17; chicken 14; mixed greens 13; pork 12
+dish_1566316612,scrambled eggs 180; eggplant 55; hash browns 48; bacon 19; cucumbers 16,scrambled eggs 129; broccoli 24; mixed greens 16; chicken 13; sausage 13
+dish_1566415520,green beans 139; olive oil 4,green beans 89; asparagus 4; bok choy 1
+dish_1566415558,green beans 139; fish 63; wheat berry 13; olive oil 6; chard 6,green beans 37; chicken 29; salmon 9; wheat berry 9; steak 8
+dish_1566415591,green beans 139; broccoli 80; fish 63; wheat berry 13; olive oil 8,green beans 41; broccoli 33; roasted potatoes 21; chicken 20; eggplant 14
+dish_1566500963,spinach (raw) 25,spinach (raw) 51; mixed greens 4; cucumbers 1; olive oil 1; arugula 1
+dish_1566500988,carrot 38; spinach (raw) 25,spinach (raw) 69; carrot 32; mixed greens 27; cucumbers 24; arugula 9
+dish_1566501012,olives 97; carrot 38; spinach (raw) 25,olives 135; mixed greens 35; carrot 25; cherry tomatoes 17; spinach (raw) 15
+dish_1566501041,olives 97; carrot 38; parmesan cheese 34; spinach (raw) 25,mixed greens 62; olives 61; spinach (raw) 34; chicken 33; cucumbers 29
+dish_1566501067,chicken 112; olives 97; carrot 38; parmesan cheese 34; spinach (raw) 25,olives 116; chicken 108; grilled chicken 63; mixed greens 62; spinach (raw) 30
+dish_1566501126,chicken 112; olives 97; avocado 63; carrot 38; parmesan cheese 34,olives 147; mixed greens 93; chicken 75; grilled chicken 36; cucumbers 30
+dish_1566501153,chicken 112; olives 97; avocado 63; olive oil 50; carrot 38,mixed greens 101; olives 96; chicken 64; grilled chicken 32; broccoli 26
+dish_1566502000,bok choy 180; olive oil 4,brussels sprouts 60; bok choy 58; broccoli 20; zucchini 16; squash 11
+dish_1566502033,bok choy 180; corn on the cob 69; olive oil 4,brussels sprouts 116; bok choy 25; pineapple 24; squash 22; zucchini 21
+dish_1566502061,bok choy 192; pork 88; corn on the cob 69; white rice 13; sugar 9,brussels sprouts 95; caesar salad 43; broccoli 42; chicken 22; cauliflower 16
+dish_1566934057,bok choy 188; olive oil 5,bok choy 40; broccoli 17; cucumbers 6; spinach (raw) 6; caesar salad 3
+dish_1566934085,bok choy 188; cauliflower 66; olive oil 5,broccoli 74; bok choy 36; cucumbers 16; cauliflower 16; chicken 13
+dish_1566934120,bok choy 188; cauliflower 66; salmon 43; brown rice 9; olive oil 6,broccoli 31; caesar salad 21; chicken 19; bok choy 13; brussels sprouts 9
+dish_1566934152,bok choy 188; cauliflower 66; chicken thighs 62; salmon 43; brown rice 9,broccoli 81; chicken 44; quinoa 25; caesar salad 24; white rice 12
+dish_1566934366,cheese pizza 33,cheese pizza 27; pizza 4; sweet potato 1
+dish_1566934401,fish 212; white beans 42; cheese pizza 33; onions 11; artichokes 11,chicken 24; salmon 14; beef 12; squash 10; chicken thighs 10
+dish_1566934430,fish 212; white beans 42; cheese pizza 33; cookies 17; artichokes 11,chicken thighs 24; chicken 23; salmon 18; beef 16; pork 12
+dish_1566934455,fish 212; white beans 42; cauliflower 34; cheese pizza 33; cookies 17,chicken 20; beef 18; salmon 18; chicken thighs 16; pork 13
+dish_1566934487,fish 212; bok choy 71; white beans 42; cauliflower 34; cheese pizza 33,chicken 27; caesar salad 23; broccoli 22; squash 21; salmon 17
+dish_1567024066,cheese pizza 86,cheese pizza 64; pepperoni pizza 1
+dish_1567024112,cheese pizza 86; chicken thighs 23; quinoa 2; squash 1; mushroom 1,cheese pizza 78; pepperoni pizza 4; pizza 1; beef 1
+dish_1567024135,cheese pizza 86; roasted potatoes 31; chicken thighs 23; quinoa 2; squash 1,cheese pizza 57; pepperoni pizza 6; beef 4; roasted potatoes 4; chicken 4
+dish_1567024187,cheese pizza 86; zucchini 44; chayote squash 44; roasted potatoes 31; chicken thighs 23,squash 43; roasted potatoes 29; cheese pizza 26; pineapple 22; caesar salad 17
+dish_1567024224,cheese pizza 86; cauliflower 80; zucchini 44; chayote squash 44; roasted potatoes 31,pineapple 44; squash 40; caesar salad 39; roasted potatoes 26; cheese pizza 22
+dish_1567024252,greek salad 139; cheese pizza 86; cauliflower 80; zucchini 44; chayote squash 44,pineapple 33; cauliflower 30; cheese pizza 24; caesar salad 19; roasted potatoes 17
+dish_1567801716,cheese pizza 38,cheese pizza 40; pizza 1; pepperoni pizza 1
+dish_1567801748,cheese pizza 38; pork 22; bok choy 3; white rice 3; sugar 2,cheese pizza 15; pork 14; beef 10; chicken 8; pepperoni pizza 8
+dish_1567801791,roasted potatoes 40; cheese pizza 38; pork 22; white rice 3; bok choy 3,chicken 12; pork 11; bagels 10; roasted potatoes 9; turnips 3
+dish_1567801830,caesar salad 90; roasted potatoes 40; cheese pizza 38; pork 22; bok choy 3,pork 10; chicken 8; roasted potatoes 8; cheese pizza 7; beef 7
+dish_1568047932,broccoli 54; olive oil 1,broccoli 43; brussels sprouts 2; mixed greens 2; arugula 2; caesar salad 1
+dish_1568047973,scrambled eggs 179; broccoli 54; olive oil 1,scrambled eggs 157; eggs 7; broccoli 4; fish 1; bacon 1
+dish_1568048018,scrambled eggs 179; broccoli 54; turkey bacon 53; olive oil 1,scrambled eggs 156; eggs 14; bacon 7; sausage 5; chicken apple sausage 2
+dish_1568048053,scrambled eggs 179; chicken apple sausage 69; broccoli 54; turkey bacon 53; olive oil 1,scrambled eggs 175; eggs 12; sausage 12; chicken apple sausage 8; bacon 7
+dish_1568314823,avocado 90,squash 24; avocado 11; zucchini 8; bok choy 7; cucumbers 7
+dish_1568314857,avocado 90; beef 55; millet 7; shallots 4; spinach (cooked) 2,chicken 56; squash 23; pork 19; salmon 14; avocado 8
+dish_1568314907,avocado 90; salmon 86; beef 55; brown rice 17; millet 7,chicken 84; salmon 44; chicken thighs 26; pork 25; squash 17
+dish_1568314951,avocado 90; salmon 86; beef 55; tomatoes 44; brown rice 17,chicken 107; salmon 40; chicken thighs 39; pork 33; fish 20
+dish_1568315001,avocado 90; salmon 86; beef 55; tomatoes 44; mushroom 39,chicken 112; salmon 32; pork 22; cherry tomatoes 21; chicken breast 20
+dish_1568315040,avocado 90; salmon 86; beef 55; tomatoes 44; mushroom 39,chicken 79; salmon 55; chicken thighs 38; pork 33; cherry tomatoes 26
+dish_1568315088,avocado 90; salmon 86; beef 55; tomatoes 44; mushroom 39,chicken 46; broccoli 40; salmon 31; pork 26; cherry tomatoes 21
+dish_1568315132,avocado 90; salmon 86; beef 55; tomatoes 44; mushroom 39,caesar salad 46; chicken 35; salmon 27; broccoli 27; pork 26
+dish_1568315177,avocado 90; salmon 86; beef 55; kale 45; tomatoes 44,broccoli 58; chicken 46; chicken thighs 26; caesar salad 26; pork 25
+dish_1568319725,bell peppers 14; cucumbers 14; olive oil 11; radishes 11; vinegar 6,spinach (raw) 30; mixed greens 4; cucumbers 1; arugula 1; olive oil 1
+dish_1568319769,pizza 92; cucumbers 14; bell peppers 14; olive oil 11; radishes 11,spinach (raw) 34; cucumbers 7; mixed greens 7; lettuce 6; mustard greens 5
+dish_1568319838,salmon 117; pizza 92; brown rice 23; bell peppers 14; cucumbers 14,cheese pizza 20; chicken 17; pizza 15; caesar salad 14; spinach (raw) 13
+dish_1568319899,salmon 117; pizza 92; green beans 65; brown rice 23; cucumbers 14,green beans 13; spinach (raw) 11; chicken 8; caesar salad 8; mixed greens 7
+dish_1568400935,mixed greens 42,spinach (raw) 34; mixed greens 23; olives 2; cucumbers 2
+dish_1568400967,broccoli 71; mixed greens 42,broccoli 36; spinach (raw) 30; mixed greens 15; cucumbers 7; arugula 2
+dish_1568401018,chicken 334; broccoli 71; mixed greens 42,chicken 190; mixed greens 36; spinach (raw) 34; olives 16; grilled chicken 12
+dish_1568401064,chicken 334; avocado 125; broccoli 71; mixed greens 42,chicken 152; olives 82; cherry tomatoes 56; cucumbers 47; spinach (raw) 45
+dish_1568401090,chicken 334; avocado 125; broccoli 71; mixed greens 42; olive oil 42,chicken 166; olives 77; cherry tomatoes 62; cucumbers 46; spinach (raw) 34
+dish_1568649312,berries 78,berries 109; watermelon 15; blackberries 4; oatmeal 1; sweet potato 1
+dish_1568649354,berries 78; broccoli 50; olive oil 1,berries 35; watermelon 29; pineapple 18; broccoli 12; strawberries 10
+dish_1568649387,berries 78; broccoli 50; sweet potato 30; yam 30; olive oil 5,cantaloupe 58; berries 39; broccoli 39; sweet potato 32; yam 18
+dish_1568649430,scrambled eggs 135; berries 78; broccoli 50; sweet potato 30; yam 30,scrambled eggs 96; broccoli 37; berries 23; sweet potato 23; yam 14
+dish_1568660810,pepperoni pizza 47,cheese pizza 68; pizza 3; pepperoni pizza 2
+dish_1568666184,lettuce 190,cucumbers 31; spinach (raw) 26; broccoli 26; mixed greens 23; avocado 12
+dish_1568666230,lettuce 190; broccoli 78,broccoli 118; caesar salad 32; chicken 21; cucumbers 18; mixed greens 16
+dish_1568666263,lettuce 190; artichokes 80; broccoli 78,chicken 119; broccoli 94; mixed greens 26; caesar salad 25; fish 19
+dish_1568666303,chicken 212; lettuce 190; artichokes 80; broccoli 78,chicken 153; broccoli 56; parmesan cheese 16; mixed greens 15; spinach (raw) 14
+dish_1568666329,chicken 212; lettuce 190; artichokes 80; broccoli 78; olive oil 34,chicken 95; broccoli 82; parmesan cheese 24; steak 13; mixed greens 13
+dish_1568666357,chicken 212; lettuce 190; artichokes 80; broccoli 78; olive oil 34,chicken 82; broccoli 38; parmesan cheese 25; grilled chicken 23; mixed greens 15

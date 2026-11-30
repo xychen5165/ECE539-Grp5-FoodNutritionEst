@@ -76,7 +76,7 @@ Use the following format for each entry:
 - Attempt: Audited every retained Part A/B/integration experiment against `CONTRIBUTING.md` and the run template. Added a frozen four-condition protocol for original, masked, parameter-matched dual-view and geometry-aware nutrition regression before running models.
 - Outcome: Part A's five records conform with disclosed layout/checkpoint exceptions. B 001-003 remain honestly rated partial because historical per-run records or artifacts are missing; no facts were reconstructed. Integration record 004 metadata and the experiment index were repaired. The new 005 experiment has separate planned records for B0-B3, immutable split/model hashes, exact commands, matched budgets and paired statistics.
 - Validation: Existing 65-check A/B preflight passes. Four new unit tests pass; they cover train/dev-only selection, fixed mask geometry, train-only standardization and model interfaces/parameter counts. Refactored reusable SAM batch inference reproduced a retained mask pixel-for-pixel.
-- Evidence: [record audit](../experiments/record-audit.md) and [005 protocol](../experiments/005-b-input-comparison/README.md).
+- Evidence: [record audit](../experiments/reference/record-audit.md) and [005 protocol](../experiments/005-b-input-comparison/README.md).
 
 ### 2026-11-22 - Complete B0-B3 input comparison on Colab
 
@@ -100,7 +100,7 @@ Use the following format for each entry:
 - Attempt: Resolved conflicting draft condition labels and specified terminal-based controlled experiments for B6 two-block CLIP adaptation, conditional B7 full visual adaptation, B8 gated residual fusion, B9 log1p/Huber targets and B10 energy consistency.
 - Outcome: Defined branch and experiment directories, exact intended changes, matched settings, B7 run gate, preflight tests, paired comparisons, evidence layout, final-test prohibition and contribution/review checklist for teammate handoff.
 - Lesson and next action: B6/B7 test encoder adaptation depth; B8-B10 test fusion and objective changes as a separate cumulative route. Each condition must freeze its own protocol before execution and preserve negative results.
-- Evidence: [Part B remaining experiment handoff](../experiments/b-remaining-experiment-handoff.md).
+- Evidence: [Part B remaining experiment handoff](../experiments/reference/b-remaining-experiment-handoff.md).
 
 ### 2026-11-22 - Partial CLIP adaptation B5 on Colab
 
@@ -124,3 +124,11 @@ Use the following format for each entry:
 - Outcome: The initial review found a `nutrients`/`nutrition` field mismatch. Added a narrow adapter and integration tests without changing D's ranking algorithm.
 - Lesson and next action: Maintain the C output dictionaries as the integration contract and run the same test whenever either component changes.
 - Evidence: `tests/test_cd_integration.py`; command `python -m unittest discover -s tests -v`.
+
+### 2026-11-30 - Predicting nutrients through ingredients (pilot)
+
+- Contributor: xychen5165
+- Attempt: B11's mass error (17% of a typical dish) is smaller than its protein, carbohydrate and fat errors (26–33%), so the remaining error is mostly about what the food is. Tested predicting the ingredients and calculating the five totals from Nutrition5k's per-gram table, on frozen ViT-B/32 features against a matched direct head. Tried per-ingredient grams, structure only, and a composition head (total mass + each ingredient's share, cross-entropy with weights 1.0, 0.3, 0.1).
+- Outcome: Per-ingredient grams failed (absolute error on mostly-absent ingredients pulls predictions to 0 g; mass 146 g off). The composition head with weight 0.1 scored 0.338 against 0.355 (protein 6.47 vs 6.85 g, carbohydrate 6.09 vs 6.62 g); 2 of 3 paired intervals exclude zero. It identifies the heaviest ingredient in 47% of dishes.
+- Lesson and next action: Separating how much food from what it is helps, with a light ingredient signal. Next: apply the composition head to B11 as B13 (GPU, coordinate with Yifei).
+- Evidence: [experiments/016-ingredient-composition](../experiments/016-ingredient-composition/README.md), `B_nutrition_estimation/train_ingredient_head.py`.

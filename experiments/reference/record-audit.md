@@ -5,8 +5,8 @@ Audit date: November 22, 2026 (America/Chicago).
 Auditor: `Tardirisu`.
 
 Scope: every measured experiment record present on `merge-A&B` before the
-planned B0–B3 comparison. Standard: [CONTRIBUTING.md](../CONTRIBUTING.md) and
-[run-template.md](run-template.md). This audit checks record completeness and
+planned B0–B3 comparison. Standard: [CONTRIBUTING.md](../../CONTRIBUTING.md) and
+[run-template.md](../run-template.md). This audit checks record completeness and
 traceability; it does not reinterpret the reported scientific results.
 
 ## Method

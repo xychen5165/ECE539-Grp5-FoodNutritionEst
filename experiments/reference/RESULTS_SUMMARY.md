@@ -1,10 +1,12 @@
 # Experiment results summary
 
+> Overview of all experiments (001–016): [README.md](../README.md). This file is the original B4–B12 summary.
+
 Owner: YifeiDorthy. Updated November 29, 2026. All figures below are development results; final-test images and labels have not been evaluated.
 
 ## What is best now?
 
-**Lowest computed development score: B11 three-model seed-average predictions, 0.2687387.** This is a post-hoc arithmetic average of the three existing B11 outputs for each image, not new training or independent final-test confirmation. [Full-precision predictions and metrics](013-b-clip-vitb16/results/ensemble/metrics.json).
+**Lowest computed development score: B11 three-model seed-average predictions, 0.2687387.** This is a post-hoc arithmetic average of the three existing B11 outputs for each image, not new training or independent final-test confirmation. [Full-precision predictions and metrics](../013-b-clip-vitb16/results/ensemble/metrics.json).
 
 **Best single-model method by three-run mean: B11, 0.2778 +/- 0.0002.** It uses official CLIP ViT-B/16, shared original/crop visual encoder, two 512-to-64 regression branches, a positive five-target head, and last-two-visual-block adaptation. Keep it as the reference; this is not a deployed app change.
 
@@ -14,17 +16,17 @@ Owner: YifeiDorthy. Updated November 29, 2026. All figures below are development
 
 | Condition | Change | Mean +/- sample SD |
 |---|---|---:|
-| [B4](006-b-natural-crop/README.md) | Natural original/crop dual view | 0.3255 +/- 0.0020 |
-| [B5](007-b-partial-clip-finetune/README.md) | Last visual block adaptation | 0.3169 +/- 0.0048 |
-| [B6](008-b-two-block-clip/README.md) | Last two ViT-B/32 visual blocks | 0.2996 +/- 0.0017 |
-| [B7](009-b-full-visual-clip/README.md) | Full visual adaptation | 0.2994 +/- 0.0018 |
-| [B8](010-b-gated-residual/README.md) | Frozen-feature gated residual fusion | 0.3307 +/- 0.0027 |
-| [B9](011-b-log-huber/README.md) | Log targets / Huber | 0.3435 +/- 0.0019 |
-| [B10](012-b-energy-consistency/README.md) | Energy consistency penalty | 0.3428 +/- 0.0025 |
-| [B11](013-b-clip-vitb16/README.md) | Official ViT-B/16 encoder package | 0.2778 +/- 0.0002 |
-| [B12](014-b-mass-density/README.md) | Predicted mass x nutrient density + auxiliary loss | 0.2790 +/- 0.0045 |
+| [B4](../006-b-natural-crop/README.md) | Natural original/crop dual view | 0.3255 +/- 0.0020 |
+| [B5](../007-b-partial-clip-finetune/README.md) | Last visual block adaptation | 0.3169 +/- 0.0048 |
+| [B6](../008-b-two-block-clip/README.md) | Last two ViT-B/32 visual blocks | 0.2996 +/- 0.0017 |
+| [B7](../009-b-full-visual-clip/README.md) | Full visual adaptation | 0.2994 +/- 0.0018 |
+| [B8](../010-b-gated-residual/README.md) | Frozen-feature gated residual fusion | 0.3307 +/- 0.0027 |
+| [B9](../011-b-log-huber/README.md) | Log targets / Huber | 0.3435 +/- 0.0019 |
+| [B10](../012-b-energy-consistency/README.md) | Energy consistency penalty | 0.3428 +/- 0.0025 |
+| [B11](../013-b-clip-vitb16/README.md) | Official ViT-B/16 encoder package | 0.2778 +/- 0.0002 |
+| [B12](../014-b-mass-density/README.md) | Predicted mass x nutrient density + auxiliary loss | 0.2790 +/- 0.0045 |
 
-These conditions share the canonical 2,135 train / 538 dev split (182 inferred dev groups). Historical Colab/server runtime and encoder feature-extraction differences are disclosed in individual records. This table alone is not an isolated attribution of every difference. Earlier baseline/input studies remain in the [experiment index](README.md).
+These conditions share the canonical 2,135 train / 538 dev split (182 inferred dev groups). Historical Colab/server runtime and encoder feature-extraction differences are disclosed in individual records. This table alone is not an isolated attribution of every difference. Earlier baseline/input studies remain in the [experiment index](../README.md).
 
 ## Why the numbers differ
 
@@ -47,6 +49,6 @@ All settings, negative outcomes, checkpoint selection and post-hoc diagnostics a
 
 ## Evidence and reproduction
 
-[B11](013-b-clip-vitb16/README.md) · [B11 ensemble](013-b-clip-vitb16/run-records/B11-ensemble.md) · [B12](014-b-mass-density/README.md) · [Error/neighbor diagnostics](015-b-dev-error-analysis/README.md) · [CPU-only record verification](013-b-clip-vitb16/RUN.md) · [Supplementary development log](DEVELOPMENT_LOG.md).
+[B11](../013-b-clip-vitb16/README.md) · [B11 ensemble](../013-b-clip-vitb16/run-records/B11-ensemble.md) · [B12](../014-b-mass-density/README.md) · [Error/neighbor diagnostics](../015-b-dev-error-analysis/README.md) · [CPU-only record verification](../013-b-clip-vitb16/RUN.md) · [Supplementary development log](DEVELOPMENT_LOG.md).
 
 Large weights, raw RGB/crops, edited images, masks and feature arrays remain in the approved external server storage; hashes and access instructions are in each artifact manifest. This owner-authorized publication contains records and code only; no new training or final-test evaluation occurred during packaging.

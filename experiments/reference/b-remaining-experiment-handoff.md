@@ -1,9 +1,11 @@
 # Part B remaining experiment handoff (B6-B10)
 
+> **Status: completed.** B6–B10 were run and recorded in folders 008–012 (November 22–29, 2026). Overview of all experiments: [README.md](../README.md).
+
 This is the execution and reporting contract for the remaining Part B work.
 It is written for a teammate using a terminal or job scheduler, not a notebook.
 Discussion can use the team's preferred language; shared code, records and
-reports must be in English per [`CONTRIBUTING.md`](../CONTRIBUTING.md).
+reports must be in English per [`CONTRIBUTING.md`](../../CONTRIBUTING.md).
 
 ## 1. Numbering and current evidence
 
@@ -27,13 +29,13 @@ Measured development evidence available now:
 
 | Condition | Normalized nutrient MAE, mean ± sample SD (3 seeds) | Record |
 |---|---:|---|
-| Median constant | 0.737 | [`001`](001-median-baseline/README.md) |
-| B0 original frozen CLIP | 0.3423 ± 0.0014 | [`005`](005-b-input-comparison/README.md) |
-| B1 gray-mask only | 0.3615 ± 0.0025 | [`005`](005-b-input-comparison/README.md) |
-| B2 original + gray mask | 0.3390 ± 0.0008 | [`005`](005-b-input-comparison/README.md) |
-| B3 B2 + geometry | 0.3384 ± 0.0022 | [`005`](005-b-input-comparison/README.md) |
-| B4 original + natural crop | **0.3255 ± 0.0020** | [`006`](006-b-natural-crop/README.md) |
-| B5 last-block CLIP adaptation | Running; do not quote an interim result | [`007`](007-b-partial-clip-finetune/README.md) |
+| Median constant | 0.737 | [`001`](../001-median-baseline/README.md) |
+| B0 original frozen CLIP | 0.3423 ± 0.0014 | [`005`](../005-b-input-comparison/README.md) |
+| B1 gray-mask only | 0.3615 ± 0.0025 | [`005`](../005-b-input-comparison/README.md) |
+| B2 original + gray mask | 0.3390 ± 0.0008 | [`005`](../005-b-input-comparison/README.md) |
+| B3 B2 + geometry | 0.3384 ± 0.0022 | [`005`](../005-b-input-comparison/README.md) |
+| B4 original + natural crop | **0.3255 ± 0.0020** | [`006`](../006-b-natural-crop/README.md) |
+| B5 last-block CLIP adaptation | Running; do not quote an interim result | [`007`](../007-b-partial-clip-finetune/README.md) |
 
 All values are development evidence. The canonical final test remains sealed.
 
@@ -414,7 +416,7 @@ git diff --check
 ## 11. Experiment record and report standard
 
 Before training, create the experiment directory and copy
-[`run-template.md`](run-template.md). Commit a `Planned` run record containing:
+[`run-template.md`](../run-template.md). Commit a `Planned` run record containing:
 
 - Contributor and date/time zone.
 - Precise hypothesis and the one intended technical change.
@@ -453,9 +455,9 @@ The written conclusion must distinguish:
 - The intended change from unavoidable hardware/batch differences.
 - Mean score from per-nutrient effects and seed variability.
 
-Update [`docs/development-log.md`](../docs/development-log.md) after every
+Update [`docs/development-log.md`](../../docs/development-log.md) after every
 meaningful attempt, including OOMs and negative results. Update
-[`experiments/README.md`](README.md) with status and a one-line verified result.
+[`experiments/README.md`](../README.md) with status and a one-line verified result.
 
 ## 12. Git and review handoff
 
