@@ -130,5 +130,13 @@ Use the following format for each entry:
 - Contributor: xychen5165
 - Attempt: B11's mass error (17% of a typical dish) is smaller than its protein, carbohydrate and fat errors (26–33%), so the remaining error is mostly about what the food is. Tested predicting the ingredients and calculating the five totals from Nutrition5k's per-gram table, on frozen ViT-B/32 features against a matched direct head. Tried per-ingredient grams, structure only, and a composition head (total mass + each ingredient's share, cross-entropy with weights 1.0, 0.3, 0.1).
 - Outcome: Per-ingredient grams failed (absolute error on mostly-absent ingredients pulls predictions to 0 g; mass 146 g off). The composition head with weight 0.1 scored 0.338 against 0.355 (protein 6.47 vs 6.85 g, carbohydrate 6.09 vs 6.62 g); 2 of 3 paired intervals exclude zero. It identifies the heaviest ingredient in 47% of dishes.
-- Lesson and next action: Separating how much food from what it is helps, with a light ingredient signal. Next: apply the composition head to B11 as B13 (GPU, coordinate with Yifei).
+- Lesson and next action: Separating how much food from what it is helps, with a light ingredient signal. Next: apply the composition head to B11 as B13 (GPU, coordinate with YifeiDorthy).
 - Evidence: [experiments/016-ingredient-composition](../experiments/016-ingredient-composition/README.md), `B_nutrition_estimation/train_ingredient_head.py`.
+
+### 2026-12-01 - Learning from before-and-after photos of the same plate (pilot)
+
+- Contributor: xychen5165
+- Attempt: Most plates were photographed after each added item. Used before → after pairs as an extra training signal: the predicted change should match the true change, and the model names the added ingredients from the difference of the two photos' features. Pairs come from calorie-lens's method (each photo linked to the photo it was built from; reproduces calorie-lens's 2,346 groups exactly): 2,312 training pairs. Pilot on frozen ViT-B/32 features against a matched direct head.
+- Outcome: No gain on frozen features (best 0.353, matched head 0.355; all paired intervals include zero), with any pair source or weight tried. The direct head predicts the plate lighter after food was added in 10% of development pairs.
+- Lesson and next action: Frozen features cannot learn to notice what changed. Next: the same training on B11's adaptive CLIP as B14 (GPU, YifeiDorthy). B13 (017, composition head on B11) did not beat B11 (0.282 vs 0.278).
+- Evidence: [experiments/018-sequential-differences](../experiments/018-sequential-differences/README.md), `B_nutrition_estimation/plate_sequences.py`, `B_nutrition_estimation/train_sequence_pairs.py`, `data/splits/train_sequence_pairs.csv`.

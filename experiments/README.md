@@ -8,7 +8,7 @@ All Part B experiments in one place: what each one tested, who ran it, and what 
 
 ## All experiments, by person
 
-### xychen5165 (Part B owner)
+### xychen5165
 
 Data splits, photo pipeline, baseline, first CLIP models, ingredient-composition pilot.
 
@@ -19,6 +19,7 @@ Data splits, photo pipeline, baseline, first CLIP models, ingredient-composition
 | [003](003-regularization/README.md) | — | Weight decay × dropout grid for 002 | 0.354 ± 0.002 | Gain within noise; dropout 0.5 + weight decay 0.001 adopted as default |
 | [016](016-ingredient-composition/README.md) | — | Predict total mass + each ingredient's share, then nutrients from Nutrition5k's per-gram table (pilot on 002's frozen features) | 0.338 ± 0.004 | Better than the matched direct head (0.355) in 2 of 3 seeds; not yet tried on B11 |
 | [017](017-b13-composition/README.md) | B13 | B11 with the composition head from 016 (mass + ingredient shares; weight 0.1); script ready | Planned | Run pending (YifeiDorthy, B11 environment) |
+| [018](018-sequential-differences/README.md) | — | Extra training signal from consecutive photos of the same plate (change in labels, order, added ingredients; pilot on 002's frozen features) | 0.353 (matched direct head 0.355) | No gain on frozen features, also with checked pairs and longer jumps. Adaptive-CLIP run (B14) planned (YifeiDorthy) |
 
 ### Tardirisu
 
@@ -63,7 +64,7 @@ CLIP adaptation, loss and encoder variants B6–B12, error analysis (server), an
 ## What worked and what did not
 
 - **Worked:** keeping the original photo; adding a natural crop around the food (B4); letting CLIP's last two blocks adapt (B6); a stronger encoder (B11, the largest single gain); predicting through ingredient shares (016, pilot).
-- **Did not help:** a grey-masked photo alone (B1); mask shape values (B3); unfreezing all of CLIP beyond two blocks (B7); gated fusion (B8); log targets and Huber loss (B9); an energy-consistency penalty (B10); predicting mass × density (B12); stronger regularization (003, gain within noise); predicting each ingredient's grams directly (016, P1).
+- **Did not help:** a grey-masked photo alone (B1); mask shape values (B3); unfreezing all of CLIP beyond two blocks (B7); gated fusion (B8); log targets and Huber loss (B9); an energy-consistency penalty (B10); predicting mass × density (B12); stronger regularization (003, gain within noise); predicting each ingredient's grams directly (016, P1); learning from before-and-after photos of the same plate on frozen features (018).
 
 ## Key findings and limits
 
@@ -111,4 +112,4 @@ Large files (model weights, photos, crops, masks, feature arrays) stay outside G
 
 ## Adding an experiment
 
-Use the next folder number (`018-<short-name>`) and copy [run-template.md](run-template.md) as its record. Keep settings, small results and the record together; reusable code belongs in `src/` or the part's folder. Give exact commands and settings for every reported result, store large files outside Git with access instructions, and add a row to the table above. The evaluation plan is in [docs/architecture.md](../docs/architecture.md#training-and-evaluation).
+Use the next folder number (`019-<short-name>`) and copy [run-template.md](run-template.md) as its record. Keep settings, small results and the record together; reusable code belongs in `src/` or the part's folder. Give exact commands and settings for every reported result, store large files outside Git with access instructions, and add a row to the table above. The evaluation plan is in [docs/architecture.md](../docs/architecture.md#training-and-evaluation).
