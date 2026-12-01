@@ -1,6 +1,6 @@
 # 016 - Predicting nutrients through ingredients (pilot)
 
-Status: Completed pilot on frozen CLIP ViT-B/32 features (development set); not yet applied to B11.
+Status: Completed pilot on frozen CLIP ViT-B/32 features (development set). Applied to B11 in [017](../017-b13-composition/README.md): no gain there (0.2819 vs 0.2778).
 
 **Result:** predicting **how much food** and **which ingredients** separately, then calculating the nutrients from Nutrition5k's per-gram table, lowers the normalized nutrient error from **0.355 to 0.338** compared with the same network predicting the five totals directly. Protein error falls by 6% and carbohydrate error by 8%. Two of three seeds show a clear improvement.
 
