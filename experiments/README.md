@@ -17,8 +17,8 @@ Data splits, photo pipeline, baseline, first CLIP models, ingredient-composition
 | [001](001-median-baseline/README.md) | Baseline | Guess the training median for every dish; no photo | 0.737 (95% interval 0.672–0.812) | Reference: any model must beat it. Energy error 172.1 kcal |
 | [002](002-clip-head-original/README.md) | — | Frozen CLIP ViT-B/32 features of the original photo → small network (also linear model, squared loss) | 0.360 ± 0.009 | Halves the baseline error. Linear 0.397; squared loss 0.372 |
 | [003](003-regularization/README.md) | — | Weight decay × dropout grid for 002 | 0.354 ± 0.002 | Gain within noise; dropout 0.5 + weight decay 0.001 adopted as default |
-| [016](016-ingredient-composition/README.md) | — | Predict total mass + each ingredient's share, then nutrients from Nutrition5k's per-gram table (pilot on 002's frozen features) | 0.338 ± 0.004 | Better than the matched direct head (0.355) in 2 of 3 seeds; not yet tried on B11 |
-| [017](017-b13-composition/README.md) | B13 | B11 with the composition head from 016 (mass + ingredient shares; weight 0.1); script ready | Planned | Run pending (YifeiDorthy, B11 environment) |
+| [016](016-ingredient-composition/README.md) | — | Predict total mass + each ingredient's share, then nutrients from Nutrition5k's per-gram table (pilot on 002's frozen features) | 0.338 ± 0.004 | Better than the matched direct head (0.355) in 2 of 3 seeds; no gain when applied to B11 (017) |
+| [017](017-b13-composition/README.md) | B13 | B11 with the composition head from 016 (mass + ingredient shares; weight 0.1); run by YifeiDorthy | 0.2819 ± 0.0023 | No gain over B11 (0.2778); all paired intervals include zero. Recognizes ingredients better than 016, but the totals do not improve |
 | [018](018-sequential-differences/README.md) | — | Extra training signal from consecutive photos of the same plate (change in labels, order, added ingredients; pilot on 002's frozen features) | 0.353 (matched direct head 0.355) | No gain on frozen features, also with checked pairs and longer jumps. Adaptive-CLIP run (B14) planned (YifeiDorthy) |
 
 ### Tardirisu
@@ -63,8 +63,8 @@ CLIP adaptation, loss and encoder variants B6–B12, error analysis (server), an
 
 ## What worked and what did not
 
-- **Worked:** keeping the original photo; adding a natural crop around the food (B4); letting CLIP's last two blocks adapt (B6); a stronger encoder (B11, the largest single gain); predicting through ingredient shares (016, pilot).
-- **Did not help:** a grey-masked photo alone (B1); mask shape values (B3); unfreezing all of CLIP beyond two blocks (B7); gated fusion (B8); log targets and Huber loss (B9); an energy-consistency penalty (B10); predicting mass × density (B12); stronger regularization (003, gain within noise); predicting each ingredient's grams directly (016, P1); learning from before-and-after photos of the same plate on frozen features (018).
+- **Worked:** keeping the original photo; adding a natural crop around the food (B4); letting CLIP's last two blocks adapt (B6); a stronger encoder (B11, the largest single gain); predicting through ingredient shares on frozen features (016, pilot).
+- **Did not help:** a grey-masked photo alone (B1); mask shape values (B3); unfreezing all of CLIP beyond two blocks (B7); gated fusion (B8); log targets and Huber loss (B9); an energy-consistency penalty (B10); predicting mass × density (B12); stronger regularization (003, gain within noise); predicting each ingredient's grams directly (016, P1); the ingredient-composition head on B11 (017); learning from before-and-after photos of the same plate on frozen features (018).
 
 ## Key findings and limits
 
@@ -104,7 +104,8 @@ Large files (model weights, photos, crops, masks, feature arrays) stay outside G
 
 ## Provenance and review status
 
-- **001–003, 016:** run and committed by xychen5165; 016 is on `xin-workspace`.
+- **001–003, 016, 018 (pilot):** run and committed by xychen5165 on `xin-workspace`.
+- **017:** script by xychen5165; run by YifeiDorthy on the B11 server, pushed on branch `b13-results` and merged into `xin-workspace` on December 1.
 - **004–007:** run on Colab by Tardirisu and merged into `main` on November 22.
 - **008–012:** a record package added from `main` commit `94e6ba0`. The measured code is stored verbatim in each `code/` folder; a shared helper recreates its original paths in a fresh external workspace, so the shared product code is unchanged. Metrics, predictions, logs and frozen protocol and environment files are copied unchanged; original execution hashes are historical provenance.
 - **013–015:** published on `yifei/ab-combined-experiments` and fast-forward merged into `main` at `5cec389` on November 29 at the author's request. The 013 helper restores the external source and its verifier rechecks B11/B12, the three-model average and the diagnostics without training or test access ([RUN.md](013-b-clip-vitb16/RUN.md)).

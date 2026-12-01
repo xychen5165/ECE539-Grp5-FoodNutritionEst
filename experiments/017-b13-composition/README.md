@@ -1,6 +1,8 @@
 # 017 - B13: B11 with the ingredient-composition head
 
-Status: **Planned.** Script written and checked without a GPU; training run pending (to be run by YifeiDorthy in the B11 environment).
+Status: **Completed** (development set, 3 seeds; run by YifeiDorthy in the B11 environment).
+
+**Result:** the ingredient-composition head does **not** improve B11. B13 scores **0.2819 ± 0.0023** against B11's **0.2778 ± 0.0002**; all three paired intervals include zero, so it is neither clearly better nor clearly worse. B11 remains the best single model.
 
 ## Question
 
@@ -51,14 +53,39 @@ python B_nutrition_estimation/train_ingredient_head.py --compare experiments/017
 
 - `--self-test` passes in this repository and in a restored B11 workspace: 191 ingredients; the per-gram table reproduces the training labels with error 0.0009; the head's loss decreases on a test batch.
 - Inside the restored workspace, the script imports B11's `B11Model`, `PairedImages`, `predict` and seeded initialization; the new layer is included in the trained head parameters; outputs have shape 5 per dish, ingredient shares add up to 1.
-- Not checked: the GPU training run itself.
+- The GPU run (see Results) passed all checkpoint-reload, warmup, frozen-parameter and update checks.
 
-## What to report
+## Results (development set, 538 dishes)
 
-Per seed and mean: normalized nutrient error, the five per-target errors (especially protein, carbohydrate and fat), best epoch, paired difference against B11 with 95% intervals, and the ingredient measures (right-ingredient share of the plate, heaviest ingredient correct). B11's best epochs reached 29–30, so if time allows, a 45–60 epoch run of both B11 and B13 would be a fairer comparison of the two methods' potential.
+| Seed | Best epoch | B13 | B11 | B13 − B11 | Paired 95% interval |
+|---|---|---|---|---|---|
+| 0 | 26 | 0.2803 | 0.2776 | +0.003 | [−0.012, +0.019] |
+| 1 | 28 | 0.2809 | 0.2779 | +0.003 | [−0.010, +0.016] |
+| 2 | 29 | 0.2845 | 0.2780 | +0.007 | [−0.008, +0.022] |
+| Mean | | **0.2819 ± 0.0023** | **0.2778 ± 0.0002** | +0.004 | |
+
+Average error per target (mean of 3 seeds):
+
+| | Mass | Energy | Protein | Carbohydrate | Fat |
+|---|---|---|---|---|---|
+| B13 | 41.1 g | 58.2 kcal | 5.19 g | 5.08 g | 4.50 g |
+| B11 | 37.0 g | 57.3 kcal | 5.21 g | 4.90 g | 4.44 g |
+
+Ingredient measures (seeds 0 / 1 / 2): right-ingredient share of the plate 44.5 / 45.6 / 44.4%; heaviest ingredient correct 59.0 / 56.2 / 55.9% (016 pilot on frozen features: 40% and 47%).
+
+## Findings
+
+- **No gain on the adaptive encoder.** The composition head helped on frozen features (016: 0.355 → 0.338) but not on B11. B11's trainable CLIP blocks likely learn what the food is from the totals alone, so the ingredient structure adds no new information.
+- **Ingredients are recognized better than in the pilot** (heaviest ingredient 56–59% vs 47%), but this does not carry over to more accurate totals.
+- **Mass error is higher** (41.1 vs 37.0 g); one possible reason is that the ingredient loss competes with the totals for the same two trainable CLIP blocks.
+- The differences are within the epoch-to-epoch variation of the development score (0.28–0.31 in the last epochs).
+
+## Run record
+
+YifeiDorthy's full notes are in [results/RUN_NOTES.md](results/RUN_NOTES.md): exact commands, timing (about 28 minutes on an RTX PRO 6000 Blackwell), environment, input hashes (identical to B11's features), checkpoint and parameter checks (all passed), the paired comparison ([results/paired_vs_B11.json](results/paired_vs_B11.json), reproduced by xychen5165 from the saved predictions), and one harmless side error in an inspection probe. Per-seed metrics, training log, predictions and top-five ingredients per dish are in [results/B13/](results/B13/). Checkpoints stay on the server. The test split was not read.
 
 ## Setup
 
-- Contributor: xychen5165 (design and script); run: YifeiDorthy (pending)
+- Contributor: xychen5165 (design and script); run: YifeiDorthy, 2026-11-30 (merged from branch `b13-results`)
 - Script: [code/train_b13_composition.py](code/train_b13_composition.py), fingerprint (LF line endings) recorded in `metrics.json` at run time
 - Data: canonical `train.csv` (2,135) and `dev.csv` (538, 182 plate groups); test not used
