@@ -26,7 +26,7 @@ The ingredient list and per-gram table come from training dishes only. The new l
 ## How to run (in the B11 environment)
 
 1. Restore the B11 workspace as in [013 RUN.md](../013-b-clip-vitb16/RUN.md) (`prepare_workspace.py --destination <workspace>`), or use the existing one.
-2. Copy [code/train_b13_composition.py](code/train_b13_composition.py) to `<workspace>/B_nutrition_estimation/`.
+2. Copy [code/train_b13_composition.py](code/train_b13_composition.py) and the comparison dependency [code/train_ingredient_head.py](code/train_ingredient_head.py) (archived copy) to `<workspace>/B_nutrition_estimation/`. [RUN.md](RUN.md) gives the exact preparation and review commands.
 3. Check it (no GPU needed): `python B_nutrition_estimation/train_b13_composition.py --self-test --metadata <nutrition5k>/metadata/dish_metadata_cafe1.csv`
 4. Train with the same inputs, caches and settings as B11, into a fresh output folder:
 
@@ -82,7 +82,7 @@ Ingredient measures (seeds 0 / 1 / 2): right-ingredient share of the plate 44.5 
 
 ## Run record
 
-YifeiDorthy's full notes are in [results/RUN_NOTES.md](results/RUN_NOTES.md): exact commands, timing (about 28 minutes on an RTX PRO 6000 Blackwell), environment, input hashes (identical to B11's features), checkpoint and parameter checks (all passed), the paired comparison ([results/paired_vs_B11.json](results/paired_vs_B11.json), reproduced by xychen5165 from the saved predictions), and one harmless side error in an inspection probe. Per-seed metrics, training log, predictions and top-five ingredients per dish are in [results/B13/](results/B13/). Checkpoints stay on the server. The test split was not read.
+Review and reproduction commands are in [RUN.md](RUN.md) and the fixed settings in [protocol.json](protocol.json) (added by YifeiDorthy when integrating 017 into `main`, `ffcb913`). YifeiDorthy's full run notes are in [results/RUN_NOTES.md](results/RUN_NOTES.md): exact commands, timing (about 28 minutes on an RTX PRO 6000 Blackwell), environment, input hashes (identical to B11's features), checkpoint and parameter checks (all passed), the paired comparison ([results/paired_vs_B11.json](results/paired_vs_B11.json), reproduced by xychen5165 from the saved predictions), and one harmless side error in an inspection probe. Per-seed metrics, training log, predictions and top-five ingredients per dish are in [results/B13/](results/B13/). Checkpoints stay on the server. The test split was not read.
 
 ## Setup
 
