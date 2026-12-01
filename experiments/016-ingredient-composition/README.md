@@ -86,7 +86,7 @@ With frozen features, more epochs barely help; the gains are within noise and pa
 
 ## Next step
 
-Port the composition head (weight 0.1) onto B11's pipeline as **B13**, with the same splits, seeds and paired comparison against B11. This needs a GPU and B11's code and image crops (coordinate with Yifei).
+Port the composition head (weight 0.1) onto B11's pipeline as **B13**, with the same splits, seeds and paired comparison against B11. This needs a GPU and B11's code and image crops (coordinate with YifeiDorthy).
 
 ## Setup
 
