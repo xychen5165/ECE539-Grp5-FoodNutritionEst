@@ -1,0 +1,189 @@
+{
+  "status": "completed",
+  "condition": "B13",
+  "changed_from": "B11 (final layer and loss only)",
+  "code_commit": "94249505a0853cef0494b183ef976c11ec246384",
+  "script_sha256": "905adbd3927ee4e2fe752dfd356d573147e418f11b2cd22cacc173d8072b8f10",
+  "model": "ViT-B-16",
+  "pretrained": "openai",
+  "settings": {
+    "metadata": "/home/yuyf/cs539/b13-composition-20261130/incoming/dish_metadata_cafe1.csv",
+    "self_test": false,
+    "image_root": "/home/yuyf/cs539/b6-inputs",
+    "artifact_root": "/home/yuyf/cs539/b11-clip-vitb16-20261129/features",
+    "output_root": "/home/yuyf/cs539/b13-composition-20261130/run/results",
+    "clip_cache": "/home/yuyf/cs539/b11-clip-vitb16-20261129/clip-cache",
+    "reference_clip_cache": "/home/yuyf/cs539/b6-clip-cache",
+    "ingredient_weight": 0.1,
+    "epochs": 30,
+    "warmup_epochs": 3,
+    "batch_size": 8,
+    "accumulation_steps": 4,
+    "head_lr": 0.001,
+    "clip_lr": 1e-05,
+    "weight_decay": 0.001,
+    "workers": 2,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "n_train": 2135,
+  "n_dev": 538,
+  "target_order": [
+    "mass_g",
+    "energy_kcal",
+    "protein_g",
+    "carbohydrate_g",
+    "fat_g"
+  ],
+  "train_mean": {
+    "mass_g": 219.07260131835938,
+    "energy_kcal": 255.86380004882812,
+    "protein_g": 18.404743194580078,
+    "carbohydrate_g": 19.220441818237305,
+    "fat_g": 12.718032836914062
+  },
+  "n_ingredients": 191,
+  "parameter_counts": {
+    "head": 90432,
+    "selected_visual": 14570496
+  },
+  "inputs_sha256": {
+    "original": "e1e4b05826056fca4751779bfc3f7c843090a1ad1f3a790c789dc4aec78af774",
+    "crop": "881f933eff7b9e1af4dc98e5b2588293f874fd132d6aaa0d6e67d3ab4490bafd",
+    "metadata": "881df31f27c2343d0ce219964527e0796f6ddadd60701ce6840fa801e8c2a960"
+  },
+  "environment": {
+    "python": "3.9.25",
+    "torch": "2.8.0+cu128",
+    "numpy": "2.0.2",
+    "platform": "Linux-5.14.0-687.15.1.el9_8.x86_64-x86_64-with-glibc2.34",
+    "cuda_device": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition"
+  },
+  "per_seed": {
+    "0": {
+      "checkpoint_reload_verified": true,
+      "best_epoch": 26,
+      "seconds": 543.625412584981,
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 42.194,
+          "energy_kcal": 57.556,
+          "protein_g": 5.207,
+          "carbohydrate_g": 5.046,
+          "fat_g": 4.459
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 19.4,
+          "energy_kcal": 22.2,
+          "protein_g": 28.4,
+          "carbohydrate_g": 27.2,
+          "fat_g": 33.0
+        },
+        "normalized_nutrient_mae": 0.2803,
+        "normalized_nutrient_mae_95ci": [
+          0.243,
+          0.3185
+        ]
+      },
+      "ingredients": {
+        "correct_share_pct": 44.5,
+        "largest_ingredient_correct_pct": 59.0
+      },
+      "initial_branch_sha256_B6_recipe": "2abca65d784f54892a0b44b3aa9e3c57bb7cc53ddd69a37585aa684486411836",
+      "parameter_checks": {
+        "head_only_warmup_verified": true,
+        "frozen_visual_unchanged": true,
+        "text_tower_unchanged": true,
+        "selected_visual_updated": true
+      }
+    },
+    "1": {
+      "checkpoint_reload_verified": true,
+      "best_epoch": 28,
+      "seconds": 542.8129067660775,
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 39.179,
+          "energy_kcal": 58.154,
+          "protein_g": 5.037,
+          "carbohydrate_g": 5.04,
+          "fat_g": 4.583
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 18.1,
+          "energy_kcal": 22.4,
+          "protein_g": 27.5,
+          "carbohydrate_g": 27.2,
+          "fat_g": 33.9
+        },
+        "normalized_nutrient_mae": 0.2809,
+        "normalized_nutrient_mae_95ci": [
+          0.2448,
+          0.3207
+        ]
+      },
+      "ingredients": {
+        "correct_share_pct": 45.6,
+        "largest_ingredient_correct_pct": 56.2
+      },
+      "initial_branch_sha256_B6_recipe": "e754e42c35fd80adc8d616e5dfceca414750be1cf317f63837eb65c218d557f2",
+      "parameter_checks": {
+        "head_only_warmup_verified": true,
+        "frozen_visual_unchanged": true,
+        "text_tower_unchanged": true,
+        "selected_visual_updated": true
+      }
+    },
+    "2": {
+      "checkpoint_reload_verified": true,
+      "best_epoch": 29,
+      "seconds": 541.8815273870714,
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 41.919,
+          "energy_kcal": 58.781,
+          "protein_g": 5.321,
+          "carbohydrate_g": 5.148,
+          "fat_g": 4.465
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 19.3,
+          "energy_kcal": 22.7,
+          "protein_g": 29.0,
+          "carbohydrate_g": 27.8,
+          "fat_g": 33.0
+        },
+        "normalized_nutrient_mae": 0.2845,
+        "normalized_nutrient_mae_95ci": [
+          0.2482,
+          0.3206
+        ]
+      },
+      "ingredients": {
+        "correct_share_pct": 44.4,
+        "largest_ingredient_correct_pct": 55.9
+      },
+      "initial_branch_sha256_B6_recipe": "65fe316a19699a6a8544e3e26bf66d94f11824fdea10b79804df9b259cdf9343",
+      "parameter_checks": {
+        "head_only_warmup_verified": true,
+        "frozen_visual_unchanged": true,
+        "text_tower_unchanged": true,
+        "selected_visual_updated": true
+      }
+    }
+  },
+  "summary": {
+    "normalized_nutrient_mae_mean": 0.2819,
+    "normalized_nutrient_mae_std": 0.002271563338320101,
+    "seconds": 1636.9366757000098
+  }
+}

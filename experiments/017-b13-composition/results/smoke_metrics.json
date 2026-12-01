@@ -1,0 +1,109 @@
+{
+  "status": "completed",
+  "condition": "B13",
+  "changed_from": "B11 (final layer and loss only)",
+  "code_commit": "94249505a0853cef0494b183ef976c11ec246384",
+  "script_sha256": "905adbd3927ee4e2fe752dfd356d573147e418f11b2cd22cacc173d8072b8f10",
+  "model": "ViT-B-16",
+  "pretrained": "openai",
+  "settings": {
+    "metadata": "/home/yuyf/cs539/b13-composition-20261130/incoming/dish_metadata_cafe1.csv",
+    "self_test": false,
+    "image_root": "/home/yuyf/cs539/b6-inputs",
+    "artifact_root": "/home/yuyf/cs539/b11-clip-vitb16-20261129/features",
+    "output_root": "/home/yuyf/cs539/b13-composition-20261130/run/smoke",
+    "clip_cache": "/home/yuyf/cs539/b11-clip-vitb16-20261129/clip-cache",
+    "reference_clip_cache": "/home/yuyf/cs539/b6-clip-cache",
+    "ingredient_weight": 0.1,
+    "epochs": 1,
+    "warmup_epochs": 0,
+    "batch_size": 8,
+    "accumulation_steps": 4,
+    "head_lr": 0.001,
+    "clip_lr": 1e-05,
+    "weight_decay": 0.001,
+    "workers": 2,
+    "seeds": [
+      0
+    ]
+  },
+  "n_train": 2135,
+  "n_dev": 538,
+  "target_order": [
+    "mass_g",
+    "energy_kcal",
+    "protein_g",
+    "carbohydrate_g",
+    "fat_g"
+  ],
+  "train_mean": {
+    "mass_g": 219.07260131835938,
+    "energy_kcal": 255.86380004882812,
+    "protein_g": 18.404743194580078,
+    "carbohydrate_g": 19.220441818237305,
+    "fat_g": 12.718032836914062
+  },
+  "n_ingredients": 191,
+  "parameter_counts": {
+    "head": 90432,
+    "selected_visual": 14570496
+  },
+  "inputs_sha256": {
+    "original": "e1e4b05826056fca4751779bfc3f7c843090a1ad1f3a790c789dc4aec78af774",
+    "crop": "881f933eff7b9e1af4dc98e5b2588293f874fd132d6aaa0d6e67d3ab4490bafd",
+    "metadata": "881df31f27c2343d0ce219964527e0796f6ddadd60701ce6840fa801e8c2a960"
+  },
+  "environment": {
+    "python": "3.9.25",
+    "torch": "2.8.0+cu128",
+    "numpy": "2.0.2",
+    "platform": "Linux-5.14.0-687.15.1.el9_8.x86_64-x86_64-with-glibc2.34",
+    "cuda_device": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition"
+  },
+  "per_seed": {
+    "0": {
+      "checkpoint_reload_verified": true,
+      "best_epoch": 1,
+      "seconds": 23.248395171016455,
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 55.02,
+          "energy_kcal": 73.139,
+          "protein_g": 6.895,
+          "carbohydrate_g": 7.219,
+          "fat_g": 5.699
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 25.4,
+          "energy_kcal": 28.2,
+          "protein_g": 37.6,
+          "carbohydrate_g": 38.9,
+          "fat_g": 42.2
+        },
+        "normalized_nutrient_mae": 0.371,
+        "normalized_nutrient_mae_95ci": [
+          0.3279,
+          0.4195
+        ]
+      },
+      "ingredients": {
+        "correct_share_pct": 13.1,
+        "largest_ingredient_correct_pct": 36.1
+      },
+      "initial_branch_sha256_B6_recipe": "2abca65d784f54892a0b44b3aa9e3c57bb7cc53ddd69a37585aa684486411836",
+      "parameter_checks": {
+        "head_only_warmup_verified": true,
+        "frozen_visual_unchanged": true,
+        "text_tower_unchanged": true,
+        "selected_visual_updated": true
+      }
+    }
+  },
+  "summary": {
+    "normalized_nutrient_mae_mean": 0.371,
+    "normalized_nutrient_mae_std": null,
+    "seconds": 26.228315273998305
+  }
+}
