@@ -105,7 +105,7 @@ Large files (model weights, photos, crops, masks, feature arrays) stay outside G
 ## Provenance and review status
 
 - **001–003, 016, 018 (pilot):** run and committed by xychen5165 on `xin-workspace`.
-- **017:** script by xychen5165; run by YifeiDorthy on the B11 server, pushed on branch `b13-results` and merged into `xin-workspace` on December 1.
+- **017:** script by xychen5165; run by YifeiDorthy on the B11 server and pushed on branch `b13-results`. YifeiDorthy also integrated it into `main` at the owner's request on November 30 (`ffcb913`), adding [RUN.md](017-b13-composition/RUN.md), `protocol.json` and an archived copy of the code it depends on (`017-b13-composition/code/`); both copies of the results are identical.
 - **004–007:** run on Colab by Tardirisu and merged into `main` on November 22.
 - **008–012:** a record package added from `main` commit `94e6ba0`. The measured code is stored verbatim in each `code/` folder; a shared helper recreates its original paths in a fresh external workspace, so the shared product code is unchanged. Metrics, predictions, logs and frozen protocol and environment files are copied unchanged; original execution hashes are historical provenance.
 - **013–015:** published on `yifei/ab-combined-experiments` and fast-forward merged into `main` at `5cec389` on November 29 at the author's request. The 013 helper restores the external source and its verifier rechecks B11/B12, the three-model average and the diagnostics without training or test access ([RUN.md](013-b-clip-vitb16/RUN.md)).
