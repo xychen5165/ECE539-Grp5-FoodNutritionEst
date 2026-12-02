@@ -1,0 +1,86 @@
+{
+  "B14/metrics.json": {
+    "bytes": 6513,
+    "sha256": "522a1aed7d457f598332d9191d5091306610648b3e03603d0abe6291f5eab253"
+  },
+  "B14/training_log.csv": {
+    "bytes": 6418,
+    "sha256": "47b579dee7d785375249732e5d28ad51d96a207f0ceaffeae44a76718103cc19"
+  },
+  "B14/pairs.csv": {
+    "bytes": 108717,
+    "sha256": "6e75749d966691ca00d0e4eae29eb438bdf240d250712b9b1f7658fc0ee9913e"
+  },
+  "B14/dev_predictions_seed0.csv": {
+    "bytes": 51622,
+    "sha256": "014f5789a47a04d4200eed57f54b0b2d0f52b8017646ece52450ef433d8deb54"
+  },
+  "B14/dev_predictions_seed1.csv": {
+    "bytes": 51671,
+    "sha256": "9350cdbcc4718712f290936fa76c8fe8910d75802e9b4bab4d6b8e7626815131"
+  },
+  "B14/dev_predictions_seed2.csv": {
+    "bytes": 51698,
+    "sha256": "4379faba79aa2d7d7eb09c88f43d7bcf6c5bde4492c0a304451cbaa5cf2602e2"
+  },
+  "train.log": {
+    "bytes": 6183,
+    "sha256": "153c362ec2a14713715a99c09236c55c9e0487b173ea81aaa3c764b5eeb65913"
+  },
+  "self-test.log": {
+    "bytes": 414,
+    "sha256": "9a359e468e12c72a1abf8d0574b40f5360fab0e1f2f0109af50b3584d1b36390"
+  },
+  "environment.json": {
+    "bytes": 187,
+    "sha256": "b2bda1b889ddbebf7884d717585a2484180a1e79b382cb10816c75904a52a684"
+  },
+  "gpu.txt": {
+    "bytes": 210,
+    "sha256": "322d6e9dada53986fda616a91416417c75eb13ad2ebb486576d6250b3e9b5974"
+  },
+  "input-identities.txt": {
+    "bytes": 588,
+    "sha256": "3a0915d74a49c056196488271f246cbbf2732ee8c87b7bebafb693b1d140a6f0"
+  },
+  "workspace_commit.txt": {
+    "bytes": 41,
+    "sha256": "7b616ce25862c363562a8e1d58c07d84738a9bc5d3a4784eb8e86742603b5551"
+  },
+  "started_utc.txt": {
+    "bytes": 21,
+    "sha256": "c42f62195cb8de9f774cccbb802c102505929f8177d30630218866c56a17dbcb"
+  },
+  "finished_utc.txt": {
+    "bytes": 21,
+    "sha256": "ec8f8d15646f69ab8bffa4ce0c3a2ad9f0f900c60bd2c2f8f48e94ca878447c0"
+  },
+  "full-process.json": {
+    "bytes": 1207,
+    "sha256": "1118a783e16746aaee2f649028b54e5c28ddf61853753aaeb767371c64af1af3"
+  },
+  "epoch_timestamps.jsonl": {
+    "bytes": 8163,
+    "sha256": "5af1463b0401b8b3637161fe96355eeed25cf0d7ef640dc7b6747e2cd7b56f43"
+  },
+  "smoke_metrics.json": {
+    "bytes": 3817,
+    "sha256": "6bc2c85e0db1715b17a9fc5b0f2350d5d2e8ea232a5a91de47563dc6abae829c"
+  },
+  "server_validation.json": {
+    "bytes": 205,
+    "sha256": "6a15e872f597efb95ea659f53d89517f065b1d13b1d88cfdbfedc325c35c5b8a"
+  },
+  "run-b14.sh": {
+    "bytes": 6015,
+    "sha256": "34b5d1fc93406bf0e9cc7998cb057806bafa9a26db006330d5cf8a7f9d684fbe"
+  },
+  "run_with_timestamps.py": {
+    "bytes": 1021,
+    "sha256": "636fcd755bba2441afd512865b9ceee3c4d93ff64b92200443650c9e8ccbf388"
+  },
+  "source-manifest.json": {
+    "bytes": 339,
+    "sha256": "a201bf94a4a6c311a9815707a9eac5c2ffb7420b999e6386d4372377c960c5ca"
+  }
+}
