@@ -1,8 +1,8 @@
 # 018 - Learning from before-and-after photos (pilot)
 
-Status: Frozen-feature pilot completed (no gain). Adaptive-CLIP run (B14) planned: script written and checked without a GPU; to be run by YifeiDorthy in the B11 environment.
+Status: Completed. Frozen-feature pilot (S0–S8) and adaptive-CLIP run (B14, run by YifeiDorthy in the B11 environment).
 
-**Result:** using consecutive photos of the same plate as an extra training signal does not lower the error on frozen features. The best condition (S1, 0.3534) is within noise of the matched direct head (S0, 0.3550); no seed shows a clear difference.
+**Result:** using before-and-after photos of the same plate as an extra training signal does **not** lower the error. On frozen features all conditions are within noise of the matched direct head (best 0.3534 vs 0.3550). On B11's adaptive CLIP, B14 is **worse: 0.2905 ± 0.0010 vs 0.2778**, clearly worse in two of three seeds, and it is not more consistent on before → after pairs than B11 already is.
 
 ## Question
 
@@ -69,10 +69,54 @@ Paired comparison, S1 minus S0 (plate-group bootstrap, 95% interval): seed 0 +0.
 
 ## Limitations
 
-- Pilot on frozen ViT-B/32 features of the original photos, not on 013's adaptive ViT-B/16 with crops; the result there may differ (016 helped on frozen features but not on 013).
-- Weights were tried at two values each and chosen on the development set.
+- The pilot used frozen ViT-B/32 features; the adaptive test (B14) used one setting only (change 0.3, added ingredients 0.1, 8 pairs per step, 30 epochs). Smaller weights might hurt less, but the consistency results give no sign of a benefit to recover.
+- Pilot weights were tried at two values each and chosen on the development set.
 
-## Adaptive CLIP (B14): planned
+## Adaptive CLIP (B14)
+
+### Results (development set, 538 dishes)
+
+| Seed | Best epoch | B14 | B11 | B14 − B11 | Paired 95% interval |
+|---|---|---|---|---|---|
+| 0 | 29 | 0.2894 | 0.2776 | +0.012 | [−0.002, +0.026] |
+| 1 | 19 | 0.2907 | 0.2779 | **+0.013** | [+0.003, +0.023] |
+| 2 | 17 | 0.2914 | 0.2780 | **+0.013** | [+0.004, +0.023] |
+| Mean | | **0.2905 ± 0.0010** | **0.2778 ± 0.0002** | +0.013 | |
+
+| Average error (3 seeds) | Mass | Energy | Protein | Carbohydrate | Fat |
+|---|---|---|---|---|---|
+| B14 | 39.4 g | 61.4 kcal | 5.32 g | 5.13 g | 4.66 g |
+| B11 | 37.0 g | 57.3 kcal | 5.21 g | 4.90 g | 4.44 g |
+
+Before → after consistency on the 356 development pairs (mean of 3 seeds; B11 computed by xychen5165 from its saved predictions with the same diagnostic):
+
+| | "After" predicted lighter than "before" | Error of the predicted change in mass |
+|---|---|---|
+| Frozen direct head (S0) | 10.3% | 19.4% |
+| B11 | 5.4% | 15.5% |
+| B14 | 6.2% | 15.9% |
+
+### Findings (B14)
+
+- **Worse than B11 on every target**, clearly in seeds 1 and 2; the paired comparison was reproduced by xychen5165 from the saved predictions.
+- **No gain in what the pairs targeted:** B11 is already about as consistent on before → after pairs as B14. On 344 development pairs with food added (median 78 g), B11 predicts more food in 97% and misses the added weight by a median 24 g, while its error on the total plate is a median 33 g (plate median 266 g). Training on the totals alone already teaches the model to notice additions and estimate them roughly; the pair losses add no new information and take capacity from the main task.
+- Together with 017, this suggests that once CLIP adapts, extra structured supervision (ingredients, pairs) does not help at this data size and budget.
+
+### Why the pairs could not help: B11's error is shared by the plate
+
+Analysis of B11's saved development predictions (average of its three models; [code/plate_error_analysis.py](code/plate_error_analysis.py), full output in [plate_error_analysis.txt](plate_error_analysis.txt)):
+
+- **Most of the error is shared by all photos of a plate.** On plates photographed more than once, 53–66% of the error variance is the plate's common error (mass 53%, energy 60%, protein 66%, carbohydrate 59%, fat 56%); consecutive photos' errors correlate 0.64–0.72, and 4 of 5 photos err in the same direction as their plate. The shared error builds as the plate fills: first photos are small (median 80 g, about a quarter of the final plate) and fairly accurate (error 0.10–0.24), later photos are 2–3 times worse (0.21–0.39), and the first photo's error is only weakly related to the later ones (correlation 0.30). Later photos of a plate show mostly the same food, so they share its misjudgment. Plates whose first photo already has 4 or more items are the hardest (later photos 0.39). How much the first photo's mistake carries through depends on how the plate starts: correlation 0.10 for first photos under 150 g (109 plates), 0.49 for 4+ items (41) and 0.82 for first photos of 150 g or more (19). Plates that start full are misjudged from the first photo on and keep that mistake; plates that start small are judged well at first and the error builds as they fill. A shared error cancels in a before → after difference, so pair training cannot reach it.
+- **Predictions are pulled toward an average plate.** Predicted vs. true mass has slope 0.83. Plates ending above 500 g are underestimated by 24% of a typical dish in mass (21% in energy); plates under 300 g are slightly overestimated (+3 to +5%).
+- **Calorie-dense foods are underestimated.** The largest plate errors include brownies (energy −149% of a typical dish), chicken (−127%) and almonds (−105%); plates starting with chicken or almonds average −23% and −38% in energy. Low-density produce is accurate (watermelon, cauliflower, grapes, melons: error 0.03–0.09).
+- **A few plates dominate:** the worst 10% of plates (18) carry 37% of all photo error.
+- **Fewer independent examples than photos:** 538 development photos behave more like 182 plates, which is why differences under about 0.01 cannot be detected (the plate-grouped bootstrap accounts for this).
+
+### Run record
+
+YifeiDorthy's full notes: [results/RUN_NOTES.md](results/RUN_NOTES.md) (commands, timing of about 50 minutes on an RTX PRO 6000 Blackwell, environment, input and pair-file hashes matching the plan, all checkpoint and parameter checks passed, no failures or retries). Per-seed metrics, training log, predictions and the pair list used: [results/B14/](results/B14/). Checkpoints stay on the server. The test split was not read.
+
+### Design (as planned)
 
 The pilot cannot show whether the idea works, because frozen features cannot learn to notice what changed. B14 repeats S8 (calorie-lens pairs) on 013's model (B11), where CLIP's last two blocks adapt and the pair losses can change what CLIP attends to.
 
@@ -111,12 +155,12 @@ CUDA_VISIBLE_DEVICES=0 python -u -B B_nutrition_estimation/train_b14_sequence_pa
 python B_nutrition_estimation/train_ingredient_head.py --compare experiments/018-sequential-differences/results/B14 experiments/013-b-clip-vitb16/results/B11
 ```
 
-Checks done without a GPU: the self-test passes with the calorie-lens pair list; with 013's stored `B11Model` and a small stand-in for CLIP, the hook passes the fused features of both photos (8 × 128 for 4 pairs), and one step updates CLIP, B11's final layer and the added-ingredient layer. Not checked: the GPU run itself.
+Checks done before the GPU run: the self-test passes with the calorie-lens pair list; with 013's stored `B11Model` and a small stand-in for CLIP, the hook passes the fused features of both photos (8 × 128 for 4 pairs), and one step updates CLIP, B11's final layer and the added-ingredient layer. The GPU run (see Results) passed all of its own checks.
 
 ## Setup
 
 - Contributor: xychen5165; 2026-12-01 (America/Chicago)
-- Adaptive-CLIP script: [code/train_b14_sequence_pairs.py](code/train_b14_sequence_pairs.py) (self-contained apart from B11's training module; run: YifeiDorthy, pending)
+- Adaptive-CLIP script: [code/train_b14_sequence_pairs.py](code/train_b14_sequence_pairs.py) (self-contained apart from B11's training module); run by YifeiDorthy on 2026-12-02, merged from branch `018-b14-sequence-pairs-results`
 - Pilot code: [B_nutrition_estimation/train_sequence_pairs.py](../../B_nutrition_estimation/train_sequence_pairs.py) (imports the ingredient table and paired comparison from `train_ingredient_head.py`), scored with [src/evaluate.py](../../src/evaluate.py)
 - Features: `clip_vitb32_original.npz` (fingerprint `49225c72281ef059`, from experiment 002). Ingredient grams: Nutrition5k `dish_metadata_cafe1.csv`
 - Data: `train.csv` (2,135 dishes, 1,389 pairs) and `dev.csv` (538 dishes, 182 plate groups, 356 pairs). The test split is not used.

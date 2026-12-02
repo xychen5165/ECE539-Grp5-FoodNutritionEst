@@ -19,7 +19,10 @@ Data splits, photo pipeline, baseline, first CLIP models, ingredient-composition
 | [003](003-regularization/README.md) | — | Weight decay × dropout grid for 002 | 0.354 ± 0.002 | Gain within noise; dropout 0.5 + weight decay 0.001 adopted as default |
 | [016](016-ingredient-composition/README.md) | — | Predict total mass + each ingredient's share, then nutrients from Nutrition5k's per-gram table (pilot on 002's frozen features) | 0.338 ± 0.004 | Better than the matched direct head (0.355) in 2 of 3 seeds; no gain when applied to B11 (017) |
 | [017](017-b13-composition/README.md) | B13 | B11 with the composition head from 016 (mass + ingredient shares; weight 0.1); run by YifeiDorthy | 0.2819 ± 0.0023 | No gain over B11 (0.2778); all paired intervals include zero. Recognizes ingredients better than 016, but the totals do not improve |
-| [018](018-sequential-differences/README.md) | — | Extra training signal from consecutive photos of the same plate (change in labels, order, added ingredients; pilot on 002's frozen features) | 0.353 (matched direct head 0.355) | No gain on frozen features, also with checked pairs and longer jumps. Adaptive-CLIP run (B14) planned (YifeiDorthy) |
+| [018](018-sequential-differences/README.md) | B14 | Extra training signal from before-and-after photos of the same plate (change in labels, added ingredients; calorie-lens pairs). Pilot on frozen features, then on B11 (B14, run by YifeiDorthy) | Pilot 0.353 (matched 0.355); B14 0.2905 ± 0.0010 | No gain: pilot within noise; B14 worse than B11 (clearly in 2 of 3 seeds) and no more consistent on before → after pairs |
+| [019](019-similar-dish-lookup/README.md) | — | Average the labels of the 10 most similar training photos (frozen features); alone and blended into B11 | Lookup alone 0.419; B11 + 25% lookup 0.2847 | No gain: finds the right kind of food but copies other plates' amounts. B11 + 25% is worse in 2 of 3 seeds |
+| [020](020-depth-volume/README.md) | — | Add 16 height and volume numbers from Nutrition5k's overhead depth images to 002's frozen features (pilot) | 0.347 (CLIP only 0.355; depth only 0.576) | Small gain in all 3 seeds (clear in 1), mostly mass; big plates still underestimated. Research only: phone photos have no depth |
+| [021](021-depth-combinations/README.md) | B15–B17 | Depth on B11 (B15), plus the ingredient answer (B16) or before → after pairs (B17); lookups and model averages on a laptop afterwards | Planned | Runs pending (YifeiDorthy, B11 environment) |
 
 ### Tardirisu
 
@@ -63,8 +66,8 @@ CLIP adaptation, loss and encoder variants B6–B12, error analysis (server), an
 
 ## What worked and what did not
 
-- **Worked:** keeping the original photo; adding a natural crop around the food (B4); letting CLIP's last two blocks adapt (B6); a stronger encoder (B11, the largest single gain); predicting through ingredient shares on frozen features (016, pilot).
-- **Did not help:** a grey-masked photo alone (B1); mask shape values (B3); unfreezing all of CLIP beyond two blocks (B7); gated fusion (B8); log targets and Huber loss (B9); an energy-consistency penalty (B10); predicting mass × density (B12); stronger regularization (003, gain within noise); predicting each ingredient's grams directly (016, P1); the ingredient-composition head on B11 (017); learning from before-and-after photos of the same plate on frozen features (018).
+- **Worked:** keeping the original photo; adding a natural crop around the food (B4); letting CLIP's last two blocks adapt (B6); a stronger encoder (B11, the largest single gain); predicting through ingredient shares on frozen features (016, pilot); height and volume numbers from depth images (020, pilot, small gain; not available from phone photos).
+- **Did not help:** a grey-masked photo alone (B1); mask shape values (B3); unfreezing all of CLIP beyond two blocks (B7); gated fusion (B8); log targets and Huber loss (B9); an energy-consistency penalty (B10); predicting mass × density (B12); stronger regularization (003, gain within noise); predicting each ingredient's grams directly (016, P1); the ingredient-composition head on B11 (017); learning from before-and-after photos of the same plate (018, frozen and on B11); looking up the most similar training photos (019).
 
 ## Key findings and limits
 
@@ -104,7 +107,8 @@ Large files (model weights, photos, crops, masks, feature arrays) stay outside G
 
 ## Provenance and review status
 
-- **001–003, 016, 018 (pilot):** run and committed by xychen5165 on `xin-workspace`.
+- **001–003, 016, 018 (pilot), 019, 020:** run and committed by xychen5165 on `xin-workspace`.
+- **018 (B14):** script by xychen5165; run by YifeiDorthy on the B11 server, pushed on branch `018-b14-sequence-pairs-results` and merged into `xin-workspace` on December 2.
 - **017:** script by xychen5165; run by YifeiDorthy on the B11 server and pushed on branch `b13-results`. YifeiDorthy also integrated it into `main` at the owner's request on November 30 (`ffcb913`), adding [RUN.md](017-b13-composition/RUN.md), `protocol.json` and an archived copy of the code it depends on (`017-b13-composition/code/`); both copies of the results are identical.
 - **004–007:** run on Colab by Tardirisu and merged into `main` on November 22.
 - **008–012:** a record package added from `main` commit `94e6ba0`. The measured code is stored verbatim in each `code/` folder; a shared helper recreates its original paths in a fresh external workspace, so the shared product code is unchanged. Metrics, predictions, logs and frozen protocol and environment files are copied unchanged; original execution hashes are historical provenance.
@@ -113,4 +117,4 @@ Large files (model weights, photos, crops, masks, feature arrays) stay outside G
 
 ## Adding an experiment
 
-Use the next folder number (`019-<short-name>`) and copy [run-template.md](run-template.md) as its record. Keep settings, small results and the record together; reusable code belongs in `src/` or the part's folder. Give exact commands and settings for every reported result, store large files outside Git with access instructions, and add a row to the table above. The evaluation plan is in [docs/architecture.md](../docs/architecture.md#training-and-evaluation).
+Use the next folder number (`022-<short-name>`) and copy [run-template.md](run-template.md) as its record. Keep settings, small results and the record together; reusable code belongs in `src/` or the part's folder. Give exact commands and settings for every reported result, store large files outside Git with access instructions, and add a row to the table above. The evaluation plan is in [docs/architecture.md](../docs/architecture.md#training-and-evaluation).

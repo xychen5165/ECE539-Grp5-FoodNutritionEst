@@ -140,3 +140,27 @@ Use the following format for each entry:
 - Outcome: No gain on frozen features (best 0.353, matched head 0.355; all paired intervals include zero), with any pair source or weight tried. The direct head predicts the plate lighter after food was added in 10% of development pairs.
 - Lesson and next action: Frozen features cannot learn to notice what changed. Next: the same training on B11's adaptive CLIP as B14 (GPU, YifeiDorthy). B13 (017, composition head on B11) did not beat B11 (0.282 vs 0.278).
 - Evidence: [experiments/018-sequential-differences](../experiments/018-sequential-differences/README.md), `B_nutrition_estimation/plate_sequences.py`, `B_nutrition_estimation/train_sequence_pairs.py`, `data/splits/train_sequence_pairs.csv`.
+
+### 2026-12-02 - Before-and-after pairs on B11 (B14)
+
+- Contributors: xychen5165 (design, script), YifeiDorthy (GPU run)
+- Attempt: B11 plus the 018 pair training (2,312 calorie-lens pairs, change 0.3 + added ingredients 0.1, 8 pairs per step), everything else unchanged.
+- Outcome: B14 0.2905 ± 0.0010 vs B11 0.2778; worse on every target, clearly in 2 of 3 seeds. On development before → after pairs B11 is already as consistent (after predicted lighter 5.4% vs 6.2%).
+- Lesson and next action: With adaptive CLIP, extra structured supervision (ingredients in 017, pairs here) does not help at this data size. Keep B11.
+- Evidence: [experiments/018-sequential-differences](../experiments/018-sequential-differences/README.md), YifeiDorthy's [run notes](../experiments/018-sequential-differences/results/RUN_NOTES.md).
+
+### 2026-12-02 - Predicting from the most similar training photos
+
+- Contributor: xychen5165
+- Attempt: Meals repeat in one cafeteria, so predicted each development dish as the average label of its 10 most similar training photos (frozen ViT-B/32 features; k chosen on training with each dish's own plate excluded), alone and blended into B11's saved predictions (25% lookup, fixed in advance).
+- Outcome: Lookup alone 0.419 (median guess 0.737, trained head 0.355). B11 + 25% lookup 0.2847 vs B11 0.2778, worse in 2 of 3 seeds; 10% is about equal. The lookup finds the right kind of food but copies other plates' amounts.
+- Lesson and next action: Recognizing the meal is not the bottleneck; judging the amount is. Keep B11 without the lookup.
+- Evidence: [experiments/019-similar-dish-lookup](../experiments/019-similar-dish-lookup/README.md), `B_nutrition_estimation/lookup_similar_dishes.py`.
+
+### 2026-12-02 - Where B11's error sits, and depth
+
+- Contributor: xychen5165
+- Attempt: Analyzed B11's development errors by plate, then tested 16 height and volume numbers from Nutrition5k's overhead depth images added to frozen ViT-B/32 features.
+- Outcome: 53–66% of B11's error is shared by all photos of a plate; big plates are underestimated (slope 0.83) and calorie-dense foods most of all. Depth numbers lowered the frozen-feature error from 0.355 to 0.347 (all 3 seeds, clear in 1), mostly in mass, but did not fix big plates.
+- Lesson and next action: The remaining error is the total amount and richness of full plates. Depth carries some of that information but needs food-region measurements to matter; phone photos have no depth, so it is a research result. Keep B11 for the app.
+- Evidence: [018 analysis](../experiments/018-sequential-differences/README.md#why-the-pairs-could-not-help-b11s-error-is-shared-by-the-plate), [experiments/020-depth-volume](../experiments/020-depth-volume/README.md).
