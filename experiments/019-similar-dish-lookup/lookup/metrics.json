@@ -1,0 +1,33 @@
+{
+  "k": 10,
+  "train_mean": {
+    "mass_g": 219.07259953161594,
+    "energy_kcal": 255.86379957845384,
+    "protein_g": 18.4047437470726,
+    "carbohydrate_g": 19.22044234192037,
+    "fat_g": 12.718032740046874
+  },
+  "dev": {
+    "n_dishes": 538,
+    "n_plates": 182,
+    "mae": {
+      "mass_g": 61.054,
+      "energy_kcal": 90.328,
+      "protein_g": 8.114,
+      "carbohydrate_g": 7.493,
+      "fat_g": 6.278
+    },
+    "mae_pct_of_mean": {
+      "mass_g": 28.1,
+      "energy_kcal": 34.8,
+      "protein_g": 44.3,
+      "carbohydrate_g": 40.4,
+      "fat_g": 46.4
+    },
+    "normalized_nutrient_mae": 0.4193,
+    "normalized_nutrient_mae_95ci": [
+      0.371,
+      0.475
+    ]
+  }
+}
