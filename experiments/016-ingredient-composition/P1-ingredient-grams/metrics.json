@@ -1,0 +1,138 @@
+{
+  "settings": {
+    "features": "C:\\Projects\\data\\nutrition5k\\features\\clip_vitb32_original.npz",
+    "data_root": "C:\\Projects\\data\\nutrition5k",
+    "mode": "ingredient",
+    "ingredient_weight": 1.0,
+    "hidden": 128,
+    "dropout": 0.5,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "batch_size": 32,
+    "epochs": 30,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "name": "016-ingredient-composition/P1-ingredient-grams",
+    "compare": null
+  },
+  "n_ingredients": 191,
+  "features_sha256_first16": "49225c72281ef059",
+  "split_files_sha256_first16": {
+    "train.csv": "b4713f8b5125b1f7",
+    "dev.csv": "e3025e1a9f47e963"
+  },
+  "n_train": 2135,
+  "n_dev": 538,
+  "torch": "2.15.0+cpu",
+  "train_mean": {
+    "mass_g": 219.0726,
+    "energy_kcal": 255.8638,
+    "protein_g": 18.4047,
+    "carbohydrate_g": 19.2204,
+    "fat_g": 12.718
+  },
+  "per_seed": {
+    "0": {
+      "best_epoch": 20,
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 144.212,
+          "energy_kcal": 91.367,
+          "protein_g": 8.498,
+          "carbohydrate_g": 7.672,
+          "fat_g": 5.424
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 66.5,
+          "energy_kcal": 35.2,
+          "protein_g": 46.4,
+          "carbohydrate_g": 41.4,
+          "fat_g": 40.1
+        },
+        "normalized_nutrient_mae": 0.4111,
+        "normalized_nutrient_mae_95ci": [
+          0.3559,
+          0.4747
+        ]
+      },
+      "ingredients": {
+        "correct_share_pct": 16.3,
+        "largest_ingredient_correct_pct": 26.8
+      }
+    },
+    "1": {
+      "best_epoch": 11,
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 146.589,
+          "energy_kcal": 88.13,
+          "protein_g": 8.164,
+          "carbohydrate_g": 8.107,
+          "fat_g": 5.308
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 67.5,
+          "energy_kcal": 34.0,
+          "protein_g": 44.5,
+          "carbohydrate_g": 43.7,
+          "fat_g": 39.3
+        },
+        "normalized_nutrient_mae": 0.4068,
+        "normalized_nutrient_mae_95ci": [
+          0.3505,
+          0.4725
+        ]
+      },
+      "ingredients": {
+        "correct_share_pct": 13.8,
+        "largest_ingredient_correct_pct": 23.6
+      }
+    },
+    "2": {
+      "best_epoch": 12,
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 146.397,
+          "energy_kcal": 86.654,
+          "protein_g": 8.135,
+          "carbohydrate_g": 7.624,
+          "fat_g": 5.342
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 67.5,
+          "energy_kcal": 33.4,
+          "protein_g": 44.4,
+          "carbohydrate_g": 41.1,
+          "fat_g": 39.5
+        },
+        "normalized_nutrient_mae": 0.3993,
+        "normalized_nutrient_mae_95ci": [
+          0.346,
+          0.4591
+        ]
+      },
+      "ingredients": {
+        "correct_share_pct": 13.5,
+        "largest_ingredient_correct_pct": 24.2
+      }
+    }
+  },
+  "summary": {
+    "normalized_nutrient_mae_mean": 0.4057,
+    "normalized_nutrient_mae_std": 0.006,
+    "mae_mass_g_mean": 145.73,
+    "mae_energy_kcal_mean": 88.72,
+    "mae_protein_g_mean": 8.27,
+    "mae_carbohydrate_g_mean": 7.8,
+    "mae_fat_g_mean": 5.36
+  }
+}

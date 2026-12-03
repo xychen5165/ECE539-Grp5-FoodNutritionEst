@@ -1,10 +1,12 @@
 # 017 - B13: B11 with the ingredient-composition head
 
-Status: **Completed on development**, three seeds. B13 reached **0.2819 ± 0.0023**, versus B11 **0.2778 ± 0.0002**. All three paired intervals include zero; this run does not establish improvement. Main integration was requested on November 30, 2026; independent teammate review has not been recorded. See [RUN.md](RUN.md) and the original [run notes](results/RUN_NOTES.md).
+Status: **Completed** (development set, 3 seeds; run by YifeiDorthy in the B11 environment).
+
+**Result:** the ingredient-composition head does **not** improve B11. B13 scores **0.2819 ± 0.0023** against B11's **0.2778 ± 0.0002**; all three paired intervals include zero, so it is neither clearly better nor clearly worse. B11 remains the best single model.
 
 ## Question
 
-Experiment [016 on the source branch](https://github.com/xychen5165/ECE539-Grp5-FoodNutritionEst/blob/b3560c3017e77f9a5b8f0650b13aefd014265ce3/experiments/016-ingredient-composition/README.md) showed, on frozen ViT-B/32 features, that predicting **total mass and each ingredient's share of the plate** and calculating the nutrients from Nutrition5k's per-gram table lowers the error compared with predicting the five totals directly (0.355 → 0.338). Does the same change help the best model, [B11](../013-b-clip-vitb16/README.md) (0.2778)?
+Experiment [016](../016-ingredient-composition/README.md) showed, on frozen ViT-B/32 features, that predicting **total mass and each ingredient's share of the plate** and calculating the nutrients from Nutrition5k's per-gram table lowers the error compared with predicting the five totals directly (0.355 → 0.338). Does the same change help the best model, [B11](../013-b-clip-vitb16/README.md) (0.2778)?
 
 ## What changes from B11
 
@@ -24,7 +26,7 @@ The ingredient list and per-gram table come from training dishes only. The new l
 ## How to run (in the B11 environment)
 
 1. Restore the B11 workspace as in [013 RUN.md](../013-b-clip-vitb16/RUN.md) (`prepare_workspace.py --destination <workspace>`), or use the existing one.
-2. Copy [code/train_b13_composition.py](code/train_b13_composition.py) and the unchanged comparison dependency [code/train_ingredient_head.py](code/train_ingredient_head.py) to `<workspace>/B_nutrition_estimation/`. The scripts are archival source snapshots; run them from that restored layout. See [RUN.md](RUN.md) for the exact preparation and review commands.
+2. Copy [code/train_b13_composition.py](code/train_b13_composition.py) and the comparison dependency [code/train_ingredient_head.py](code/train_ingredient_head.py) (archived copy) to `<workspace>/B_nutrition_estimation/`. [RUN.md](RUN.md) gives the exact preparation and review commands.
 3. Check it (no GPU needed): `python B_nutrition_estimation/train_b13_composition.py --self-test --metadata <nutrition5k>/metadata/dish_metadata_cafe1.csv`
 4. Train with the same inputs, caches and settings as B11, into a fresh output folder:
 
@@ -47,30 +49,43 @@ A one-epoch smoke run first is recommended (`--epochs 1 --warmup-epochs 0 --seed
 python B_nutrition_estimation/train_ingredient_head.py --compare experiments/017-b13-composition/results/B13 experiments/013-b-clip-vitb16/results/B11
 ```
 
-## Checks and completed execution
+## Checks already done (no GPU)
 
 - `--self-test` passes in this repository and in a restored B11 workspace: 191 ingredients; the per-gram table reproduces the training labels with error 0.0009; the head's loss decreases on a test batch.
 - Inside the restored workspace, the script imports B11's `B11Model`, `PairedImages`, `predict` and seeded initialization; the new layer is included in the trained head parameters; outputs have shape 5 per dish, ingredient shares add up to 1.
-- GPU training subsequently completed: three seeds × 30 epochs; all checkpoint reloads, head-only warmup checks, frozen-parameter checks and selected-update checks passed. The [retained record verifier](results/record_validation.json) also confirms matching B11 development IDs, groups, labels and feature hashes.
+- The GPU run (see Results) passed all checkpoint-reload, warmup, frozen-parameter and update checks.
 
-## What to report
+## Results (development set, 538 dishes)
 
-Per seed and mean: normalized nutrient error, the five per-target errors (especially protein, carbohydrate and fat), best epoch, paired difference against B11 with 95% intervals, and the ingredient measures (right-ingredient share of the plate, heaviest ingredient correct). B13 selected epochs 26, 28 and 29. No extended-budget rerun was performed; the measured comparison retains the fixed 30-epoch budget for both methods.
+| Seed | Best epoch | B13 | B11 | B13 − B11 | Paired 95% interval |
+|---|---|---|---|---|---|
+| 0 | 26 | 0.2803 | 0.2776 | +0.003 | [−0.012, +0.019] |
+| 1 | 28 | 0.2809 | 0.2779 | +0.003 | [−0.010, +0.016] |
+| 2 | 29 | 0.2845 | 0.2780 | +0.007 | [−0.008, +0.022] |
+| Mean | | **0.2819 ± 0.0023** | **0.2778 ± 0.0002** | +0.004 | |
+
+Average error per target (mean of 3 seeds):
+
+| | Mass | Energy | Protein | Carbohydrate | Fat |
+|---|---|---|---|---|---|
+| B13 | 41.1 g | 58.2 kcal | 5.19 g | 5.08 g | 4.50 g |
+| B11 | 37.0 g | 57.3 kcal | 5.21 g | 4.90 g | 4.44 g |
+
+Ingredient measures (seeds 0 / 1 / 2): right-ingredient share of the plate 44.5 / 45.6 / 44.4%; heaviest ingredient correct 59.0 / 56.2 / 55.9% (016 pilot on frozen features: 40% and 47%).
+
+## Findings
+
+- **No gain on the adaptive encoder.** The composition head helped on frozen features (016: 0.355 → 0.338) but not on B11. B11's trainable CLIP blocks likely learn what the food is from the totals alone, so the ingredient structure adds no new information.
+- **Ingredients are recognized better than in the pilot** (heaviest ingredient 56–59% vs 47%), but this does not carry over to more accurate totals.
+- **Mass error is higher** (41.1 vs 37.0 g); one possible reason is that the ingredient loss competes with the totals for the same two trainable CLIP blocks.
+- The differences are within the epoch-to-epoch variation of the development score (0.28–0.31 in the last epochs).
+
+## Run record
+
+Review and reproduction commands are in [RUN.md](RUN.md) and the fixed settings in [protocol.json](protocol.json) (added by YifeiDorthy when integrating 017 into `main`, `ffcb913`). YifeiDorthy's full run notes are in [results/RUN_NOTES.md](results/RUN_NOTES.md): exact commands, timing (about 28 minutes on an RTX PRO 6000 Blackwell), environment, input hashes (identical to B11's features), checkpoint and parameter checks (all passed), the paired comparison ([results/paired_vs_B11.json](results/paired_vs_B11.json), reproduced by xychen5165 from the saved predictions), and one harmless side error in an inspection probe. Per-seed metrics, training log, predictions and top-five ingredients per dish are in [results/B13/](results/B13/). Checkpoints stay on the server. The test split was not read.
 
 ## Setup
 
-- Contributor: xychen5165 (design and script); run: YifeiDorthy (completed)
+- Contributor: xychen5165 (design and script); run: YifeiDorthy, 2026-11-30 (merged from branch `b13-results`)
 - Script: [code/train_b13_composition.py](code/train_b13_composition.py), fingerprint (LF line endings) recorded in `metrics.json` at run time
 - Data: canonical `train.csv` (2,135) and `dev.csv` (538, 182 plate groups); test not used
-
-## Measured results
-
-| Seed | Best epoch | B13 normalized nutrient MAE | B13 − B11 | Paired 95% interval |
-|---|---:|---:|---:|---|
-| 0 | 26 | 0.2803 | +0.0026 | [-0.0122, +0.0186] |
-| 1 | 28 | 0.2809 | +0.0030 | [-0.0097, +0.0164] |
-| 2 | 29 | 0.2845 | +0.0065 | [-0.0077, +0.0216] |
-
-Differences use the saved predictions and 1,000 paired plate-group bootstrap resamples; reported seed errors are rounded separately. B13 is numerically worse by about 1.46% relative on the three-run mean, with no reliable paired difference established. B11 remains the lower-error reference method. This is development evidence with checkpoint selection, not independent final-test evaluation.
-
-[Full metrics](results/B13/metrics.json) · [training log](results/B13/training_log.csv) · [paired comparison](results/paired_vs_B11.json) · [commands, environment, warnings and provenance](results/RUN_NOTES.md). Raw images, crops, feature arrays and checkpoints remain on the server. The original run notes retain the pre-integration branch status; this README records the subsequent main integration.

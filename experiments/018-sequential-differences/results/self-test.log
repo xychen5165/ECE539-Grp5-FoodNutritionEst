@@ -1,0 +1,21 @@
+{
+  "self_test": "passed",
+  "train_dishes": 2135,
+  "pairs": 2312,
+  "pairs_file_sha256": "1bffefc4154216adababcecbfffd252834dd020af1681f3c19c420830aa408b8",
+  "pairs_with_food_added": 2312,
+  "chains": 503,
+  "n_ingredients": 191,
+  "plate_balanced_draws_per_plate_min_max": [
+    1,
+    19
+  ],
+  "change_loss_first_last": [
+    0.9832,
+    0.3204
+  ],
+  "added_loss_first_last": [
+    5.2744,
+    1.0968
+  ]
+}

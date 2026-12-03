@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "same_dev_ids_groups_labels_as_B11": true,
+  "same_feature_hashes_and_initial_heads_as_B11": true,
+  "fixed_settings_and_90_epochs_verified": true,
+  "training_pair_ids_groups_and_count_verified": true,
+  "dev_pair_diagnostics_recomputed_from_rounded_csvs": true,
+  "per_seed": {
+    "0": {
+      "recomputed_normalized_nutrient_mae": 0.28939402096764066,
+      "reported_normalized_nutrient_mae": 0.2894,
+      "best_epoch": 29,
+      "recomputed_after_predicted_lighter_pct": 5.8988764044943816,
+      "recomputed_change_error_pct_of_mean": {
+        "mass_g": 15.980491856490891,
+        "energy_kcal": 19.825505649939945,
+        "protein_g": 28.68839420945448,
+        "carbohydrate_g": 22.865505200954605,
+        "fat_g": 29.68193205329471
+      }
+    },
+    "1": {
+      "recomputed_normalized_nutrient_mae": 0.2906952969153559,
+      "reported_normalized_nutrient_mae": 0.2907,
+      "best_epoch": 19,
+      "recomputed_after_predicted_lighter_pct": 6.460674157303371,
+      "recomputed_change_error_pct_of_mean": {
+        "mass_g": 15.72442518875765,
+        "energy_kcal": 19.909776256992178,
+        "protein_g": 27.8770346044513,
+        "carbohydrate_g": 23.492485725678808,
+        "fat_g": 29.621591296184075
+      }
+    },
+    "2": {
+      "recomputed_normalized_nutrient_mae": 0.29139700662039714,
+      "reported_normalized_nutrient_mae": 0.2914,
+      "best_epoch": 17,
+      "recomputed_after_predicted_lighter_pct": 6.179775280898876,
+      "recomputed_change_error_pct_of_mean": {
+        "mass_g": 16.010957360909067,
+        "energy_kcal": 19.774222001330887,
+        "protein_g": 27.358451871643435,
+        "carbohydrate_g": 24.15117991065919,
+        "fat_g": 29.274388989530006
+      }
+    }
+  },
+  "mean": 0.29050000000000004,
+  "sample_sd": 0.001014889156509225
+}

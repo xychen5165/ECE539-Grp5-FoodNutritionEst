@@ -1,0 +1,90 @@
+{
+  "lookup_weight": 0.5,
+  "lookup": "all photos, weighted",
+  "k": 10,
+  "sharpness": 0.01,
+  "train_mean": {
+    "mass_g": 219.07259953161594,
+    "energy_kcal": 255.86379957845384,
+    "protein_g": 18.4047437470726,
+    "carbohydrate_g": 19.22044234192037,
+    "fat_g": 12.718032740046874
+  },
+  "per_seed": {
+    "0": {
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 43.755,
+          "energy_kcal": 65.17,
+          "protein_g": 6.072,
+          "carbohydrate_g": 5.449,
+          "fat_g": 4.845
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 20.2,
+          "energy_kcal": 25.1,
+          "protein_g": 33.1,
+          "carbohydrate_g": 29.4,
+          "fat_g": 35.8
+        },
+        "normalized_nutrient_mae": 0.3123,
+        "normalized_nutrient_mae_95ci": [
+          0.2716,
+          0.3577
+        ]
+      }
+    },
+    "1": {
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 45.53,
+          "energy_kcal": 69.381,
+          "protein_g": 6.246,
+          "carbohydrate_g": 5.49,
+          "fat_g": 5.064
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 21.0,
+          "energy_kcal": 26.7,
+          "protein_g": 34.1,
+          "carbohydrate_g": 29.6,
+          "fat_g": 37.5
+        },
+        "normalized_nutrient_mae": 0.3236,
+        "normalized_nutrient_mae_95ci": [
+          0.2805,
+          0.3706
+        ]
+      }
+    },
+    "2": {
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 43.822,
+          "energy_kcal": 68.37,
+          "protein_g": 6.006,
+          "carbohydrate_g": 5.612,
+          "fat_g": 5.002
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 20.2,
+          "energy_kcal": 26.4,
+          "protein_g": 32.8,
+          "carbohydrate_g": 30.3,
+          "fat_g": 37.0
+        },
+        "normalized_nutrient_mae": 0.3197,
+        "normalized_nutrient_mae_95ci": [
+          0.2789,
+          0.3641
+        ]
+      }
+    }
+  }
+}

@@ -76,7 +76,7 @@ Use the following format for each entry:
 - Attempt: Audited every retained Part A/B/integration experiment against `CONTRIBUTING.md` and the run template. Added a frozen four-condition protocol for original, masked, parameter-matched dual-view and geometry-aware nutrition regression before running models.
 - Outcome: Part A's five records conform with disclosed layout/checkpoint exceptions. B 001-003 remain honestly rated partial because historical per-run records or artifacts are missing; no facts were reconstructed. Integration record 004 metadata and the experiment index were repaired. The new 005 experiment has separate planned records for B0-B3, immutable split/model hashes, exact commands, matched budgets and paired statistics.
 - Validation: Existing 65-check A/B preflight passes. Four new unit tests pass; they cover train/dev-only selection, fixed mask geometry, train-only standardization and model interfaces/parameter counts. Refactored reusable SAM batch inference reproduced a retained mask pixel-for-pixel.
-- Evidence: [record audit](../experiments/record-audit.md) and [005 protocol](../experiments/005-b-input-comparison/README.md).
+- Evidence: [record audit](../experiments/reference/record-audit.md) and [005 protocol](../experiments/005-b-input-comparison/README.md).
 
 ### 2026-11-22 - Complete B0-B3 input comparison on Colab
 
@@ -100,7 +100,7 @@ Use the following format for each entry:
 - Attempt: Resolved conflicting draft condition labels and specified terminal-based controlled experiments for B6 two-block CLIP adaptation, conditional B7 full visual adaptation, B8 gated residual fusion, B9 log1p/Huber targets and B10 energy consistency.
 - Outcome: Defined branch and experiment directories, exact intended changes, matched settings, B7 run gate, preflight tests, paired comparisons, evidence layout, final-test prohibition and contribution/review checklist for teammate handoff.
 - Lesson and next action: B6/B7 test encoder adaptation depth; B8-B10 test fusion and objective changes as a separate cumulative route. Each condition must freeze its own protocol before execution and preserve negative results.
-- Evidence: [Part B remaining experiment handoff](../experiments/b-remaining-experiment-handoff.md).
+- Evidence: [Part B remaining experiment handoff](../experiments/reference/b-remaining-experiment-handoff.md).
 
 ### 2026-11-22 - Partial CLIP adaptation B5 on Colab
 
@@ -124,3 +124,43 @@ Use the following format for each entry:
 - Outcome: The initial review found a `nutrients`/`nutrition` field mismatch. Added a narrow adapter and integration tests without changing D's ranking algorithm.
 - Lesson and next action: Maintain the C output dictionaries as the integration contract and run the same test whenever either component changes.
 - Evidence: `tests/test_cd_integration.py`; command `python -m unittest discover -s tests -v`.
+
+### 2026-11-30 - Predicting nutrients through ingredients (pilot)
+
+- Contributor: xychen5165
+- Attempt: B11's mass error (17% of a typical dish) is smaller than its protein, carbohydrate and fat errors (26–33%), so the remaining error is mostly about what the food is. Tested predicting the ingredients and calculating the five totals from Nutrition5k's per-gram table, on frozen ViT-B/32 features against a matched direct head. Tried per-ingredient grams, structure only, and a composition head (total mass + each ingredient's share, cross-entropy with weights 1.0, 0.3, 0.1).
+- Outcome: Per-ingredient grams failed (absolute error on mostly-absent ingredients pulls predictions to 0 g; mass 146 g off). The composition head with weight 0.1 scored 0.338 against 0.355 (protein 6.47 vs 6.85 g, carbohydrate 6.09 vs 6.62 g); 2 of 3 paired intervals exclude zero. It identifies the heaviest ingredient in 47% of dishes.
+- Lesson and next action: Separating how much food from what it is helps, with a light ingredient signal. Next: apply the composition head to B11 as B13 (GPU, coordinate with YifeiDorthy).
+- Evidence: [experiments/016-ingredient-composition](../experiments/016-ingredient-composition/README.md), `B_nutrition_estimation/train_ingredient_head.py`.
+
+### 2026-12-01 - Learning from before-and-after photos of the same plate (pilot)
+
+- Contributor: xychen5165
+- Attempt: Most plates were photographed after each added item. Used before → after pairs as an extra training signal: the predicted change should match the true change, and the model names the added ingredients from the difference of the two photos' features. Pairs come from calorie-lens's method (each photo linked to the photo it was built from; reproduces calorie-lens's 2,346 groups exactly): 2,312 training pairs. Pilot on frozen ViT-B/32 features against a matched direct head.
+- Outcome: No gain on frozen features (best 0.353, matched head 0.355; all paired intervals include zero), with any pair source or weight tried. The direct head predicts the plate lighter after food was added in 10% of development pairs.
+- Lesson and next action: Frozen features cannot learn to notice what changed. Next: the same training on B11's adaptive CLIP as B14 (GPU, YifeiDorthy). B13 (017, composition head on B11) did not beat B11 (0.282 vs 0.278).
+- Evidence: [experiments/018-sequential-differences](../experiments/018-sequential-differences/README.md), `B_nutrition_estimation/plate_sequences.py`, `B_nutrition_estimation/train_sequence_pairs.py`, `data/splits/train_sequence_pairs.csv`.
+
+### 2026-12-02 - Before-and-after pairs on B11 (B14)
+
+- Contributors: xychen5165 (design, script), YifeiDorthy (GPU run)
+- Attempt: B11 plus the 018 pair training (2,312 calorie-lens pairs, change 0.3 + added ingredients 0.1, 8 pairs per step), everything else unchanged.
+- Outcome: B14 0.2905 ± 0.0010 vs B11 0.2778; worse on every target, clearly in 2 of 3 seeds. On development before → after pairs B11 is already as consistent (after predicted lighter 5.4% vs 6.2%).
+- Lesson and next action: With adaptive CLIP, extra structured supervision (ingredients in 017, pairs here) does not help at this data size. Keep B11.
+- Evidence: [experiments/018-sequential-differences](../experiments/018-sequential-differences/README.md), YifeiDorthy's [run notes](../experiments/018-sequential-differences/results/RUN_NOTES.md).
+
+### 2026-12-02 - Predicting from the most similar training photos
+
+- Contributor: xychen5165
+- Attempt: Meals repeat in one cafeteria, so predicted each development dish as the average label of its 10 most similar training photos (frozen ViT-B/32 features; k chosen on training with each dish's own plate excluded), alone and blended into B11's saved predictions (25% lookup, fixed in advance).
+- Outcome: Lookup alone 0.419 (median guess 0.737, trained head 0.355). B11 + 25% lookup 0.2847 vs B11 0.2778, worse in 2 of 3 seeds; 10% is about equal. The lookup finds the right kind of food but copies other plates' amounts.
+- Lesson and next action: Recognizing the meal is not the bottleneck; judging the amount is. Keep B11 without the lookup.
+- Evidence: [experiments/019-similar-dish-lookup](../experiments/019-similar-dish-lookup/README.md), `B_nutrition_estimation/lookup_similar_dishes.py`.
+
+### 2026-12-02 - Where B11's error sits, and depth
+
+- Contributor: xychen5165
+- Attempt: Analyzed B11's development errors by plate, then tested 16 height and volume numbers from Nutrition5k's overhead depth images added to frozen ViT-B/32 features.
+- Outcome: 53–66% of B11's error is shared by all photos of a plate; big plates are underestimated (slope 0.83) and calorie-dense foods most of all. Depth numbers lowered the frozen-feature error from 0.355 to 0.347 (all 3 seeds, clear in 1), mostly in mass, but did not fix big plates.
+- Lesson and next action: The remaining error is the total amount and richness of full plates. Depth carries some of that information but needs food-region measurements to matter; phone photos have no depth, so it is a research result. Keep B11 for the app.
+- Evidence: [018 analysis](../experiments/018-sequential-differences/README.md#why-the-pairs-could-not-help-b11s-error-is-shared-by-the-plate), [experiments/020-depth-volume](../experiments/020-depth-volume/README.md).

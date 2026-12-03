@@ -1,0 +1,72 @@
+Development: 538 photos, 182 plates; 484 photos on plates with 2+ photos
+
+1. Share of the error variance shared by the whole plate (plates with 2+ photos)
+   mass_g          shared  52.6%   same sign as plate average 79%
+   energy_kcal     shared  59.8%   same sign as plate average 79%
+   protein_g       shared  66.1%   same sign as plate average 77%
+   carbohydrate_g  shared  59.0%   same sign as plate average 76%
+   fat_g           shared  56.0%   same sign as plate average 80%
+   Error correlation between a photo and the next photo of the same plate: mass_g 0.67, energy_kcal 0.69, protein_g 0.72, carbohydrate_g 0.69, fat_g 0.64
+
+2. Top 10% of plates (18) carry 37% of all photo error. Largest (signed error, % of a typical dish):
+    6 photos  base brownies                 final  857 g  mass  -66%  energy  -149%
+    7 photos  base tuna                     final  588 g  mass  -10%  energy    +3%
+    5 photos  base mixed greens             final  614 g  mass  -11%  energy   -65%
+    7 photos  base spinach (raw)            final  419 g  mass  +28%  energy    +2%
+    2 photos  base chicken                  final  485 g  mass  -49%  energy  -127%
+    5 photos  base cheese pizza             final  468 g  mass  -17%  energy    -7%
+    6 photos  base lettuce                  final  603 g  mass  -29%  energy    -6%
+    9 photos  base avocado                  final  497 g  mass  +21%  energy   -15%
+    8 photos  base squash                   final  738 g  mass  -25%  energy   +30%
+    2 photos  base almonds                  final  374 g  mass  -10%  energy  -105%
+    7 photos  base cheese pizza             final  425 g  mass  -24%  energy   -24%
+    5 photos  base carrot                   final  284 g  mass   +4%  energy   -17%
+
+3. Plate's shared mass error vs its final true mass: correlation -0.48
+   final   0-150  g:  58 plates, mean signed mass error  +3.1%, energy  -2.0%
+   final 150-300  g:  45 plates, mean signed mass error  +5.1%, energy  +6.2%
+   final 300-500  g:  65 plates, mean signed mass error  -5.4%, energy  -8.3%
+   final 500-5000 g:  14 plates, mean signed mass error -23.7%, energy -20.5%
+   Per photo: predicted-vs-true mass slope 0.83 (1.00 = no pull toward the average)
+
+4. Base food of the first photo (3+ plates): mean signed energy error, mean photo error
+   chicken                       6 plates  energy   -23%  error 0.554
+   almonds                       7 plates  energy   -38%  error 0.462
+   fish                          3 plates  energy    +3%  error 0.338
+   spinach (raw)                 7 plates  energy    +4%  error 0.336
+   mushroom                      3 plates  energy   +18%  error 0.336
+   arugula                       7 plates  energy    -2%  error 0.323
+   mixed greens                  6 plates  energy    -7%  error 0.317
+   pizza                         5 plates  energy   +18%  error 0.283
+   cucumbers                     3 plates  energy   -21%  error 0.282
+   pork                          3 plates  energy    -4%  error 0.261
+   scrambled eggs                8 plates  energy   -15%  error 0.249
+   cheese pizza                  8 plates  energy    -6%  error 0.225
+   sausage                       4 plates  energy    +5%  error 0.215
+   broccoli                      7 plates  energy    +8%  error 0.191
+   green beans                   3 plates  energy    +1%  error 0.190
+   bacon                         4 plates  energy    -2%  error 0.186
+   berries                       4 plates  energy    +5%  error 0.185
+   kale                          3 plates  energy    +0%  error 0.156
+   sweet potato                  3 plates  energy    +1%  error 0.149
+   eggplant                      3 plates  energy   +13%  error 0.138
+   white rice                    4 plates  energy    -2%  error 0.128
+   eggs                          4 plates  energy    -2%  error 0.094
+   honeydew melons               3 plates  energy    -3%  error 0.088
+   grapes                        8 plates  energy    -0%  error 0.087
+   cantaloupe                    3 plates  energy    -3%  error 0.086
+   cauliflower                  10 plates  energy    +2%  error 0.048
+   watermelon                    3 plates  energy    -2%  error 0.029
+
+5. First photos: median 80 g, median share of the final plate 26%
+   first photo under 75 g    57 plates | error first 0.103, later 0.319 | carry-over correlation 0.08
+   first photo 75-150 g      52 plates | error first 0.181, later 0.283 | carry-over correlation 0.17
+   first photo 150-300 g     17 plates | error first 0.241, later 0.360 | carry-over correlation 0.76
+   first photo 1 item        66 plates | error first 0.126, later 0.313 | carry-over correlation 0.14
+   first photo 2-3 items     21 plates | error first 0.131, later 0.212 | carry-over correlation 0.60
+   first photo 4+ items      41 plates | error first 0.244, later 0.385 | carry-over correlation 0.49
+   first photo under 150 g  109 plates | error first 0.140, later 0.301 | carry-over correlation 0.10
+   first photo 150 g+        19 plates | error first 0.305, later 0.422 | carry-over correlation 0.82
+   all                      128 plates | error first 0.164, later 0.319 | carry-over correlation 0.30
+
+6. 344 development pairs with at least 5 g added: added median 78 g; error of the predicted addition median 24 g (30% of the addition); error of the 'after' total median 33 g (plate median 266 g); more food predicted in 97%

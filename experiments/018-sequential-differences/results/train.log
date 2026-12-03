@@ -1,0 +1,132 @@
+Pair/script/metadata fingerprints passed. Protected earlier files: 794
++ /home/yuyf/cs539/b6-env/bin/python -u -B B_nutrition_estimation/train_b14_sequence_pairs.py --self-test --metadata /home/yuyf/cs539/b13-composition-20261130/incoming/dish_metadata_cafe1.csv --pairs /home/yuyf/cs539/b14-sequence-pairs-20261201/handoff/data/splits/train_sequence_pairs.csv
++ tee /home/yuyf/cs539/b14-sequence-pairs-20261201/run/self-test.log
+{
+  "self_test": "passed",
+  "train_dishes": 2135,
+  "pairs": 2312,
+  "pairs_file_sha256": "1bffefc4154216adababcecbfffd252834dd020af1681f3c19c420830aa408b8",
+  "pairs_with_food_added": 2312,
+  "chains": 503,
+  "n_ingredients": 191,
+  "plate_balanced_draws_per_plate_min_max": [
+    1,
+    19
+  ],
+  "change_loss_first_last": [
+    0.9832,
+    0.3204
+  ],
+  "added_loss_first_last": [
+    5.2744,
+    1.0968
+  ]
+}
++ set +x
+All handoff self-test expectations verified
++ /home/yuyf/cs539/b6-env/bin/python -u -B B_nutrition_estimation/train_b14_sequence_pairs.py --image-root /home/yuyf/cs539/b6-inputs --artifact-root /home/yuyf/cs539/b11-clip-vitb16-20261129/features --clip-cache /home/yuyf/cs539/b11-clip-vitb16-20261129/clip-cache --reference-clip-cache /home/yuyf/cs539/b6-clip-cache --metadata /home/yuyf/cs539/b13-composition-20261130/incoming/dish_metadata_cafe1.csv --pairs /home/yuyf/cs539/b14-sequence-pairs-20261201/handoff/data/splits/train_sequence_pairs.csv --batch-size 8 --accumulation-steps 4 --head-lr 0.001 --clip-lr 0.00001 --weight-decay 0.001 --workers 2 --difference-weight 0.3 --added-weight 0.1 --output-root /home/yuyf/cs539/b14-sequence-pairs-20261201/run/smoke --epochs 1 --warmup-epochs 0 --seeds 0
+/home/yuyf/heart-vit-env/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+B14 seed 0 epoch 1/1: 0.3599
++ set +x
+Smoke validation passed; feature arrays match B11; full training starting
++ /home/yuyf/cs539/b6-env/bin/python -u -B /home/yuyf/cs539/b14-sequence-pairs-20261201/run_with_timestamps.py /home/yuyf/cs539/b6-env/bin/python -u -B B_nutrition_estimation/train_b14_sequence_pairs.py --image-root /home/yuyf/cs539/b6-inputs --artifact-root /home/yuyf/cs539/b11-clip-vitb16-20261129/features --clip-cache /home/yuyf/cs539/b11-clip-vitb16-20261129/clip-cache --reference-clip-cache /home/yuyf/cs539/b6-clip-cache --metadata /home/yuyf/cs539/b13-composition-20261130/incoming/dish_metadata_cafe1.csv --pairs /home/yuyf/cs539/b14-sequence-pairs-20261201/handoff/data/splits/train_sequence_pairs.csv --batch-size 8 --accumulation-steps 4 --head-lr 0.001 --clip-lr 0.00001 --weight-decay 0.001 --workers 2 --difference-weight 0.3 --added-weight 0.1 --output-root /home/yuyf/cs539/b14-sequence-pairs-20261201/run/results --epochs 30 --warmup-epochs 3 --seeds 0 1 2
+/home/yuyf/heart-vit-env/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+B14 seed 0 epoch 1/30: 0.3466
+B14 seed 0 epoch 2/30: 0.3313
+B14 seed 0 epoch 3/30: 0.3194
+B14 seed 0 epoch 4/30: 0.3309
+B14 seed 0 epoch 5/30: 0.3025
+B14 seed 0 epoch 6/30: 0.3124
+B14 seed 0 epoch 7/30: 0.2942
+B14 seed 0 epoch 8/30: 0.2975
+B14 seed 0 epoch 9/30: 0.3026
+B14 seed 0 epoch 10/30: 0.3032
+B14 seed 0 epoch 11/30: 0.3050
+B14 seed 0 epoch 12/30: 0.3020
+B14 seed 0 epoch 13/30: 0.3000
+B14 seed 0 epoch 14/30: 0.2991
+B14 seed 0 epoch 15/30: 0.2990
+B14 seed 0 epoch 16/30: 0.2971
+B14 seed 0 epoch 17/30: 0.2953
+B14 seed 0 epoch 18/30: 0.3017
+B14 seed 0 epoch 19/30: 0.2961
+B14 seed 0 epoch 20/30: 0.3000
+B14 seed 0 epoch 21/30: 0.2901
+B14 seed 0 epoch 22/30: 0.3088
+B14 seed 0 epoch 23/30: 0.3032
+B14 seed 0 epoch 24/30: 0.2939
+B14 seed 0 epoch 25/30: 0.3259
+B14 seed 0 epoch 26/30: 0.2918
+B14 seed 0 epoch 27/30: 0.2929
+B14 seed 0 epoch 28/30: 0.3004
+B14 seed 0 epoch 29/30: 0.2894
+B14 seed 0 epoch 30/30: 0.2923
+B14 seed 1 epoch 1/30: 0.3592
+B14 seed 1 epoch 2/30: 0.3229
+B14 seed 1 epoch 3/30: 0.3178
+B14 seed 1 epoch 4/30: 0.3148
+B14 seed 1 epoch 5/30: 0.3156
+B14 seed 1 epoch 6/30: 0.3021
+B14 seed 1 epoch 7/30: 0.3093
+B14 seed 1 epoch 8/30: 0.3022
+B14 seed 1 epoch 9/30: 0.3035
+B14 seed 1 epoch 10/30: 0.3042
+B14 seed 1 epoch 11/30: 0.2973
+B14 seed 1 epoch 12/30: 0.3072
+B14 seed 1 epoch 13/30: 0.3148
+B14 seed 1 epoch 14/30: 0.3052
+B14 seed 1 epoch 15/30: 0.3049
+B14 seed 1 epoch 16/30: 0.3052
+B14 seed 1 epoch 17/30: 0.2977
+B14 seed 1 epoch 18/30: 0.2984
+B14 seed 1 epoch 19/30: 0.2907
+B14 seed 1 epoch 20/30: 0.3021
+B14 seed 1 epoch 21/30: 0.2973
+B14 seed 1 epoch 22/30: 0.3042
+B14 seed 1 epoch 23/30: 0.2993
+B14 seed 1 epoch 24/30: 0.2929
+B14 seed 1 epoch 25/30: 0.2990
+B14 seed 1 epoch 26/30: 0.2975
+B14 seed 1 epoch 27/30: 0.2939
+B14 seed 1 epoch 28/30: 0.2969
+B14 seed 1 epoch 29/30: 0.2967
+B14 seed 1 epoch 30/30: 0.2974
+B14 seed 2 epoch 1/30: 0.3571
+B14 seed 2 epoch 2/30: 0.3334
+B14 seed 2 epoch 3/30: 0.3269
+B14 seed 2 epoch 4/30: 0.3166
+B14 seed 2 epoch 5/30: 0.3058
+B14 seed 2 epoch 6/30: 0.3422
+B14 seed 2 epoch 7/30: 0.3080
+B14 seed 2 epoch 8/30: 0.3077
+B14 seed 2 epoch 9/30: 0.3073
+B14 seed 2 epoch 10/30: 0.3013
+B14 seed 2 epoch 11/30: 0.3061
+B14 seed 2 epoch 12/30: 0.3026
+B14 seed 2 epoch 13/30: 0.2963
+B14 seed 2 epoch 14/30: 0.3044
+B14 seed 2 epoch 15/30: 0.3071
+B14 seed 2 epoch 16/30: 0.3099
+B14 seed 2 epoch 17/30: 0.2914
+B14 seed 2 epoch 18/30: 0.2956
+B14 seed 2 epoch 19/30: 0.2953
+B14 seed 2 epoch 20/30: 0.3046
+B14 seed 2 epoch 21/30: 0.3034
+B14 seed 2 epoch 22/30: 0.2985
+B14 seed 2 epoch 23/30: 0.3040
+B14 seed 2 epoch 24/30: 0.3011
+B14 seed 2 epoch 25/30: 0.2921
+B14 seed 2 epoch 26/30: 0.2926
+B14 seed 2 epoch 27/30: 0.2930
+B14 seed 2 epoch 28/30: 0.2941
+B14 seed 2 epoch 29/30: 0.2964
+B14 seed 2 epoch 30/30: 0.2940
++ set +x
+{
+  "normalized_nutrient_mae_mean": 0.29050000000000004,
+  "normalized_nutrient_mae_std": 0.001014889156509225,
+  "after_predicted_lighter_pct_mean": 6.2,
+  "seconds": 2936.790808951948
+}
