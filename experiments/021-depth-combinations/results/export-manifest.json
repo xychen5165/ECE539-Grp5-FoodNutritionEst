@@ -1,0 +1,246 @@
+{
+  "B15/metrics.json": {
+    "bytes": 6015,
+    "sha256": "ac0ec5b8fe0f87087e8db547e8c89da6628722c21e1716ec239a5123251ef55c"
+  },
+  "B15/training_log.csv": {
+    "bytes": 5165,
+    "sha256": "82e873c25a4425ea4a193a76210e5f1ec1008d2184d898fc54456f6fa95ef78e"
+  },
+  "B15/dev_predictions_seed0.csv": {
+    "bytes": 51633,
+    "sha256": "f7ab5de3d25b51c8baab9c2df69ebca39c9c1f8d2de863be36a93e51add1f763"
+  },
+  "B15/dev_predictions_seed1.csv": {
+    "bytes": 51664,
+    "sha256": "b3f65710e21030312b3d844a6023c3241e1e9cceee437ae626477db45f003b80"
+  },
+  "B15/dev_predictions_seed2.csv": {
+    "bytes": 51675,
+    "sha256": "e758da722a52ca35014f5960c7ea9c63a670f07521f96327172651d42c782b7b"
+  },
+  "B15/features_seed0.npz": {
+    "bytes": 570036,
+    "sha256": "2a9fb7ce9ff2e7f1daea92e37198d779948412f256905031356d12a5c769f1c0"
+  },
+  "B15/features_seed1.npz": {
+    "bytes": 560301,
+    "sha256": "ac914290064b37f43b58952004bd89ef1fdb3e6198f8ed9ac29c07e81a55ca3b"
+  },
+  "B15/features_seed2.npz": {
+    "bytes": 564619,
+    "sha256": "cd1f728d528e0dd8da44295d534588dc7dbd4cba0a1582e727e50d22b6f789f6"
+  },
+  "B16/metrics.json": {
+    "bytes": 6026,
+    "sha256": "d67053fc34389f9f39abc04f0d5b54b9d7403c41ee61b4d9d5c1c7da9bf870b8"
+  },
+  "B16/training_log.csv": {
+    "bytes": 5603,
+    "sha256": "cd2ce2133f9bf21d9f72d0da318b33c1ec6f2328f5d5308d438eef733aba6fc3"
+  },
+  "B16/dev_predictions_seed0.csv": {
+    "bytes": 51555,
+    "sha256": "b7258e93ddf1c3d24ad32578308f40789829020836c7f1c8945af064d717f2f0"
+  },
+  "B16/dev_predictions_seed1.csv": {
+    "bytes": 51622,
+    "sha256": "d14cd5d13973a839f5d0eecff2822e540caabebc43f2952f423aaacf43ef1ce5"
+  },
+  "B16/dev_predictions_seed2.csv": {
+    "bytes": 51598,
+    "sha256": "158beb082620dcde725b5e34ccad7ff605c719201116bafe8fa3f44daf47e55c"
+  },
+  "B16/features_seed0.npz": {
+    "bytes": 1534884,
+    "sha256": "100c66b1f515559f591edc4f73ae1c62a42ac5e8dcbddc90350c332dbda4e3d5"
+  },
+  "B16/features_seed1.npz": {
+    "bytes": 1521903,
+    "sha256": "ff296e584b351d662cb282744fb8382b2ebde1610ba3d5d246120d01c94ca5ab"
+  },
+  "B16/features_seed2.npz": {
+    "bytes": 1512453,
+    "sha256": "47549d7222314dcfa2dc59ad6c493d15bd7c7f6c615371c5b429b7f70d109f31"
+  },
+  "B17/metrics.json": {
+    "bytes": 6014,
+    "sha256": "45c949d7f30828c875851e66c93ff46bc7ac5bd27c2fc95b25449c02e73b554d"
+  },
+  "B17/training_log.csv": {
+    "bytes": 5607,
+    "sha256": "deb6fc4086104c0a0c35845bf95dd17efc82cbd3fe6eea209f14c02785db563a"
+  },
+  "B17/dev_predictions_seed0.csv": {
+    "bytes": 51622,
+    "sha256": "59911e67850c895e52620f82966d44662d6a8402674017ce075b3059190a16da"
+  },
+  "B17/dev_predictions_seed1.csv": {
+    "bytes": 51541,
+    "sha256": "a8b4ca40854571e744144b93350839f84a4b5b967331c5b9b3da6750154d8672"
+  },
+  "B17/dev_predictions_seed2.csv": {
+    "bytes": 51665,
+    "sha256": "81c080a9c25d5ac1e5deb39c2d05206c68f5196ec3ccc75221e67e75ba715f6b"
+  },
+  "B17/features_seed0.npz": {
+    "bytes": 573979,
+    "sha256": "5c467424fb2b6c76401326c2e4ebfee863c7d4a85e80544413ac4e09fd653067"
+  },
+  "B17/features_seed1.npz": {
+    "bytes": 569972,
+    "sha256": "d2190dc10247879b698b0232a89096018cf57e7b0808b9766925c5b99d1329ef"
+  },
+  "B17/features_seed2.npz": {
+    "bytes": 551210,
+    "sha256": "e18f65848d72fe99e5332d11fd82899ba9689702da69bf4e914a97f39970c9d6"
+  },
+  "exports/b11_features_seed0.npz": {
+    "bytes": 450390,
+    "sha256": "264209c3341e9d8f504eef40d2031171688820c93eac961077c6db6bff948be9"
+  },
+  "exports/b11_features_seed1.npz": {
+    "bytes": 437981,
+    "sha256": "27dc8fbf767a23bbeba6c949e6c2b4f50a64534478e43f1c5bade91092f05033"
+  },
+  "exports/b11_features_seed2.npz": {
+    "bytes": 449345,
+    "sha256": "09646765e3833a9a539b43fbe19c540547153021ebaa8df08135719a42f2ffd7"
+  },
+  "exports/export_check_b11.json": {
+    "bytes": 879,
+    "sha256": "4abe045918125d2396be2fac502808131323b2766ee8584216a7972020e48f20"
+  },
+  "exports/b13_features_seed0.npz": {
+    "bytes": 1382427,
+    "sha256": "71c13b0496e27310d069a8965ca84772cd272d97abefbd73581300fdfe5616ff"
+  },
+  "exports/b13_features_seed1.npz": {
+    "bytes": 1364332,
+    "sha256": "002ce57327d96b896ebd136ee9737463a5e297a3bbb3d32ba39b6cd913e641a4"
+  },
+  "exports/b13_features_seed2.npz": {
+    "bytes": 1354859,
+    "sha256": "08410f8fbce6a9c6c699ebea45a7d5a21c395ed33bdd679f74837583a97da2fe"
+  },
+  "exports/export_check_b13.json": {
+    "bytes": 879,
+    "sha256": "ceebbfd8a76496b28ea644761a9522b064dd29d85103c7960b2cab5823f0090a"
+  },
+  "exports/crop_boxes.csv": {
+    "bytes": 84775,
+    "sha256": "267dcece85193faecf09dfc503064861b9c29e369903e3dd20b4ee66f6aa2f8d"
+  },
+  "status.json": {
+    "bytes": 13263,
+    "sha256": "33f461eac03c67b23709d1fc2593edcc22f1da4289927144a878bfe7f8e59271"
+  },
+  "environment.json": {
+    "bytes": 516,
+    "sha256": "de6d1b8b46f965715844dd85af964e3c0f0230a41798c6262f5c07e1b56cf8fd"
+  },
+  "food_location.json": {
+    "bytes": 1356,
+    "sha256": "5176140a6ec83a6fefa886cbcff4b14c4be90af066880ffcd68334d8414053d3"
+  },
+  "protected-before.json": {
+    "bytes": 9368,
+    "sha256": "edc8aafd65590e6b5ffff9b963f2d3a2f7815c688c2b88df0244b3b9af4cf23f"
+  },
+  "protected-after.json": {
+    "bytes": 9368,
+    "sha256": "edc8aafd65590e6b5ffff9b963f2d3a2f7815c688c2b88df0244b3b9af4cf23f"
+  },
+  "protected-check.json": {
+    "bytes": 170,
+    "sha256": "5878a37cc22547ef3f987097a3b8076e0e5ac125307712ddba007440bea4953d"
+  },
+  "started_utc.txt": {
+    "bytes": 33,
+    "sha256": "2ffe906ece19a2c4f7d6998d8065cfe9890117e33a028093531b165431da5c2e"
+  },
+  "run_021.py": {
+    "bytes": 8146,
+    "sha256": "51b2de7252e2f06aed6efdcd625fc3decc2561b51c8f215537d88412f1580206"
+  },
+  "driver.log": {
+    "bytes": 24981,
+    "sha256": "3dcc8b82524d653d5a821ff4bf21b200b19551d53f0eae1c5b8ad1b3429b70c7"
+  },
+  "source-manifest.json": {
+    "bytes": 657,
+    "sha256": "efe3818619315435ddd6121277341b62c68291ba3ce257b0ddc1a4a8474bb614"
+  },
+  "export_B11.log": {
+    "bytes": 524,
+    "sha256": "2aaedd1ffd10f2aaf09fccc0198ec36ea18aac28118d337e02e735218964ac6b"
+  },
+  "export_B13.log": {
+    "bytes": 524,
+    "sha256": "90acbee5af8538a976de40bff835c3ae7aaffbb4896e4a2cbd82281d3ba8389d"
+  },
+  "self-test.log": {
+    "bytes": 410,
+    "sha256": "834c3ff72f11faab72faace77ef519382483f3e9083a378fe4535571150a82f1"
+  },
+  "smoke_B15.log": {
+    "bytes": 317,
+    "sha256": "ea02a7a7feb4b38519d002e4143063db1b7a00e18c38763d5198cf4977076e31"
+  },
+  "smoke_B15_epochs.jsonl": {
+    "bytes": 107,
+    "sha256": "c99cf3f788e77bff51ad3d96d0a0dbeadd97ccba068f04d29f05421937d51548"
+  },
+  "smoke_B16.log": {
+    "bytes": 317,
+    "sha256": "e38bee0982ac0d7ace0c860cc269052f456dbaf4561520282fb9b742386a6070"
+  },
+  "smoke_B16_epochs.jsonl": {
+    "bytes": 107,
+    "sha256": "e0d99a602d53354c48136c37b6ab1078f13d297f9f5c9faceffdf77dddf0a10a"
+  },
+  "smoke_B17.log": {
+    "bytes": 317,
+    "sha256": "26207e11f2c227e03e6da3eb246f256e2d74b04d9bf75feede99df85ac0d765e"
+  },
+  "smoke_B17_epochs.jsonl": {
+    "bytes": 107,
+    "sha256": "d5c1dd6643159e45e5d5ef2a43600997a997dc1745a1465fc86821467c67c8a4"
+  },
+  "train_B15.log": {
+    "bytes": 3051,
+    "sha256": "398e7183e050b0fc5af06b0cc9948b44a08f6bf218592ca8663eef4d5c6b2cc3"
+  },
+  "full_B15_epochs.jsonl": {
+    "bytes": 9783,
+    "sha256": "4b4fe77c64f0f2ab564cedd7aa54f69bf072223305fc3056613745778d719e5b"
+  },
+  "train_B16.log": {
+    "bytes": 3051,
+    "sha256": "12b0cc01c960fb468f287a2bb105ef1baa65a1f6dbdeda86f5fc5b605f70e9d5"
+  },
+  "full_B16_epochs.jsonl": {
+    "bytes": 9783,
+    "sha256": "d690c67b3e4bb1f2b2229332dc2987db1483dbfb5816c2844b8b8a62411153a5"
+  },
+  "train_B17.log": {
+    "bytes": 3051,
+    "sha256": "f78495095965539090f31ba3a289dcd2dc60fac24afa9246abe0b38a735084c1"
+  },
+  "full_B17_epochs.jsonl": {
+    "bytes": 9783,
+    "sha256": "96f8fc0f85625baecbe88eec12685d5bfcb1edf41bf126720c9ccca93a0ab0b9"
+  },
+  "smoke_metrics_B15.json": {
+    "bytes": 3979,
+    "sha256": "00c41c9d81da69ed0d1a9d4baca6990d123b4845416955ef87e2d35584416ac5"
+  },
+  "smoke_metrics_B16.json": {
+    "bytes": 3993,
+    "sha256": "ba8bd5ef7aed76f6927bd0f61a93ed7709b5eff16b601e8eb2f87dfc139514bd"
+  },
+  "smoke_metrics_B17.json": {
+    "bytes": 3993,
+    "sha256": "b157c9f6d937ca5b9d45f2534df234294bb13d133f1d3ffe0f4ec1f13e0c4595"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "0": {
+    "checkpoint": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/results/B11/checkpoints/seed0.pt",
+    "checkpoint_sha256": "6146065b65ebcc68de35c036fef92d0669ba7f7b283cac3641300d8f28ed61d4",
+    "best_epoch": 21,
+    "largest_dev_prediction_difference": 0.0005126953125227374
+  },
+  "1": {
+    "checkpoint": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/results/B11/checkpoints/seed1.pt",
+    "checkpoint_sha256": "45e28a9aa0814d95cd32db8abef2f86ec12a193858a8e5913cd1c66633f9cc09",
+    "best_epoch": 26,
+    "largest_dev_prediction_difference": 0.0005302734374481588
+  },
+  "2": {
+    "checkpoint": "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/results/B11/checkpoints/seed2.pt",
+    "checkpoint_sha256": "af48aa0714ad3df7af2e08fdb082e6bfbbbaab9cdbb8fc8647b6fd276d2d5d7c",
+    "best_epoch": 29,
+    "largest_dev_prediction_difference": 0.0005112304687600044
+  }
+}

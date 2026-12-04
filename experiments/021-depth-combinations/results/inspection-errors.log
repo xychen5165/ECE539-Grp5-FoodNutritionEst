@@ -1,0 +1,14 @@
+Auxiliary read-only status inspection failed after the self-test while smoke_B15 was running.
+Command: /home/yuyf/cs539/b6-env/bin/python -B - (inline inspection)
+Failing expression: [(k, v['status']) for k, v in s['steps'].items()]
+Error: KeyError: 'status'
+The currently running step has no final status key until it ends. The inspection exited without modifying data. No prescribed model command, source file, setting or package was changed or retried; the independent runner continued. Further progress is read from console logs.
+Client SSH inspection connection exited 255: "Timeout, server 117.74.66.56 not responding."
+A new SSH connection was opened for read-only monitoring. The original cs539-021-depth tmux pane was alive (dead=0); the existing log had advanced to B15 seed 2 epoch 28/30. No model process was restarted, no checkpoint was overwritten and no training retry was initiated.
+2026-12-03T05:48:11Z
+Second client SSH monitoring connection exited 255: "client_loop: send disconnect: Broken pipe".
+A new read-only monitoring connection confirmed the original cs539-021-depth tmux pane remained alive (dead=0), with the existing log at B17 seed 2 epoch 13/30. No training process was restarted and no training retry was made.
+2026-12-03T06:57:46Z
+Third monitoring incident: an automatic permission-review deadline expired for a read-only tail query; it explicitly allowed one retry. That one retry returned SSH exit 255: "client_loop: send disconnect: Broken pipe".
+A new SSH connection confirmed the original cs539-021-depth tmux task had finished (dead=1 exit=0). No training process was restarted and no training retry was made. The permission-review timeout was an inspection transport issue, not a failed model run or a safety rejection.
+2026-12-03T07:58:02Z

@@ -1,0 +1,29 @@
+{
+  "mode": "crop_boxes",
+  "archive": null,
+  "canonical_count": 2673,
+  "saved_mask_png_paths": 517,
+  "unique_dishes_with_any_saved_mask": 103,
+  "unique_dishes_matching_actual_crop_mask_sha256": 45,
+  "complete_food_only_mask_set_available": false,
+  "crop_boxes_path": "/home/yuyf/cs539/b15-depth-20261202/exports/crop_boxes.csv",
+  "crop_boxes_sha256": "267dcece85193faecf09dfc503064861b9c29e369903e3dd20b4ee66f6aa2f8d",
+  "source": "/home/yuyf/cs539/b6-inputs/crop_metadata.json",
+  "source_sha256": "460f2960dbfc248790860098c29977bde7bcf1d64e9cc486e4d962844bb0aab1",
+  "box_definition": "predicted-mask bbox plus 10% bbox-width/height context, clamped",
+  "new_segmentation_run": false,
+  "partial_matching_mask_examples": [
+    {
+      "dish_id": "dish_1557861697",
+      "path": "/home/yuyf/cs539/sam_prompt_free_20261120/A_food_segmentation/debug_validation/outputs/prompt_free_sam_v1/finetuned/dish_1557861697/mask.png"
+    },
+    {
+      "dish_id": "dish_1557863012",
+      "path": "/home/yuyf/cs539/sam_prompt_free_20261120/A_food_segmentation/debug_validation/outputs/prompt_free_sam_v1/finetuned/dish_1557863012/mask.png"
+    },
+    {
+      "dish_id": "dish_1558030971",
+      "path": "/home/yuyf/cs539/sam_prompt_free_20261120/A_food_segmentation/debug_validation/outputs/prompt_free_sam_v1/finetuned/dish_1558030971/mask.png"
+    }
+  ]
+}

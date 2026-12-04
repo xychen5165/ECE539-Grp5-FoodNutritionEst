@@ -1,0 +1,28 @@
+{
+  "self_test": "passed",
+  "depth_numbers": 16,
+  "depth_sha256_ok": true,
+  "pairs": 2312,
+  "n_ingredients": 191,
+  "B15": {
+    "loss_first_last": [
+      0.4982,
+      0.1052
+    ],
+    "fused_size": 160
+  },
+  "B16": {
+    "loss_first_last": [
+      1.2532,
+      0.2328
+    ],
+    "fused_size": 160
+  },
+  "B17": {
+    "loss_first_last": [
+      1.2919,
+      0.3189
+    ],
+    "fused_size": 160
+  }
+}
