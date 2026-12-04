@@ -1,0 +1,34 @@
+{
+  "first_transfer": {
+    "status": "failed",
+    "exit_code": 255,
+    "error": "client_loop: send disconnect: Broken pipe; scp: Connection closed",
+    "partial_bytes": 1566720,
+    "expected_bytes": 13639055
+  },
+  "premature_integrity_check": {
+    "status": "failed_before_transfer_completed",
+    "repository_results_directory_created": false,
+    "message": "Extraction stopped at archive SHA assertion while first scp process was still running."
+  },
+  "retry": "One fresh scp transfer with SSH keepalive options; no model/data/settings changes.",
+  "recorded_utc": "2026-12-03T12:49:15.312613+00:00",
+  "second_transfer": {
+    "status": "failed",
+    "exit_code": 255,
+    "error": "client_loop: send disconnect: Broken pipe; scp: Connection closed",
+    "partial_bytes": 783360,
+    "expected_bytes": 13639055,
+    "keepalive_options": "ServerAliveInterval=15, ServerAliveCountMax=3"
+  },
+  "handoff_status": "Complete archive verified; requested comparisons and documentation assembled for branch publication after explicit user resumption. Git records the final publication status.",
+  "resumption": {
+    "status": "completed",
+    "method": "existing rsync 2.6.9, --partial --inplace --checksum over SSH with keepalives",
+    "archive_bytes": 13639055,
+    "archive_sha256": "396e2beaf2f443809e09fa9b7029fefeb288233cd51afa117a8ace3abe0d40cc",
+    "verified_utc": "2026-12-04T22:44:01.301567+00:00",
+    "model_runs_repeated": false,
+    "packages_installed": false
+  }
+}

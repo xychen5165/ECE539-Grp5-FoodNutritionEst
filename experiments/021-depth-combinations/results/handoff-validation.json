@@ -1,0 +1,121 @@
+{
+  "status": "passed",
+  "all_prescribed_model_steps_completed": true,
+  "old_B11_B13_run_files_unchanged": 65,
+  "completed_variants": [
+    "B15",
+    "B16",
+    "B17"
+  ],
+  "fixed_input_hashes_and_training_settings_verified": true,
+  "ninety_epochs_each_verified": true,
+  "npz_files": [
+    {
+      "path": "B15/features_seed0.npz",
+      "bytes": 570036,
+      "sha256": "2a9fb7ce9ff2e7f1daea92e37198d779948412f256905031356d12a5c769f1c0",
+      "rows": 2673,
+      "fused_dimensions": 160
+    },
+    {
+      "path": "B15/features_seed1.npz",
+      "bytes": 560301,
+      "sha256": "ac914290064b37f43b58952004bd89ef1fdb3e6198f8ed9ac29c07e81a55ca3b",
+      "rows": 2673,
+      "fused_dimensions": 160
+    },
+    {
+      "path": "B15/features_seed2.npz",
+      "bytes": 564619,
+      "sha256": "cd1f728d528e0dd8da44295d534588dc7dbd4cba0a1582e727e50d22b6f789f6",
+      "rows": 2673,
+      "fused_dimensions": 160
+    },
+    {
+      "path": "B16/features_seed0.npz",
+      "bytes": 1534884,
+      "sha256": "100c66b1f515559f591edc4f73ae1c62a42ac5e8dcbddc90350c332dbda4e3d5",
+      "rows": 2673,
+      "fused_dimensions": 160
+    },
+    {
+      "path": "B16/features_seed1.npz",
+      "bytes": 1521903,
+      "sha256": "ff296e584b351d662cb282744fb8382b2ebde1610ba3d5d246120d01c94ca5ab",
+      "rows": 2673,
+      "fused_dimensions": 160
+    },
+    {
+      "path": "B16/features_seed2.npz",
+      "bytes": 1512453,
+      "sha256": "47549d7222314dcfa2dc59ad6c493d15bd7c7f6c615371c5b429b7f70d109f31",
+      "rows": 2673,
+      "fused_dimensions": 160
+    },
+    {
+      "path": "B17/features_seed0.npz",
+      "bytes": 573979,
+      "sha256": "5c467424fb2b6c76401326c2e4ebfee863c7d4a85e80544413ac4e09fd653067",
+      "rows": 2673,
+      "fused_dimensions": 160
+    },
+    {
+      "path": "B17/features_seed1.npz",
+      "bytes": 569972,
+      "sha256": "d2190dc10247879b698b0232a89096018cf57e7b0808b9766925c5b99d1329ef",
+      "rows": 2673,
+      "fused_dimensions": 160
+    },
+    {
+      "path": "B17/features_seed2.npz",
+      "bytes": 551210,
+      "sha256": "e18f65848d72fe99e5332d11fd82899ba9689702da69bf4e914a97f39970c9d6",
+      "rows": 2673,
+      "fused_dimensions": 160
+    },
+    {
+      "path": "exports/b11_features_seed0.npz",
+      "bytes": 450390,
+      "sha256": "264209c3341e9d8f504eef40d2031171688820c93eac961077c6db6bff948be9",
+      "rows": 2673,
+      "fused_dimensions": 128
+    },
+    {
+      "path": "exports/b11_features_seed1.npz",
+      "bytes": 437981,
+      "sha256": "27dc8fbf767a23bbeba6c949e6c2b4f50a64534478e43f1c5bade91092f05033",
+      "rows": 2673,
+      "fused_dimensions": 128
+    },
+    {
+      "path": "exports/b11_features_seed2.npz",
+      "bytes": 449345,
+      "sha256": "09646765e3833a9a539b43fbe19c540547153021ebaa8df08135719a42f2ffd7",
+      "rows": 2673,
+      "fused_dimensions": 128
+    },
+    {
+      "path": "exports/b13_features_seed0.npz",
+      "bytes": 1382427,
+      "sha256": "71c13b0496e27310d069a8965ca84772cd272d97abefbd73581300fdfe5616ff",
+      "rows": 2673,
+      "fused_dimensions": 128
+    },
+    {
+      "path": "exports/b13_features_seed1.npz",
+      "bytes": 1364332,
+      "sha256": "002ce57327d96b896ebd136ee9737463a5e297a3bbb3d32ba39b6cd913e641a4",
+      "rows": 2673,
+      "fused_dimensions": 128
+    },
+    {
+      "path": "exports/b13_features_seed2.npz",
+      "bytes": 1354859,
+      "sha256": "08410f8fbce6a9c6c699ebea45a7d5a21c395ed33bdd679f74837583a97da2fe",
+      "rows": 2673,
+      "fused_dimensions": 128
+    }
+  ],
+  "test_split_read": false,
+  "new_training_during_handoff": false
+}
