@@ -1,0 +1,80 @@
+name: B11 live A to D integration
+
+on:
+  push:
+    branches: [b11-mock-integration]
+    paths:
+      - .github/workflows/b11-live-integration.yml
+      - final/run_abcd.py
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  infer:
+    if: github.ref == 'refs/heads/b11-mock-integration'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Retrieve and verify private B11 checkpoint
+        env:
+          B11_CHECKPOINT_URL: ${{ secrets.B11_CHECKPOINT_URL }}
+        run: |
+          if [[ -z "$B11_CHECKPOINT_URL" ]]; then
+            echo '::error::Configure B11_CHECKPOINT_URL with an authorized HTTPS download URL for the original B11 seed0.pt.'
+            exit 1
+          fi
+          mkdir -p "$RUNNER_TEMP/b11"
+          cd "$RUNNER_TEMP/b11"
+          if ! curl --fail --silent --location --proto '=https' --proto-redir '=https' --max-time 180 --output seed0.pt -- "$B11_CHECKPOINT_URL"; then
+            echo '::error::Could not download the private B11 checkpoint.'
+            exit 1
+          fi
+          echo '6146065b65ebcc68de35c036fef92d0669ba7f7b283cac3641300d8f28ed61d4  seed0.pt' | sha256sum --check
+      - name: Install CPU inference dependencies
+        run: |
+          python3 -m venv "$RUNNER_TEMP/b11/venv"
+          python="$RUNNER_TEMP/b11/venv/bin/python"
+          "$python" -m pip install --index-url https://download.pytorch.org/whl/cpu 'torch==2.8.0' 'torchvision==0.23.0'
+          "$python" -m pip install -r A_food_segmentation/requirements.txt 'open_clip_torch==2.24.0'
+      - name: Download and verify public sample and base weights
+        run: |
+          cd "$RUNNER_TEMP/b11"
+          curl --fail --silent --show-error --location --retry 2 --output rgb.png 'https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1562691538/rgb.png'
+          curl --fail --silent --show-error --location --retry 2 --output sam.pth 'https://dl.fbaipublicfiles.com/segment_anything/sam_vit_b_01ec64.pth'
+          curl --fail --silent --show-error --location --retry 2 --output ViT-B-16.pt 'https://openaipublic.azureedge.net/clip/models/5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f/ViT-B-16.pt'
+          sha256sum --check <<'HASHES'
+          90bd748e0f74bdd2db1c6007c089a60dd9d2143f75d02b29a189991a8354403e  rgb.png
+          ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912  sam.pth
+          5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f  ViT-B-16.pt
+          HASHES
+      - name: Run A, B11, C and D on the original image
+        run: |
+          assets="$RUNNER_TEMP/b11"
+          "$assets/venv/bin/python" -m final.run_abcd --image "$assets/rgb.png" \
+            --sam-checkpoint "$assets/sam.pth" \
+            --decoder-checkpoint A_food_segmentation/model_weights/food_decoder_no_prompt.pt \
+            --clip-weights "$assets/ViT-B-16.pt" --b11-checkpoint "$assets/seed0.pt" \
+            --device cpu --confirmed-fraction 1 > "$assets/result.json"
+          "$assets/venv/bin/python" - "$assets/result.json" <<'PY'
+          import json
+          from pathlib import Path
+          import sys
+
+          data = json.loads(Path(sys.argv[1]).read_text())
+          assert data['A_crop_xyxy'] == [0, 135, 533, 445], data['A_crop_xyxy']
+          energy = data['B_B11_estimate']['energy_kcal']
+          total = data['C_intake_summary']['daily_totals']['energy_kcal']
+          assert abs(energy - 197.35) < 1.0, energy
+          assert abs(total - (1450 + energy)) < 0.01, total
+          plan = data['D_plan']
+          assert plan['status'] == 'ok', plan['status']
+          portions = [(x['item_id'], x['servings']) for x in plan['rankings']['joint'][0]['items']]
+          assert portions == [('rice-bowl', 0.5), ('oat-cup', 1.0)], portions
+          print(json.dumps({'crop_xyxy': data['A_crop_xyxy'], 'meal_kcal': round(energy, 2),
+                            'remaining_kcal': round(2000 - total, 2), 'portions': portions}))
+          PY
