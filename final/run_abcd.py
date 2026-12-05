@@ -5,6 +5,7 @@ The checkpoints must be supplied locally. Uses an illustrative fixed menu.
 """
 import argparse
 from datetime import date, datetime, timezone
+from importlib.util import module_from_spec, spec_from_file_location
 import json
 from pathlib import Path
 import subprocess
@@ -38,13 +39,15 @@ def run(args):
             mask = np.asarray(image) > 0
         crop, box = crop_from_mask(np.asarray(original), mask)
 
-        archived_code = ROOT / "experiments/013-b-clip-vitb16/code"
-        sys.path.insert(0, str(archived_code))
-        from B_nutrition_estimation.train_vitb16_clip import B11Model, pad_to_square, TARGETS
+        archived = ROOT / "experiments/013-b-clip-vitb16/code/B_nutrition_estimation/train_vitb16_clip.py"
+        spec = spec_from_file_location("archived_b11", archived)
+        module = module_from_spec(spec)
+        spec.loader.exec_module(module)
+        B11Model, pad_to_square, targets_order = module.B11Model, module.pad_to_square, module.TARGETS
 
         # The saved model contains the learned head and the original normalization buffers.
         checkpoint = torch.load(args.b11_checkpoint, map_location="cpu", weights_only=True)
-        if checkpoint["condition"] != "B11" or tuple(checkpoint["targets"]) != tuple(TARGETS):
+        if checkpoint["condition"] != "B11" or tuple(checkpoint["targets"]) != tuple(targets_order):
             raise ValueError("Expected the team's B11 checkpoint and target order")
         clip, _, preprocess = open_clip.create_model_and_transforms(
             "ViT-B-16", pretrained=str(args.clip_weights))
@@ -65,7 +68,7 @@ def run(args):
             output = model(*inputs, tune_clip=True).cpu()[0] * checkpoint["target_scale"]
         if not torch.isfinite(output).all():
             raise ValueError("B11 produced a non-finite estimate")
-        estimate = dict(zip(TARGETS, output.tolist()))
+        estimate = dict(zip(targets_order, output.tolist()))
 
         keys = ("energy_kcal", "protein_g", "carbohydrate_g", "fat_g")
         day = date(2026, 11, 22)
