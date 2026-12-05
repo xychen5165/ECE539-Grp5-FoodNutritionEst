@@ -1,0 +1,502 @@
+{
+  "menu_size": 65,
+  "share_of_true_ingredients_on_the_list": {
+    "menu65": 0.9981412639405205,
+    "all191": 0.9981412639405205,
+    "menu65-missing10": 0.9623778944183174,
+    "own-items": 0.9981412639405205,
+    "visible-items": 0.9981412639405205,
+    "auto-items": 0.5832094378874559,
+    "auto-user-adds-missing": 0.9981412639405205,
+    "auto-user-removes-wrong": 0.5832094378874559
+  },
+  "automatic_item_lists": {
+    "items_kept_median": 2.0,
+    "true_visible_items_found": 0.364,
+    "kept_items_that_are_true": 0.557
+  },
+  "runs": {
+    "C0-direct": {
+      "normalized_nutrient_mae_mean": 0.355,
+      "normalized_nutrient_mae_std": 0.0011,
+      "mae_mass_g_mean": 49.21,
+      "mae_energy_kcal_mean": 72.55,
+      "mae_protein_g_mean": 6.85,
+      "mae_carbohydrate_g_mean": 6.62,
+      "mae_fat_g_mean": 5.34
+    },
+    "C1-composition": {
+      "normalized_nutrient_mae_mean": 0.3376,
+      "normalized_nutrient_mae_std": 0.0043,
+      "mae_mass_g_mean": 50.32,
+      "mae_energy_kcal_mean": 70.43,
+      "mae_protein_g_mean": 6.47,
+      "mae_carbohydrate_g_mean": 6.09,
+      "mae_fat_g_mean": 5.18
+    },
+    "C1-composition-own-items": {
+      "normalized_nutrient_mae_mean": 0.3822,
+      "normalized_nutrient_mae_std": 0.0046,
+      "mae_mass_g_mean": 50.32,
+      "mae_energy_kcal_mean": 83.25,
+      "mae_protein_g_mean": 6.89,
+      "mae_carbohydrate_g_mean": 6.82,
+      "mae_fat_g_mean": 6.04
+    },
+    "C2-composition-menu": {
+      "normalized_nutrient_mae_mean": 0.3371,
+      "normalized_nutrient_mae_std": 0.0026,
+      "mae_mass_g_mean": 51.41,
+      "mae_energy_kcal_mean": 71.26,
+      "mae_protein_g_mean": 6.46,
+      "mae_carbohydrate_g_mean": 6.33,
+      "mae_fat_g_mean": 4.95
+    },
+    "C2-composition-menu-all191": {
+      "normalized_nutrient_mae_mean": 0.3884,
+      "normalized_nutrient_mae_std": 0.0059,
+      "mae_mass_g_mean": 51.41,
+      "mae_energy_kcal_mean": 77.8,
+      "mae_protein_g_mean": 7.07,
+      "mae_carbohydrate_g_mean": 8.22,
+      "mae_fat_g_mean": 5.57
+    },
+    "C2-composition-menu-menu65-missing10": {
+      "normalized_nutrient_mae_mean": 0.3443,
+      "normalized_nutrient_mae_std": 0.0037,
+      "mae_mass_g_mean": 51.41,
+      "mae_energy_kcal_mean": 72.88,
+      "mae_protein_g_mean": 6.5,
+      "mae_carbohydrate_g_mean": 6.41,
+      "mae_fat_g_mean": 5.16
+    },
+    "C2-composition-menu-own-items": {
+      "normalized_nutrient_mae_mean": 0.3706,
+      "normalized_nutrient_mae_std": 0.0136,
+      "mae_mass_g_mean": 51.41,
+      "mae_energy_kcal_mean": 80.58,
+      "mae_protein_g_mean": 6.61,
+      "mae_carbohydrate_g_mean": 6.32,
+      "mae_fat_g_mean": 6.09
+    },
+    "C3-menu-aware": {
+      "normalized_nutrient_mae_mean": 0.3534,
+      "normalized_nutrient_mae_std": 0.0017,
+      "mae_mass_g_mean": 49.33,
+      "mae_energy_kcal_mean": 72.88,
+      "mae_protein_g_mean": 6.83,
+      "mae_carbohydrate_g_mean": 6.63,
+      "mae_fat_g_mean": 5.25
+    },
+    "C3-menu-aware-all191": {
+      "normalized_nutrient_mae_mean": 0.3844,
+      "normalized_nutrient_mae_std": 0.0096,
+      "mae_mass_g_mean": 49.33,
+      "mae_energy_kcal_mean": 78.13,
+      "mae_protein_g_mean": 7.24,
+      "mae_carbohydrate_g_mean": 7.63,
+      "mae_fat_g_mean": 5.62
+    },
+    "C3-menu-aware-menu65-missing10": {
+      "normalized_nutrient_mae_mean": 0.3511,
+      "normalized_nutrient_mae_std": 0.0012,
+      "mae_mass_g_mean": 49.33,
+      "mae_energy_kcal_mean": 72.83,
+      "mae_protein_g_mean": 6.71,
+      "mae_carbohydrate_g_mean": 6.64,
+      "mae_fat_g_mean": 5.21
+    },
+    "C3-menu-aware-own-items": {
+      "normalized_nutrient_mae_mean": 0.3624,
+      "normalized_nutrient_mae_std": 0.0116,
+      "mae_mass_g_mean": 49.33,
+      "mae_energy_kcal_mean": 79.85,
+      "mae_protein_g_mean": 6.34,
+      "mae_carbohydrate_g_mean": 6.46,
+      "mae_fat_g_mean": 5.82
+    },
+    "C4-composition-tapped-items": {
+      "normalized_nutrient_mae_mean": 0.2752,
+      "normalized_nutrient_mae_std": 0.0049,
+      "mae_mass_g_mean": 47.95,
+      "mae_energy_kcal_mean": 63.28,
+      "mae_protein_g_mean": 5.48,
+      "mae_carbohydrate_g_mean": 4.99,
+      "mae_fat_g_mean": 3.76
+    },
+    "C5-composition-tapped-visible-items": {
+      "normalized_nutrient_mae_mean": 0.2899,
+      "normalized_nutrient_mae_std": 0.004,
+      "mae_mass_g_mean": 49.89,
+      "mae_energy_kcal_mean": 67.75,
+      "mae_protein_g_mean": 5.26,
+      "mae_carbohydrate_g_mean": 5.28,
+      "mae_fat_g_mean": 4.25
+    },
+    "C5-composition-tapped-visible-items-auto-items": {
+      "normalized_nutrient_mae_mean": 0.4584,
+      "normalized_nutrient_mae_std": 0.0133,
+      "mae_mass_g_mean": 49.89,
+      "mae_energy_kcal_mean": 95.94,
+      "mae_protein_g_mean": 9.24,
+      "mae_carbohydrate_g_mean": 7.97,
+      "mae_fat_g_mean": 6.89
+    },
+    "C5-composition-tapped-visible-items-auto-user-adds-missing": {
+      "normalized_nutrient_mae_mean": 0.31,
+      "normalized_nutrient_mae_std": 0.0027,
+      "mae_mass_g_mean": 49.89,
+      "mae_energy_kcal_mean": 70.56,
+      "mae_protein_g_mean": 5.72,
+      "mae_carbohydrate_g_mean": 5.57,
+      "mae_fat_g_mean": 4.62
+    },
+    "C5-composition-tapped-visible-items-auto-user-removes-wrong": {
+      "normalized_nutrient_mae_mean": 0.4937,
+      "normalized_nutrient_mae_std": 0.0244,
+      "mae_mass_g_mean": 49.89,
+      "mae_energy_kcal_mean": 100.29,
+      "mae_protein_g_mean": 9.46,
+      "mae_carbohydrate_g_mean": 8.19,
+      "mae_fat_g_mean": 8.18
+    }
+  },
+  "paired_C2-composition-menu_vs_C1-composition": {
+    "0": {
+      "delta": -0.0005,
+      "ci95": [
+        -0.014,
+        0.0134
+      ],
+      "favors_a": false
+    },
+    "1": {
+      "delta": -0.0023,
+      "ci95": [
+        -0.0183,
+        0.0137
+      ],
+      "favors_a": false
+    },
+    "2": {
+      "delta": 0.0012,
+      "ci95": [
+        -0.0149,
+        0.017
+      ],
+      "favors_a": false
+    }
+  },
+  "paired_C3-menu-aware_vs_C1-composition": {
+    "0": {
+      "delta": 0.0163,
+      "ci95": [
+        -0.0047,
+        0.0355
+      ],
+      "favors_a": false
+    },
+    "1": {
+      "delta": 0.0096,
+      "ci95": [
+        -0.0057,
+        0.0239
+      ],
+      "favors_a": false
+    },
+    "2": {
+      "delta": 0.0215,
+      "ci95": [
+        0.0064,
+        0.0364
+      ],
+      "favors_a": false
+    }
+  },
+  "paired_C3-menu-aware_vs_C0-direct": {
+    "0": {
+      "delta": -0.0024,
+      "ci95": [
+        -0.0219,
+        0.0169
+      ],
+      "favors_a": false
+    },
+    "1": {
+      "delta": -0.004,
+      "ci95": [
+        -0.0223,
+        0.0117
+      ],
+      "favors_a": false
+    },
+    "2": {
+      "delta": 0.0014,
+      "ci95": [
+        -0.017,
+        0.0193
+      ],
+      "favors_a": false
+    }
+  },
+  "paired_C3-menu-aware_vs_C2-composition-menu": {
+    "0": {
+      "delta": 0.0168,
+      "ci95": [
+        -0.0025,
+        0.0354
+      ],
+      "favors_a": false
+    },
+    "1": {
+      "delta": 0.0118,
+      "ci95": [
+        -0.0057,
+        0.0292
+      ],
+      "favors_a": false
+    },
+    "2": {
+      "delta": 0.0203,
+      "ci95": [
+        0.0043,
+        0.0374
+      ],
+      "favors_a": false
+    }
+  },
+  "paired_C3-menu-aware-all191_vs_C1-composition": {
+    "0": {
+      "delta": 0.0545,
+      "ci95": [
+        0.025,
+        0.0832
+      ],
+      "favors_a": false
+    },
+    "1": {
+      "delta": 0.0462,
+      "ci95": [
+        0.0252,
+        0.0682
+      ],
+      "favors_a": false
+    },
+    "2": {
+      "delta": 0.0396,
+      "ci95": [
+        0.0241,
+        0.0562
+      ],
+      "favors_a": false
+    }
+  },
+  "paired_C2-composition-menu-own-items_vs_C1-composition": {
+    "0": {
+      "delta": 0.0308,
+      "ci95": [
+        -0.0019,
+        0.062
+      ],
+      "favors_a": false
+    },
+    "1": {
+      "delta": 0.0431,
+      "ci95": [
+        0.006,
+        0.0823
+      ],
+      "favors_a": false
+    },
+    "2": {
+      "delta": 0.0248,
+      "ci95": [
+        -0.0099,
+        0.0616
+      ],
+      "favors_a": false
+    }
+  },
+  "paired_C1-composition-own-items_vs_C1-composition": {
+    "0": {
+      "delta": 0.0503,
+      "ci95": [
+        0.0238,
+        0.077
+      ],
+      "favors_a": false
+    },
+    "1": {
+      "delta": 0.0358,
+      "ci95": [
+        0.0111,
+        0.0611
+      ],
+      "favors_a": false
+    },
+    "2": {
+      "delta": 0.0478,
+      "ci95": [
+        0.0197,
+        0.0769
+      ],
+      "favors_a": false
+    }
+  },
+  "paired_C4-composition-tapped-items_vs_C1-composition": {
+    "0": {
+      "delta": -0.0669,
+      "ci95": [
+        -0.0997,
+        -0.0376
+      ],
+      "favors_a": true
+    },
+    "1": {
+      "delta": -0.0663,
+      "ci95": [
+        -0.0993,
+        -0.0364
+      ],
+      "favors_a": true
+    },
+    "2": {
+      "delta": -0.0541,
+      "ci95": [
+        -0.0857,
+        -0.0266
+      ],
+      "favors_a": true
+    }
+  },
+  "paired_C4-composition-tapped-items_vs_C0-direct": {
+    "0": {
+      "delta": -0.0856,
+      "ci95": [
+        -0.1166,
+        -0.0565
+      ],
+      "favors_a": true
+    },
+    "1": {
+      "delta": -0.0799,
+      "ci95": [
+        -0.1137,
+        -0.0489
+      ],
+      "favors_a": true
+    },
+    "2": {
+      "delta": -0.0741,
+      "ci95": [
+        -0.1047,
+        -0.0443
+      ],
+      "favors_a": true
+    }
+  },
+  "paired_C5-composition-tapped-visible-items_vs_C1-composition": {
+    "0": {
+      "delta": -0.0516,
+      "ci95": [
+        -0.0798,
+        -0.027
+      ],
+      "favors_a": true
+    },
+    "1": {
+      "delta": -0.0499,
+      "ci95": [
+        -0.073,
+        -0.0269
+      ],
+      "favors_a": true
+    },
+    "2": {
+      "delta": -0.0417,
+      "ci95": [
+        -0.0686,
+        -0.0169
+      ],
+      "favors_a": true
+    }
+  },
+  "paired_C5-composition-tapped-visible-items_vs_C0-direct": {
+    "0": {
+      "delta": -0.0703,
+      "ci95": [
+        -0.0965,
+        -0.0448
+      ],
+      "favors_a": true
+    },
+    "1": {
+      "delta": -0.0635,
+      "ci95": [
+        -0.0881,
+        -0.0391
+      ],
+      "favors_a": true
+    },
+    "2": {
+      "delta": -0.0618,
+      "ci95": [
+        -0.0902,
+        -0.0337
+      ],
+      "favors_a": true
+    }
+  },
+  "paired_C5-composition-tapped-visible-items-auto-items_vs_C1-composition": {
+    "0": {
+      "delta": 0.1187,
+      "ci95": [
+        0.0909,
+        0.1491
+      ],
+      "favors_a": false
+    },
+    "1": {
+      "delta": 0.1306,
+      "ci95": [
+        0.0943,
+        0.1661
+      ],
+      "favors_a": false
+    },
+    "2": {
+      "delta": 0.1129,
+      "ci95": [
+        0.0843,
+        0.1436
+      ],
+      "favors_a": false
+    }
+  },
+  "paired_C5-composition-tapped-visible-items-auto-items_vs_C0-direct": {
+    "0": {
+      "delta": 0.1001,
+      "ci95": [
+        0.0677,
+        0.131
+      ],
+      "favors_a": false
+    },
+    "1": {
+      "delta": 0.117,
+      "ci95": [
+        0.0788,
+        0.1556
+      ],
+      "favors_a": false
+    },
+    "2": {
+      "delta": 0.0929,
+      "ci95": [
+        0.0624,
+        0.1236
+      ],
+      "favors_a": false
+    }
+  }
+}

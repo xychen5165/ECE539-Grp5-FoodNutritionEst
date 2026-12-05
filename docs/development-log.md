@@ -164,3 +164,43 @@ Use the following format for each entry:
 - Outcome: 53–66% of B11's error is shared by all photos of a plate; big plates are underestimated (slope 0.83) and calorie-dense foods most of all. Depth numbers lowered the frozen-feature error from 0.355 to 0.347 (all 3 seeds, clear in 1), mostly in mass, but did not fix big plates.
 - Lesson and next action: The remaining error is the total amount and richness of full plates. Depth carries some of that information but needs food-region measurements to matter; phone photos have no depth, so it is a research result. Keep B11 for the app.
 - Evidence: [018 analysis](../experiments/018-sequential-differences/README.md#why-the-pairs-could-not-help-b11s-error-is-shared-by-the-plate), [experiments/020-depth-volume](../experiments/020-depth-volume/README.md).
+
+### 2026-12-04 - Depth on B11 (B15–B17)
+
+- Contributors: xychen5165 (design, scripts, analysis), YifeiDorthy (GPU runs)
+- Attempt: B11 plus 020's 16 depth numbers through a small branch (B15); B15 plus the ingredient answer of 017 (B16); B15 plus the before → after pairs of 018 (B17). Everything else as B11.
+- Outcome: B15 0.2705 vs B11 0.2778, lower in all 3 seeds (about 0.007; intervals include zero), mostly mass and energy. B16 0.2686, 0.000–0.003 below B15. B17 0.2838, worse than B15 in all 3 seeds. Photos of 400 g+ improve only slightly (0.595 → 0.577) and big plates are still pulled toward an average plate (slope 0.82). B15 + B16 averaged: 0.251 (chosen after seeing development results).
+- Lesson and next action: Depth adds a little, but whole-image depth numbers do not measure the food on full plates. Pairs hurt twice; drop them. Phone photos have no depth, so the app keeps B11.
+- Evidence: [experiments/021-depth-combinations](../experiments/021-depth-combinations/README.md), YifeiDorthy's [run notes](../experiments/021-depth-combinations/results/RUN_NOTES.md).
+
+### 2026-12-04 - Lookups on the trained features
+
+- Contributor: xychen5165
+- Attempt: Repeated the 019 lookup with B11's and B15's own trained features (B + 25% lookup, fixed in advance). New: ingredients + lookup, where the ingredient model (B13, B16) gives the mass and nutrients per gram are copied from the 5–10 most similar training dishes. Settings chosen on training with each dish's own plate excluded.
+- Outcome: Trained features find better matches (lookup alone 0.419 → about 0.38) but blending does not help (B11 0.2816 vs 0.2778; B15 0.2755 vs 0.2705). Ingredients + lookup is worse in all 3 seeds (B13 0.306 vs 0.282; B16 0.296 vs 0.269); even with the true mass, copied nutrients per gram give only 0.24.
+- Lesson and next action: The models already judge what the food is better than similar photos do. No lookup in the final model.
+- Evidence: [experiments/021-depth-combinations](../experiments/021-depth-combinations/README.md#lookups-on-the-trained-features-laptop-no-training), `experiments/021-depth-combinations/code/lookups.py`.
+
+### 2026-12-04 - Gordon menu matching (prototype)
+
+- Contributor: xychen5165
+- Attempt: Most remaining error is how rich the food is (hidden oil), which Gordon's menu gives from the real recipe. Prototype: CLIP compares the photo with today's Gordon menu item names and lists the 5 closest; the user confirms; nutrients = servings (or grams) × menu values. Recognition tested on Nutrition5k development photos against 65-name lists.
+- Outcome: Main food in the top 5 for 72% of photos (single foods 90%, plates with 8+ foods 54%). Gordon lunch 2026-12-04: 65 items with nutrition, 31 with a serving weight; one item with implausible values flagged.
+- Lesson and next action: Workable with user confirmation, only for Gordon food. Needs team agreement and a small weighed Gordon test set for an end-to-end number.
+- Evidence: [experiments/022-gordon-menu-match](../experiments/022-gordon-menu-match/README.md), `B_nutrition_estimation/gordon_menu_match.py`.
+
+### 2026-12-05 - Gordon menu matching on real Gordon photos
+
+- Contributor: xychen5165
+- Attempt: Matched xychen5165's own Gordon photos (302, 2024–25) to all Gordon items from the available 6 weeks of menus, using the whole photo and 9 pieces of it; confirmed the items on 33 photos in a local page. Build-your-own stations have no nutrition on Nutrislice, so their options were added: Que Rico, Salad Bar and Yogurt Bar from Gordon's own lists and values (USDA where Gordon gives none), the deli from USDA.
+- Outcome: 29 meals, 95 items: 34% were among the 8 suggestions; at least one right suggestion on 21 of 29 photos, the first one on 12. Median meal 484 kcal; 91% of energy from Gordon's own values.
+- Lesson and next action: Suggestions help but the user must confirm and search. Portions are estimated and nothing was weighed, so there is no error score at Gordon; the old photos also predate the current menu.
+- Evidence: [experiments/022-gordon-menu-match](../experiments/022-gordon-menu-match/README.md).
+
+### 2026-12-05 - Menu-aware composition (pilot)
+
+- Contributor: xychen5165
+- Attempt: At Gordon the menu is known, so the model chooses among its items and takes their nutrition from it. Trained and measured on Nutrition5k with simulated 65-item menus (the dish's ingredients plus common others), frozen CLIP ViT-B/32 features, 016's settings. Variants: menu only; items described by name and nutrition; the user taps the visible items (hidden ones like oil offered on every plate); items guessed automatically.
+- Outcome: Menu alone 0.337 (016 composition 0.338). Tapped visible items 0.290, better in all 3 seeds (paired −0.04 to −0.05), fat error 5.18 → 4.25 g. Automatic item guess 0.458 (finds 36% of visible items).
+- Lesson and next action: Knowing what is on the plate is worth about 0.05; recognizing it automatically is the missing part. Next: the same on B11's adapted ViT-B/16 (GPU), and softer automatic lists.
+- Evidence: [experiments/023-menu-aware-composition](../experiments/023-menu-aware-composition/README.md).

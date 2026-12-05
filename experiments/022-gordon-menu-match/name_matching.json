@@ -1,0 +1,135 @@
+{
+  "photos": 533,
+  "names_in_full_list": 184,
+  "menu_size": 65,
+  "full_list": {
+    "top1": 0.278,
+    "top3": 0.475,
+    "top5": 0.55
+  },
+  "menu_sized_list": {
+    "top1": 0.385,
+    "top3": 0.604,
+    "top5": 0.719
+  },
+  "by_ingredients": {
+    "1-1": {
+      "photos": 144,
+      "menu_sized_list": {
+        "top1": 0.701,
+        "top3": 0.833,
+        "top5": 0.903
+      }
+    },
+    "2-3": {
+      "photos": 86,
+      "menu_sized_list": {
+        "top1": 0.372,
+        "top3": 0.698,
+        "top5": 0.826
+      }
+    },
+    "4-7": {
+      "photos": 116,
+      "menu_sized_list": {
+        "top1": 0.25,
+        "top3": 0.534,
+        "top5": 0.707
+      }
+    },
+    "8-99": {
+      "photos": 187,
+      "menu_sized_list": {
+        "top1": 0.23,
+        "top3": 0.428,
+        "top5": 0.535
+      }
+    }
+  },
+  "examples": [
+    {
+      "dish": "dish_1557853229",
+      "main": "eggs",
+      "top_guess_all": "frozen yogurt",
+      "n_visible": 1
+    },
+    {
+      "dish": "dish_1558632921",
+      "main": "apple",
+      "top_guess_all": "apple",
+      "n_visible": 1
+    },
+    {
+      "dish": "dish_1559233144",
+      "main": "scrambled eggs",
+      "top_guess_all": "scrambled eggs",
+      "n_visible": 3
+    },
+    {
+      "dish": "dish_1560454513",
+      "main": "mixed greens",
+      "top_guess_all": "chard",
+      "n_visible": 7
+    },
+    {
+      "dish": "dish_1561049435",
+      "main": "scrambled eggs",
+      "top_guess_all": "bacon",
+      "n_visible": 4
+    },
+    {
+      "dish": "dish_1561665024",
+      "main": "green beans",
+      "top_guess_all": "chard",
+      "n_visible": 7
+    },
+    {
+      "dish": "dish_1562611620",
+      "main": "pepperoni pizza",
+      "top_guess_all": "pizza",
+      "n_visible": 10
+    },
+    {
+      "dish": "dish_1562873814",
+      "main": "green beans",
+      "top_guess_all": "green beans",
+      "n_visible": 7
+    },
+    {
+      "dish": "dish_1563389042",
+      "main": "carrot",
+      "top_guess_all": "carrot",
+      "n_visible": 1
+    },
+    {
+      "dish": "dish_1563824130",
+      "main": "turnips",
+      "top_guess_all": "banana with peel",
+      "n_visible": 5
+    },
+    {
+      "dish": "dish_1564590254",
+      "main": "sweet potato",
+      "top_guess_all": "berries",
+      "n_visible": 5
+    },
+    {
+      "dish": "dish_1565203094",
+      "main": "chicken",
+      "top_guess_all": "chicken breast",
+      "n_visible": 10
+    },
+    {
+      "dish": "dish_1566502061",
+      "main": "bok choy",
+      "top_guess_all": "nopales",
+      "n_visible": 6
+    },
+    {
+      "dish": "dish_1568401064",
+      "main": "chicken",
+      "top_guess_all": "chicken salad",
+      "n_visible": 4
+    }
+  ]
+}
