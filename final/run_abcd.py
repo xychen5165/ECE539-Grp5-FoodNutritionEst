@@ -49,8 +49,15 @@ def run(args):
         checkpoint = torch.load(args.b11_checkpoint, map_location="cpu", weights_only=True)
         if checkpoint["condition"] != "B11" or tuple(checkpoint["targets"]) != tuple(targets_order):
             raise ValueError("Expected the team's B11 checkpoint and target order")
+        # Select the official preset so OpenCLIP enables the original QuickGELU.
+        digest = "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f"
+        if module.sha256(args.clip_weights) != digest:
+            raise ValueError("Expected the official OpenAI ViT-B/16 weight file")
+        clip_cache = Path(temp) / "clip-cache"
+        clip_cache.mkdir()
+        (clip_cache / "ViT-B-16.pt").symlink_to(args.clip_weights)
         clip, _, preprocess = open_clip.create_model_and_transforms(
-            "ViT-B-16", pretrained=str(args.clip_weights))
+            "ViT-B-16", pretrained="openai", cache_dir=str(clip_cache))
         head = checkpoint["non_visual_state"]
         visual = {f"visual.{key}": value for key, value in checkpoint["selected_visual_state"].items()}
         model = B11Model(clip.visual, *(head[key].numpy() for key in (
