@@ -1,6 +1,6 @@
 # 019 - Predicting from the most similar training photos (lookup)
 
-Status: Frozen-feature lookup completed (development set), no gain. Lookup with B11's trained features planned (export by YifeiDorthy).
+Status: Completed (development set), no gain. The lookup with B11's and B15's trained features was run in [021](../021-depth-combinations/README.md#lookups-on-the-trained-features-laptop-no-training), also no gain.
 
 **Result:** looking up the most similar training photos and averaging their labels scores **0.419** on its own, much better than the median guess (0.737) but worse than a trained network on the same features (0.355). Blending it into 013 (B11) does **not** lower the error: 25% lookup gives 0.2847 against 0.2778 (worse in two of three seeds).
 
@@ -48,7 +48,11 @@ Examples (development dish → three most similar training dishes):
 - **Using all photos with weights changes nothing.** The best weighting still concentrates on about 20 photos; spreading the weight wider makes it worse (0.49–0.68), because less similar plates pull the guess toward an average dish.
 - **No gain when mixed into 013.** The fixed 25% blend is worse; only a 10% blend is about equal (0.2767, one seed clearly better, chosen after seeing results). 013 already recognizes the food and also judges the amount.
 
-## Adaptive features (planned)
+## Adaptive features (run in 021)
+
+**Result:** with B11's trained features the lookup alone improves (0.419 → 0.377–0.388), but B11 + 25% lookup is still not better than B11 (0.2816 vs 0.2778); with B15's features, 0.2755 vs 0.2705. The export below was done by YifeiDorthy and the lookup was run by [021's code/lookups.py](../021-depth-combinations/code/lookups.py) (results there), not by the command in step 2.
+
+Original plan:
 
 The frozen features know what the food is, not how much there is. B11's own trained features (013: adapted ViT-B/16, original + crop, trained to predict nutrients) may also place plates of similar size close together. The same lookup is repeated with them:
 
@@ -59,7 +63,7 @@ Caution: B11 was trained on the training photos, so similarity among them may lo
 
 ## Limitations
 
-- Results above use frozen ViT-B/32 features of the original photo only; the lookup with B11's trained features is planned (see above).
+- Results above use frozen ViT-B/32 features of the original photo only; the lookup with trained features is in 021.
 - Development set used for the sensitivity weights.
 
 ## Setup

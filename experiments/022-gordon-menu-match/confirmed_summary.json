@@ -1,0 +1,29 @@
+{
+  "photos_checked": 33,
+  "status": {
+    "confirmed": 29,
+    "unsure": 3,
+    "not_gordon": 1
+  },
+  "confirmed_photos": 29,
+  "confirmed_items": 95,
+  "items_in_8_suggestions": 33,
+  "items_added_by_search": 62,
+  "rank_of_found_items": {
+    "1": 12,
+    "2": 6,
+    "3": 6,
+    "4": 4,
+    "5": 3,
+    "6": 1,
+    "8": 1
+  },
+  "photos_top_suggestion_right": 12,
+  "photos_any_suggestion_right": 21,
+  "photos_all_items_in_suggestions": 8,
+  "suggestions_that_were_right": 0.142,
+  "items_marked_close_match": 0,
+  "exact_items": 95,
+  "exact_items_in_8_suggestions": 33,
+  "photos_with_notes_on_items_not_on_menu": 16
+}
