@@ -1,0 +1,116 @@
+"""Run SAM, trained B11, intake tracking and meal planning on a fresh image.
+
+From the repository root: python -m final.run_abcd --help
+The checkpoints must be supplied locally. Uses an illustrative fixed menu.
+"""
+import argparse
+from datetime import date, datetime, timezone
+import json
+from pathlib import Path
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
+
+from C_daily_tracking import DailyTracker, IntakeEntry, Profile, calculate_reference_targets
+from D_meal_planning import plan_from_component_c
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def run(args):
+    import numpy as np
+    import open_clip
+    from PIL import Image
+    import torch
+    from B_nutrition_estimation.prepare_crop_comparison import crop_from_mask
+
+    with TemporaryDirectory() as temp:
+        artifacts = Path(temp) / "segmentation"
+        subprocess.run([
+            sys.executable, str(ROOT / "A_food_segmentation/segment_food.py"),
+            "--image", str(args.image), "--sam-checkpoint", str(args.sam_checkpoint),
+            "--decoder-checkpoint", str(args.decoder_checkpoint),
+            "--output-dir", str(artifacts), "--device", args.device,
+        ], cwd=ROOT, stdout=sys.stderr, check=True)
+        with Image.open(args.image) as image:
+            original = image.convert("RGB")
+        with Image.open(artifacts / "mask.png") as image:
+            mask = np.asarray(image) > 0
+        crop, box = crop_from_mask(np.asarray(original), mask)
+
+        archived_code = ROOT / "experiments/013-b-clip-vitb16/code"
+        sys.path.insert(0, str(archived_code))
+        from B_nutrition_estimation.train_vitb16_clip import B11Model, pad_to_square, TARGETS
+
+        # The saved model contains the learned head and the original normalization buffers.
+        checkpoint = torch.load(args.b11_checkpoint, map_location="cpu", weights_only=True)
+        if checkpoint["condition"] != "B11" or tuple(checkpoint["targets"]) != tuple(TARGETS):
+            raise ValueError("Expected the team's B11 checkpoint and target order")
+        clip, _, preprocess = open_clip.create_model_and_transforms(
+            "ViT-B-16", pretrained=str(args.clip_weights))
+        head = checkpoint["non_visual_state"]
+        visual = {f"visual.{key}": value for key, value in checkpoint["selected_visual_state"].items()}
+        model = B11Model(clip.visual, *(head[key].numpy() for key in (
+            "original_mean", "original_std", "crop_mean", "crop_std")))
+        state = model.state_dict()
+        if set(head) != {key for key in state if not key.startswith("visual.")} or not visual:
+            raise ValueError("B11 checkpoint is missing trained weights or normalization buffers")
+        state.update(head)
+        state.update(visual)
+        model.load_state_dict(state, strict=True)
+        model = model.eval().to(args.device)
+        inputs = [preprocess(pad_to_square(image)).unsqueeze(0).to(args.device)
+                  for image in (original, Image.fromarray(crop))]
+        with torch.inference_mode():
+            output = model(*inputs, tune_clip=True).cpu()[0] * checkpoint["target_scale"]
+        if not torch.isfinite(output).all():
+            raise ValueError("B11 produced a non-finite estimate")
+        estimate = dict(zip(TARGETS, output.tolist()))
+
+        keys = ("energy_kcal", "protein_g", "carbohydrate_g", "fat_g")
+        day = date(2026, 11, 22)
+        targets = calculate_reference_targets(Profile(23, 168, 66, "female", "low_active"), overrides={
+            "energy_kcal": 2000.0, "protein_g": 80.0,
+            "carbohydrate_range_g": (225.0, 325.0), "fat_range_g": (44.0, 78.0),
+        })
+        tracker = DailyTracker(Path(temp) / "intake.sqlite3")
+        tracker.upsert(IntakeEntry("prior", datetime(2026, 11, 22, 14, tzinfo=timezone.utc),
+                                   "breakfast", dict(zip(keys, (1450, 52, 167, 40)))))
+        tracker.upsert(IntakeEntry("photo", datetime(2026, 11, 22, 18, tzinfo=timezone.utc),
+                                   "lunch", {key: estimate[key] for key in keys},
+                                   consumed_fraction=args.confirmed_fraction, source="live B11"))
+        summary = tracker.daily_summary(day, targets)
+        menu = {"date": str(day), "meal": "dinner", "items": [
+            {"id": identifier, "name": name, "station": "Illustrative menu",
+             "serving_size": {"amount": "1", "unit": "serving"},
+             "nutrients": dict(zip(keys, values)), "complete_for_planning": True}
+            for identifier, name, values in [
+                ("rice-bowl", "Rice bowl", (420, 24, 49, 14)),
+                ("oat-cup", "Oat cup", (130, 3, 22, 3)),
+                ("chicken", "Grilled chicken", (230, 28, 10, 8)),
+            ]
+        ]}
+        plan = plan_from_component_c(menu, summary, energy_ceiling_kcal=2000, top_k=1)
+        return {"A_crop_xyxy": [int(value) for value in box],
+                "B_B11_estimate": estimate, "C_intake_summary": summary, "D_plan": plan}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    for name in ("image", "sam-checkpoint", "decoder-checkpoint", "clip-weights", "b11-checkpoint"):
+        parser.add_argument(f"--{name}", type=Path, required=True)
+    parser.add_argument("--device", choices=("cpu", "cuda", "mps"), default="cpu")
+    parser.add_argument("--confirmed-fraction", type=float, required=True)
+    args = parser.parse_args()
+    if not 0 < args.confirmed_fraction <= 1:
+        parser.error("--confirmed-fraction must be greater than 0 and at most 1")
+    for name in ("image", "sam_checkpoint", "decoder_checkpoint", "clip_weights", "b11_checkpoint"):
+        path = getattr(args, name).resolve()
+        if not path.is_file():
+            parser.error(f"Missing {name}: {path}")
+        setattr(args, name, path)
+    print(json.dumps(run(args), indent=2))
+
+
+if __name__ == "__main__":
+    main()
