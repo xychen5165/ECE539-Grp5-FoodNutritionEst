@@ -1,0 +1,139 @@
+{
+  "checked_utc": "2026-12-05T21:15:31.580669+00:00",
+  "branch": "024-tapped-foods-results",
+  "base_commit": "4cabd8f4e0859da4868381bb0cebaccdbc14659f",
+  "scope": "experiments/024-tapped-foods-gpu/results/ only",
+  "csv_files_verified": 30,
+  "rows_each": 538,
+  "dev_plate_groups": 182,
+  "full_training_epochs_verified": 180,
+  "small_feature_exports_verified": 6,
+  "paired_comparisons_verified": 5,
+  "source_records_verified": 82,
+  "source_record_documentation_changes": [
+    "B18_B19_RESULTS_INDEX.md",
+    "RUN_NOTES.md"
+  ],
+  "original_B18_notes_verbatim_archive": "RUN_NOTES_B18.md",
+  "raw_data_or_checkpoints_included": false,
+  "private_identity_mapping_or_credentials_included": false,
+  "original_run_hash_checks_passed": true,
+  "teammate_review": "pending",
+  "pull_request_opened": false,
+  "merge_performed": false,
+  "publication_preparation_only": true,
+  "conditions": [
+    {
+      "condition": "B18",
+      "csv_files": 3,
+      "rows_each": 538,
+      "saved_scores": [
+        0.2359,
+        0.2411,
+        0.2325
+      ],
+      "mean": 0.23650000000000002
+    },
+    {
+      "condition": "B18-auto",
+      "csv_files": 3,
+      "rows_each": 538,
+      "saved_scores": [
+        0.5046,
+        0.5309,
+        0.5104
+      ],
+      "mean": 0.5153
+    },
+    {
+      "condition": "B18-auto-adds",
+      "csv_files": 3,
+      "rows_each": 538,
+      "saved_scores": [
+        0.2541,
+        0.2566,
+        0.2558
+      ],
+      "mean": 0.2555
+    },
+    {
+      "condition": "B18-menu65",
+      "csv_files": 3,
+      "rows_each": 538,
+      "saved_scores": [
+        0.495,
+        0.5026,
+        0.5171
+      ],
+      "mean": 0.5049
+    },
+    {
+      "condition": "B18-all",
+      "csv_files": 3,
+      "rows_each": 538,
+      "saved_scores": [
+        0.5298,
+        0.5381,
+        0.5662
+      ],
+      "mean": 0.5447000000000001
+    },
+    {
+      "condition": "B19",
+      "csv_files": 3,
+      "rows_each": 538,
+      "saved_scores": [
+        0.2319,
+        0.2344,
+        0.2263
+      ],
+      "mean": 0.23086666666666666
+    },
+    {
+      "condition": "B19-auto",
+      "csv_files": 3,
+      "rows_each": 538,
+      "saved_scores": [
+        0.5425,
+        0.538,
+        0.4752
+      ],
+      "mean": 0.5185666666666667
+    },
+    {
+      "condition": "B19-auto-adds",
+      "csv_files": 3,
+      "rows_each": 538,
+      "saved_scores": [
+        0.2545,
+        0.2476,
+        0.2574
+      ],
+      "mean": 0.2531666666666667
+    },
+    {
+      "condition": "B19-menu65",
+      "csv_files": 3,
+      "rows_each": 538,
+      "saved_scores": [
+        0.4953,
+        0.504,
+        0.4985
+      ],
+      "mean": 0.4992666666666667
+    },
+    {
+      "condition": "B19-all",
+      "csv_files": 3,
+      "rows_each": 538,
+      "saved_scores": [
+        0.5352,
+        0.545,
+        0.5271
+      ],
+      "mean": 0.5357666666666666
+    }
+  ],
+  "csv_line_endings_preserved": "Original csv.writer CRLF endings retained for byte-identical evidence.",
+  "git_whitespace_check": "passed with cr-at-eol enabled; other default whitespace checks retained"
+}

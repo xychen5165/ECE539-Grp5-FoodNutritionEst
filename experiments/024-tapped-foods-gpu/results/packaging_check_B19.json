@@ -1,0 +1,17 @@
+{
+  "variant": "B19",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "epochs_each": 30,
+  "checks_passed": true,
+  "protected_existing_files_unchanged": 195,
+  "B18_records_unchanged": true,
+  "new_tracked_file_edits": [],
+  "large_weights_or_images_in_results": false,
+  "no_test_evaluation": true,
+  "git_commit": false,
+  "git_push": false
+}

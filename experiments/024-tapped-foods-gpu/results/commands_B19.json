@@ -1,0 +1,46 @@
+[
+  {
+    "name": "smoke-B19",
+    "cwd": "/home/yuyf/cs539/b18-tapped-20261205/source",
+    "command": "/home/yuyf/cs539/b6-env/bin/python -u -B B_nutrition_estimation/train_b18_tapped.py --variant B19 --image-root /home/yuyf/cs539/b6-inputs --artifact-root /home/yuyf/cs539/b11-clip-vitb16-20261129/features --clip-cache /home/yuyf/cs539/b11-clip-vitb16-20261129/clip-cache --reference-clip-cache /home/yuyf/cs539/b6-clip-cache --metadata /home/yuyf/cs539/b13-composition-20261130/incoming/dish_metadata_cafe1.csv --depth /home/yuyf/cs539/b18-tapped-20261205/checkout/data/splits/train_dev_depth_features.csv --output-root /home/yuyf/cs539/b18-tapped-20261205/run/smoke-B19 --batch-size 8 --accumulation-steps 4 --head-lr 0.001 --clip-lr 0.00001 --weight-decay 0.001 --workers 2 --epochs 1 --warmup-epochs 0 --seeds 0",
+    "environment_overrides": {
+      "CUDA_VISIBLE_DEVICES": "0",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "HF_HUB_OFFLINE": "1",
+      "TRANSFORMERS_OFFLINE": "1"
+    },
+    "start_utc": "2026-12-05T20:12:41.215010+00:00",
+    "finish_utc": "2026-12-05T20:13:45.401003+00:00",
+    "returncode": 0
+  },
+  {
+    "name": "full-B19",
+    "cwd": "/home/yuyf/cs539/b18-tapped-20261205/source",
+    "command": "/home/yuyf/cs539/b6-env/bin/python -u -B B_nutrition_estimation/train_b18_tapped.py --variant B19 --image-root /home/yuyf/cs539/b6-inputs --artifact-root /home/yuyf/cs539/b11-clip-vitb16-20261129/features --clip-cache /home/yuyf/cs539/b11-clip-vitb16-20261129/clip-cache --reference-clip-cache /home/yuyf/cs539/b6-clip-cache --metadata /home/yuyf/cs539/b13-composition-20261130/incoming/dish_metadata_cafe1.csv --depth /home/yuyf/cs539/b18-tapped-20261205/checkout/data/splits/train_dev_depth_features.csv --output-root /home/yuyf/cs539/b18-tapped-20261205/run/results --batch-size 8 --accumulation-steps 4 --head-lr 0.001 --clip-lr 0.00001 --weight-decay 0.001 --workers 2 --epochs 30 --warmup-epochs 3 --seeds 0 1 2",
+    "environment_overrides": {
+      "CUDA_VISIBLE_DEVICES": "0",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "HF_HUB_OFFLINE": "1",
+      "TRANSFORMERS_OFFLINE": "1"
+    },
+    "start_utc": "2026-12-05T20:13:45.402390+00:00",
+    "finish_utc": "2026-12-05T20:42:44.137631+00:00",
+    "returncode": 0
+  },
+  {
+    "name": "paired_B19_vs_B15",
+    "cwd": "/home/yuyf/cs539/b18-tapped-20261205/checkout",
+    "command": "/home/yuyf/cs539/b6-env/bin/python -B B_nutrition_estimation/train_ingredient_head.py --compare experiments/024-tapped-foods-gpu/results/B19 experiments/021-depth-combinations/results/B15",
+    "start_utc": "2026-12-05T20:42:44.141854+00:00",
+    "finish_utc": "2026-12-05T20:42:45.321661+00:00",
+    "returncode": 0
+  },
+  {
+    "name": "paired_B19_vs_B16",
+    "cwd": "/home/yuyf/cs539/b18-tapped-20261205/checkout",
+    "command": "/home/yuyf/cs539/b6-env/bin/python -B B_nutrition_estimation/train_ingredient_head.py --compare experiments/024-tapped-foods-gpu/results/B19 experiments/021-depth-combinations/results/B16",
+    "start_utc": "2026-12-05T20:42:45.321984+00:00",
+    "finish_utc": "2026-12-05T20:42:46.507978+00:00",
+    "returncode": 0
+  }
+]
