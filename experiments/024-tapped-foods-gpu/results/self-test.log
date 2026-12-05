@@ -1,0 +1,26 @@
+/home/yuyf/cs539/b18-tapped-20261205/source/B_nutrition_estimation/train_b18_tapped.py:330: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  assert float(shares[~lists].max()) == 0.0, "share outside the list"
+{
+  "self_test": "passed",
+  "depth_numbers": 16,
+  "depth_sha256_ok": true,
+  "n_ingredients": 191,
+  "hidden_type_ingredients": 14,
+  "tapped_list_items_median": 18.0,
+  "menu_size": 65,
+  "B18": {
+    "loss_first_last": [
+      2.1497,
+      0.281
+    ],
+    "fused_size": 128
+  },
+  "B19": {
+    "loss_first_last": [
+      2.1638,
+      0.3557
+    ],
+    "fused_size": 160
+  }
+}

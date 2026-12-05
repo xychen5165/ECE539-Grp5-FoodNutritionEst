@@ -1,0 +1,93 @@
+{
+  "train_mean": {
+    "mass_g": 219.07260131835938,
+    "energy_kcal": 255.86380004882812,
+    "protein_g": 18.404743194580078,
+    "carbohydrate_g": 19.220441818237305,
+    "fat_g": 12.718032836914062
+  },
+  "per_seed": {
+    "0": {
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 36.843,
+          "energy_kcal": 101.972,
+          "protein_g": 10.239,
+          "carbohydrate_g": 10.195,
+          "fat_g": 8.06
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 17.0,
+          "energy_kcal": 39.3,
+          "protein_g": 55.9,
+          "carbohydrate_g": 55.0,
+          "fat_g": 59.6
+        },
+        "normalized_nutrient_mae": 0.5298,
+        "normalized_nutrient_mae_95ci": [
+          0.4825,
+          0.5796
+        ]
+      },
+      "best_epoch": 19
+    },
+    "1": {
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 37.867,
+          "energy_kcal": 106.896,
+          "protein_g": 10.683,
+          "carbohydrate_g": 9.797,
+          "fat_g": 8.198
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 17.4,
+          "energy_kcal": 41.2,
+          "protein_g": 58.3,
+          "carbohydrate_g": 52.8,
+          "fat_g": 60.6
+        },
+        "normalized_nutrient_mae": 0.5381,
+        "normalized_nutrient_mae_95ci": [
+          0.4903,
+          0.5912
+        ]
+      },
+      "best_epoch": 23
+    },
+    "2": {
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 36.594,
+          "energy_kcal": 113.53,
+          "protein_g": 11.073,
+          "carbohydrate_g": 10.198,
+          "fat_g": 8.759
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 16.9,
+          "energy_kcal": 43.8,
+          "protein_g": 60.4,
+          "carbohydrate_g": 55.0,
+          "fat_g": 64.8
+        },
+        "normalized_nutrient_mae": 0.5662,
+        "normalized_nutrient_mae_95ci": [
+          0.5154,
+          0.6208
+        ]
+      },
+      "best_epoch": 23
+    }
+  },
+  "summary": {
+    "normalized_nutrient_mae_mean": 0.5447000000000001,
+    "normalized_nutrient_mae_std": 0.01907642524164315
+  }
+}
