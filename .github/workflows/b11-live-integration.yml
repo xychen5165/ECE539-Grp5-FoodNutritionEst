@@ -25,15 +25,37 @@ jobs:
           B11_CHECKPOINT_URL: ${{ secrets.B11_CHECKPOINT_URL }}
         run: |
           if [[ -z "$B11_CHECKPOINT_URL" ]]; then
-            echo '::error::Configure B11_CHECKPOINT_URL with an authorized HTTPS download URL for the original B11 seed0.pt.'
+            echo '::error::Configure B11_CHECKPOINT_URL with an authorized HTTPS download URL for the original B11 seed0.pt or its ZIP bundle.'
             exit 1
           fi
           mkdir -p "$RUNNER_TEMP/b11"
           cd "$RUNNER_TEMP/b11"
-          if ! curl --fail --silent --location --proto '=https' --proto-redir '=https' --max-time 180 --output seed0.pt -- "$B11_CHECKPOINT_URL"; then
+          if ! curl --fail --silent --location --proto '=https' --proto-redir '=https' --max-time 300 --output checkpoint-download -- "$B11_CHECKPOINT_URL"; then
             echo '::error::Could not download the private B11 checkpoint.'
             exit 1
           fi
+          python3 - <<'PY'
+          from pathlib import Path
+          from shutil import copyfileobj
+          from zipfile import ZipFile, is_zipfile
+
+          download = Path("checkpoint-download")
+          destination = Path("seed0.pt")
+          expected_size = 58_566_041
+          # A PyTorch .pt may itself be a ZIP, so distinguish by the exact model size.
+          if download.stat().st_size == expected_size:
+              download.rename(destination)
+          elif is_zipfile(download):
+              with ZipFile(download) as bundle:
+                  entry = bundle.getinfo("B11_original/checkpoints/seed0.pt")
+                  if entry.file_size != expected_size:
+                      raise SystemExit("Unexpected B11 seed0.pt size in ZIP")
+                  with bundle.open(entry) as model, destination.open("wb") as file:
+                      copyfileobj(model, file)
+              download.unlink()
+          else:
+              raise SystemExit("Expected a direct B11 checkpoint or ZIP download")
+          PY
           echo '6146065b65ebcc68de35c036fef92d0669ba7f7b283cac3641300d8f28ed61d4  seed0.pt' | sha256sum --check
       - name: Install CPU inference dependencies
         run: |
