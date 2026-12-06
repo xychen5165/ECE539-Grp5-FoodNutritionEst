@@ -1,0 +1,258 @@
+{
+  "guess_quality": {
+    "train (cross-fitted)": {
+      "true_visible_found": 0.388,
+      "kept_that_are_true": 0.541
+    },
+    "dev": {
+      "true_visible_found": 0.367,
+      "kept_that_are_true": 0.592
+    }
+  },
+  "runs": {
+    "A1-soft-list": {
+      "normalized_nutrient_mae_mean": 0.3352,
+      "normalized_nutrient_mae_std": 0.0028,
+      "mae_mass_g_mean": 50.51,
+      "mae_energy_kcal_mean": 69.61,
+      "mae_protein_g_mean": 6.37,
+      "mae_carbohydrate_g_mean": 6.07,
+      "mae_fat_g_mean": 5.17
+    },
+    "A2-soft-list-menu": {
+      "normalized_nutrient_mae_mean": 0.3464,
+      "normalized_nutrient_mae_std": 0.004,
+      "mae_mass_g_mean": 50.26,
+      "mae_energy_kcal_mean": 72.23,
+      "mae_protein_g_mean": 6.67,
+      "mae_carbohydrate_g_mean": 6.46,
+      "mae_fat_g_mean": 5.15
+    },
+    "A3-hard-list-trained-on-guesses": {
+      "normalized_nutrient_mae_mean": 0.3641,
+      "normalized_nutrient_mae_std": 0.0004,
+      "mae_mass_g_mean": 48.96,
+      "mae_energy_kcal_mean": 72.19,
+      "mae_protein_g_mean": 7.66,
+      "mae_carbohydrate_g_mean": 6.65,
+      "mae_fat_g_mean": 5.23
+    },
+    "A4-soft-list-menu-mixed-training": {
+      "normalized_nutrient_mae_mean": 0.3432,
+      "normalized_nutrient_mae_std": 0.0038,
+      "mae_mass_g_mean": 49.83,
+      "mae_energy_kcal_mean": 72.12,
+      "mae_protein_g_mean": 6.78,
+      "mae_carbohydrate_g_mean": 6.32,
+      "mae_fat_g_mean": 5.01
+    }
+  },
+  "paired_A1-soft-list_vs_C1": {
+    "0": {
+      "delta": 0.0014,
+      "ci95": [
+        -0.0152,
+        0.0171
+      ],
+      "favors_a": false
+    },
+    "1": {
+      "delta": -0.0094,
+      "ci95": [
+        -0.0254,
+        0.0053
+      ],
+      "favors_a": false
+    },
+    "2": {
+      "delta": 0.0009,
+      "ci95": [
+        -0.015,
+        0.0167
+      ],
+      "favors_a": false
+    }
+  },
+  "paired_A1-soft-list_vs_C2": {
+    "0": {
+      "delta": 0.0019,
+      "ci95": [
+        -0.014,
+        0.0184
+      ],
+      "favors_a": false
+    },
+    "1": {
+      "delta": -0.0072,
+      "ci95": [
+        -0.0243,
+        0.0105
+      ],
+      "favors_a": false
+    },
+    "2": {
+      "delta": -0.0003,
+      "ci95": [
+        -0.0162,
+        0.015
+      ],
+      "favors_a": false
+    }
+  },
+  "paired_A2-soft-list-menu_vs_C1": {
+    "0": {
+      "delta": 0.0142,
+      "ci95": [
+        -0.006,
+        0.0322
+      ],
+      "favors_a": false
+    },
+    "1": {
+      "delta": 0.0011,
+      "ci95": [
+        -0.0156,
+        0.0173
+      ],
+      "favors_a": false
+    },
+    "2": {
+      "delta": 0.0111,
+      "ci95": [
+        -0.0103,
+        0.033
+      ],
+      "favors_a": false
+    }
+  },
+  "paired_A2-soft-list-menu_vs_C2": {
+    "0": {
+      "delta": 0.0147,
+      "ci95": [
+        -0.0024,
+        0.0321
+      ],
+      "favors_a": false
+    },
+    "1": {
+      "delta": 0.0034,
+      "ci95": [
+        -0.0128,
+        0.0214
+      ],
+      "favors_a": false
+    },
+    "2": {
+      "delta": 0.0099,
+      "ci95": [
+        -0.0065,
+        0.0289
+      ],
+      "favors_a": false
+    }
+  },
+  "paired_A3-hard-list-trained-on-guesses_vs_C1": {
+    "0": {
+      "delta": 0.0276,
+      "ci95": [
+        0.0046,
+        0.0516
+      ],
+      "favors_a": false
+    },
+    "1": {
+      "delta": 0.0219,
+      "ci95": [
+        0.0002,
+        0.0421
+      ],
+      "favors_a": false
+    },
+    "2": {
+      "delta": 0.03,
+      "ci95": [
+        0.009,
+        0.0534
+      ],
+      "favors_a": false
+    }
+  },
+  "paired_A3-hard-list-trained-on-guesses_vs_C2": {
+    "0": {
+      "delta": 0.0281,
+      "ci95": [
+        0.0083,
+        0.0502
+      ],
+      "favors_a": false
+    },
+    "1": {
+      "delta": 0.0241,
+      "ci95": [
+        0.003,
+        0.0488
+      ],
+      "favors_a": false
+    },
+    "2": {
+      "delta": 0.0288,
+      "ci95": [
+        0.0064,
+        0.0521
+      ],
+      "favors_a": false
+    }
+  },
+  "paired_A4-soft-list-menu-mixed-training_vs_C1": {
+    "0": {
+      "delta": 0.0088,
+      "ci95": [
+        -0.0102,
+        0.0266
+      ],
+      "favors_a": false
+    },
+    "1": {
+      "delta": 0.0028,
+      "ci95": [
+        -0.0158,
+        0.0225
+      ],
+      "favors_a": false
+    },
+    "2": {
+      "delta": 0.0052,
+      "ci95": [
+        -0.0124,
+        0.0224
+      ],
+      "favors_a": false
+    }
+  },
+  "paired_A4-soft-list-menu-mixed-training_vs_C2": {
+    "0": {
+      "delta": 0.0094,
+      "ci95": [
+        -0.0085,
+        0.0255
+      ],
+      "favors_a": false
+    },
+    "1": {
+      "delta": 0.0051,
+      "ci95": [
+        -0.0125,
+        0.0232
+      ],
+      "favors_a": false
+    },
+    "2": {
+      "delta": 0.004,
+      "ci95": [
+        -0.011,
+        0.0178
+      ],
+      "favors_a": false
+    }
+  }
+}

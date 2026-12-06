@@ -35,7 +35,7 @@ On mixed plates, other foods on the same plate often rank above the main one; in
 
 ### Real Gordon photos (no labels)
 
-xychen5165's own phone photos of Gordon meals: 302 photos, 278 with a capture time (2024-08-29 to 2025-04-16; breakfast 17, lunch 133, dinner 128 by time of day). The photos stay outside the repository and are never uploaded; matching works on copies without location data.
+Phone photos of Gordon meals provided by YifeiDorthy: 302 photos, 278 with a capture time (2024-08-29 to 2025-04-16; breakfast 17, lunch 133, dinner 128 by time of day). The photos stay outside the repository and are never uploaded; matching works on copies without location data.
 
 - **No menus for those dates.** Nutrislice keeps only about 6 weeks (on 2026-12-04: 2026-10-28 to 2026-12-09), and Gordon was renovated in between (March–August 2026). Each photo is therefore matched against the **pooled menu**: every item with nutrition served in those 37 days (538 distinct items; [code/pooled_menu.py](code/pooled_menu.py)), limited to the photo's meal. That is about 8 times more choices than one day's menu, so it is harder than the real app.
 - **Whole photo vs pieces.** Photos usually show 2–3 plates with several foods. Matching the whole photo finds one food at most. Matching 9 overlapping pieces of the photo as well (each half the width and height) finds several: for one tray, whole photo → "Beef Gravy"; pieces → Clam Chowder, Breaded Cod, Beef Sirloin Tips, Pepperoni Pizza Slice, Balsamic Glazed Green Beans, which is what is on the tray.

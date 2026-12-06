@@ -192,7 +192,7 @@ Use the following format for each entry:
 ### 2026-12-05 - Gordon menu matching on real Gordon photos
 
 - Contributor: xychen5165
-- Attempt: Matched xychen5165's own Gordon photos (302, 2024–25) to all Gordon items from the available 6 weeks of menus, using the whole photo and 9 pieces of it; confirmed the items on 33 photos in a local page. Build-your-own stations have no nutrition on Nutrislice, so their options were added: Que Rico, Salad Bar and Yogurt Bar from Gordon's own lists and values (USDA where Gordon gives none), the deli from USDA.
+- Attempt: Matched Gordon photos provided by YifeiDorthy (302, 2024–25) to all Gordon items from the available 6 weeks of menus, using the whole photo and 9 pieces of it; confirmed the items on 33 photos in a local page. Build-your-own stations have no nutrition on Nutrislice, so their options were added: Que Rico, Salad Bar and Yogurt Bar from Gordon's own lists and values (USDA where Gordon gives none), the deli from USDA.
 - Outcome: 29 meals, 95 items: 34% were among the 8 suggestions; at least one right suggestion on 21 of 29 photos, the first one on 12. Median meal 484 kcal; 91% of energy from Gordon's own values.
 - Lesson and next action: Suggestions help but the user must confirm and search. Portions are estimated and nothing was weighed, so there is no error score at Gordon; the old photos also predate the current menu.
 - Evidence: [experiments/022-gordon-menu-match](../experiments/022-gordon-menu-match/README.md).
@@ -204,3 +204,19 @@ Use the following format for each entry:
 - Outcome: Menu alone 0.337 (016 composition 0.338). Tapped visible items 0.290, better in all 3 seeds (paired −0.04 to −0.05), fat error 5.18 → 4.25 g. Automatic item guess 0.458 (finds 36% of visible items).
 - Lesson and next action: Knowing what is on the plate is worth about 0.05; recognizing it automatically is the missing part. Next: the same on B11's adapted ViT-B/16 (GPU), and softer automatic lists.
 - Evidence: [experiments/023-menu-aware-composition](../experiments/023-menu-aware-composition/README.md).
+
+### 2026-12-05 - Photo-only food list (pilot)
+
+- Contributor: xychen5165
+- Attempt: Used the model's own food guess without user input: as soft weights on the shares, with the day's menu, as a hard list trained on cross-fitted guesses, and mixed with true lists in training (frozen ViT-B/32, 023's settings).
+- Outcome: Best 0.335 vs 0.338 without a list (within noise); hard list trained on guesses 0.364 (worse in all 3 seeds).
+- Lesson and next action: A guess from the same photo adds no information; the gain needs the user's input. Keep the guess as a suggestion list for the user; the photo-only fallback stays B11.
+- Evidence: [experiments/025-automatic-food-list](../experiments/025-automatic-food-list/README.md).
+
+### 2026-12-06 - Food list on B11 and B11 + depth (B18, B19)
+
+- Contributor: xychen5165 (design, write-up); YifeiDorthy (GPU runs)
+- Attempt: 023's food list on B11's adapted ViT-B/16 (B18) and on B11 + depth (B19). Each was scored with five lists: tapped visible foods, the model's guess, the guess plus the foods the user adds, the day's menu only, and no list.
+- Outcome: Tapped 0.2365 (B18, vs B11 0.2778) and 0.2309 (B19, vs B15 0.2705), lower in all 3 seeds. Suggest + user adds: 0.2555 / 0.2532, lower in every seed but the intervals touch zero. Guess only: about 0.52. The guess keeps a median of 1 food and finds 25% of the visible foods; half of its suggestions are wrong. B19 vs B18: within noise.
+- Lesson and next action: Knowing the foods is worth about 0.04. The automatic suggestion is the weak part. The app should let the user add missing foods and remove wrong ones. B18 is the app candidate, with B11 as the fallback.
+- Evidence: [experiments/024-tapped-foods-gpu](../experiments/024-tapped-foods-gpu/README.md).

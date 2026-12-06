@@ -1,7 +1,7 @@
 """Match personal Gordon plate photos to the pooled Gordon menu (no labels; a look at what CLIP finds).
 
 Usage (repository root): .venv/Scripts/python.exe experiments/022-gordon-menu-match/code/gordon_photo_matching.py
-Photos: ../data/Picture/Picture (xychen5165's own Gordon photos, 2024-08 to 2025-04; never in Git, never uploaded).
+Photos: ../data/Picture/Picture (Gordon meal photos provided by YifeiDorthy, 2024-08 to 2025-04; never in Git, never uploaded).
 Each photo is compared with the pooled menu (pooled_menu.py) items of its meal, decided by the capture hour
 (before 10:30 breakfast, before 15:00 lunch, otherwise dinner; no date: all items). Outputs, all outside the
 repository in ../data/Picture/matching/: small copies of the photos without location or other metadata, matches.json
