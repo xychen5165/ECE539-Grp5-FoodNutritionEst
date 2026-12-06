@@ -1,0 +1,229 @@
+{
+  "status": "completed",
+  "condition": "B18",
+  "changed_from": "B11 + food list (tapped visible foods + hidden-type items)",
+  "code_commit": "94249505a0853cef0494b183ef976c11ec246384",
+  "script_sha256": "86e99ec4783a78a84f6a0faf8d2fa37e24454d6e8618c29781da36ce64067956",
+  "model": "ViT-B-16",
+  "pretrained": "openai",
+  "settings": {
+    "variant": "B18",
+    "metadata": "/home/yuyf/cs539/b13-composition-20261130/incoming/dish_metadata_cafe1.csv",
+    "depth": "/home/yuyf/cs539/b18-tapped-20261205/checkout/data/splits/train_dev_depth_features.csv",
+    "self_test": false,
+    "image_root": "/home/yuyf/cs539/b6-inputs",
+    "artifact_root": "/home/yuyf/cs539/b11-clip-vitb16-20261129/features",
+    "output_root": "/home/yuyf/cs539/b18-tapped-20261205/run/results",
+    "clip_cache": "/home/yuyf/cs539/b11-clip-vitb16-20261129/clip-cache",
+    "reference_clip_cache": "/home/yuyf/cs539/b6-clip-cache",
+    "epochs": 30,
+    "warmup_epochs": 3,
+    "batch_size": 8,
+    "accumulation_steps": 4,
+    "head_lr": 0.001,
+    "clip_lr": 1e-05,
+    "weight_decay": 0.001,
+    "workers": 2,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "n_train": 2135,
+  "n_dev": 538,
+  "target_order": [
+    "mass_g",
+    "energy_kcal",
+    "protein_g",
+    "carbohydrate_g",
+    "fat_g"
+  ],
+  "train_mean": {
+    "mass_g": 219.07260131835938,
+    "energy_kcal": 255.86380004882812,
+    "protein_g": 18.404743194580078,
+    "carbohydrate_g": 19.220441818237305,
+    "fat_g": 12.718032836914062
+  },
+  "depth_names": [],
+  "n_ingredients": 191,
+  "hidden_type_ingredients": [
+    "watermelon",
+    "olive oil",
+    "pepperoni pizza",
+    "bell peppers",
+    "vinegar",
+    "garlic",
+    "pepper",
+    "salt",
+    "sugar",
+    "pepperoni",
+    "vegetable oil",
+    "buttermilk",
+    "butter",
+    "brown sugar"
+  ],
+  "parameter_counts": {
+    "selected_visual": 14570496,
+    "head": 115071
+  },
+  "inputs_sha256": {
+    "original": "e1e4b05826056fca4751779bfc3f7c843090a1ad1f3a790c789dc4aec78af774",
+    "crop": "881f933eff7b9e1af4dc98e5b2588293f874fd132d6aaa0d6e67d3ab4490bafd",
+    "metadata": "881df31f27c2343d0ce219964527e0796f6ddadd60701ce6840fa801e8c2a960",
+    "depth": "5cfce1a9d156e9211701536e7e266a0c48adc76c5da55f0ce90c0c299762fa05"
+  },
+  "environment": {
+    "python": "3.9.25",
+    "torch": "2.8.0+cu128",
+    "numpy": "2.0.2",
+    "platform": "Linux-5.14.0-687.15.1.el9_8.x86_64-x86_64-with-glibc2.34",
+    "cuda_device": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition"
+  },
+  "per_seed": {
+    "0": {
+      "checkpoint_reload_verified": true,
+      "best_epoch": 19,
+      "seconds": 570.2025674590841,
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 36.843,
+          "energy_kcal": 52.548,
+          "protein_g": 4.253,
+          "carbohydrate_g": 4.165,
+          "fat_g": 3.696
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 17.0,
+          "energy_kcal": 20.3,
+          "protein_g": 23.2,
+          "carbohydrate_g": 22.5,
+          "fat_g": 27.3
+        },
+        "normalized_nutrient_mae": 0.2359,
+        "normalized_nutrient_mae_95ci": [
+          0.2091,
+          0.2638
+        ]
+      },
+      "automatic_list": {
+        "items_kept_median": 1.0,
+        "true_visible_items_found": 0.2547,
+        "kept_items_that_are_true": 0.5508
+      },
+      "initial_branch_sha256_B6_recipe": "2abca65d784f54892a0b44b3aa9e3c57bb7cc53ddd69a37585aa684486411836",
+      "parameter_checks": {
+        "head_only_warmup_verified": true,
+        "frozen_visual_unchanged": true,
+        "text_tower_unchanged": true,
+        "selected_visual_updated": true
+      }
+    },
+    "1": {
+      "checkpoint_reload_verified": true,
+      "best_epoch": 23,
+      "seconds": 574.6999862310477,
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 37.867,
+          "energy_kcal": 55.193,
+          "protein_g": 4.235,
+          "carbohydrate_g": 4.295,
+          "fat_g": 3.756
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 17.4,
+          "energy_kcal": 21.3,
+          "protein_g": 23.1,
+          "carbohydrate_g": 23.2,
+          "fat_g": 27.8
+        },
+        "normalized_nutrient_mae": 0.2411,
+        "normalized_nutrient_mae_95ci": [
+          0.2115,
+          0.2688
+        ]
+      },
+      "automatic_list": {
+        "items_kept_median": 1.0,
+        "true_visible_items_found": 0.2407,
+        "kept_items_that_are_true": 0.5025
+      },
+      "initial_branch_sha256_B6_recipe": "e754e42c35fd80adc8d616e5dfceca414750be1cf317f63837eb65c218d557f2",
+      "parameter_checks": {
+        "head_only_warmup_verified": true,
+        "frozen_visual_unchanged": true,
+        "text_tower_unchanged": true,
+        "selected_visual_updated": true
+      }
+    },
+    "2": {
+      "checkpoint_reload_verified": true,
+      "best_epoch": 23,
+      "seconds": 574.0022566970438,
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 36.594,
+          "energy_kcal": 51.749,
+          "protein_g": 4.057,
+          "carbohydrate_g": 4.184,
+          "fat_g": 3.684
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 16.9,
+          "energy_kcal": 19.9,
+          "protein_g": 22.1,
+          "carbohydrate_g": 22.6,
+          "fat_g": 27.2
+        },
+        "normalized_nutrient_mae": 0.2325,
+        "normalized_nutrient_mae_95ci": [
+          0.2054,
+          0.2606
+        ]
+      },
+      "automatic_list": {
+        "items_kept_median": 1.0,
+        "true_visible_items_found": 0.2413,
+        "kept_items_that_are_true": 0.5084
+      },
+      "initial_branch_sha256_B6_recipe": "65fe316a19699a6a8544e3e26bf66d94f11824fdea10b79804df9b259cdf9343",
+      "parameter_checks": {
+        "head_only_warmup_verified": true,
+        "frozen_visual_unchanged": true,
+        "text_tower_unchanged": true,
+        "selected_visual_updated": true
+      }
+    }
+  },
+  "summary": {
+    "normalized_nutrient_mae_mean": 0.23650000000000002,
+    "normalized_nutrient_mae_std": 0.004331281565541543,
+    "other_lists": {
+      "auto": {
+        "normalized_nutrient_mae_mean": 0.5153,
+        "normalized_nutrient_mae_std": 0.013817742217887851
+      },
+      "auto-adds": {
+        "normalized_nutrient_mae_mean": 0.2555,
+        "normalized_nutrient_mae_std": 0.0012767145334803755
+      },
+      "menu65": {
+        "normalized_nutrient_mae_mean": 0.5049,
+        "normalized_nutrient_mae_std": 0.01122808977520219
+      },
+      "all": {
+        "normalized_nutrient_mae_mean": 0.5447000000000001,
+        "normalized_nutrient_mae_std": 0.01907642524164315
+      }
+    },
+    "seconds": 1728.1407781301532
+  }
+}

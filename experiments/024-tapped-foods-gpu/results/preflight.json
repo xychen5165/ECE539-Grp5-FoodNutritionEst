@@ -1,0 +1,52 @@
+{
+  "script": {
+    "path": "/home/yuyf/cs539/b18-tapped-20261205/source/B_nutrition_estimation/train_b18_tapped.py",
+    "sha256": "86e99ec4783a78a84f6a0faf8d2fa37e24454d6e8618c29781da36ce64067956",
+    "size": 35608
+  },
+  "depth": {
+    "path": "/home/yuyf/cs539/b18-tapped-20261205/checkout/data/splits/train_dev_depth_features.csv",
+    "sha256": "5cfce1a9d156e9211701536e7e266a0c48adc76c5da55f0ce90c0c299762fa05",
+    "size": 372902
+  },
+  "metadata": {
+    "path": "/home/yuyf/cs539/b13-composition-20261130/incoming/dish_metadata_cafe1.csv",
+    "sha256": "881df31f27c2343d0ce219964527e0796f6ddadd60701ce6840fa801e8c2a960",
+    "size": 2206282
+  },
+  "clip_original.npz": {
+    "path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/features/clip_original.npz",
+    "sha256": "e1e4b05826056fca4751779bfc3f7c843090a1ad1f3a790c789dc4aec78af774",
+    "size": 5638086
+  },
+  "clip_crop.npz": {
+    "path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/features/clip_crop.npz",
+    "sha256": "881f933eff7b9e1af4dc98e5b2588293f874fd132d6aaa0d6e67d3ab4490bafd",
+    "size": 5638070
+  },
+  "train": {
+    "path": "/home/yuyf/cs539/b18-tapped-20261205/source/data/splits/train.csv",
+    "sha256": "0fe38b0f6ff50e7031dea091da19675a76adfba533e44e2bff3276cd9e5b9fbd",
+    "size": 267716
+  },
+  "dev": {
+    "path": "/home/yuyf/cs539/b18-tapped-20261205/source/data/splits/dev.csv",
+    "sha256": "c6462b3444676502915de5606891b4fbe162e248e186c3df7d7bd4d7ee179a31",
+    "size": 66700
+  },
+  "clip_b16": {
+    "path": "/home/yuyf/cs539/b11-clip-vitb16-20261129/clip-cache/ViT-B-16.pt",
+    "sha256": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+    "size": 350837078
+  },
+  "clip_b32": {
+    "path": "/home/yuyf/cs539/b6-clip-cache/ViT-B-32.pt",
+    "sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+    "size": 353976522
+  },
+  "workspace_commit": "94249505a0853cef0494b183ef976c11ec246384",
+  "result_branch_commit": "4cabd8f4e0859da4868381bb0cebaccdbc14659f",
+  "checked_utc": "2026-12-05T18:54:59.384017+00:00",
+  "feature_reference": "experiments/013-b-clip-vitb16/feature-manifest.json (formal B11 ViT-B/16 features)",
+  "initial_audit_correction": "The first extra audit incorrectly compared B11 ViT-B/16 features against the old ViT-B/32 input preflight. No experiment inputs were changed. The correct formal B11 feature manifest matches both files exactly."
+}

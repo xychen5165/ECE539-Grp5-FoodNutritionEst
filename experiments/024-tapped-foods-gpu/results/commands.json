@@ -1,0 +1,68 @@
+[
+  {
+    "name": "self-test",
+    "cwd": "/home/yuyf/cs539/b18-tapped-20261205/source",
+    "command": "/home/yuyf/cs539/b6-env/bin/python -u -B B_nutrition_estimation/train_b18_tapped.py --self-test --metadata /home/yuyf/cs539/b13-composition-20261130/incoming/dish_metadata_cafe1.csv --depth /home/yuyf/cs539/b18-tapped-20261205/checkout/data/splits/train_dev_depth_features.csv",
+    "environment_overrides": {
+      "CUDA_VISIBLE_DEVICES": "0",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "HF_HUB_OFFLINE": "1",
+      "TRANSFORMERS_OFFLINE": "1"
+    },
+    "start_utc": "2026-12-05T18:56:44.899084+00:00",
+    "finish_utc": "2026-12-05T18:56:53.749848+00:00",
+    "returncode": 0
+  },
+  {
+    "name": "smoke-B18",
+    "cwd": "/home/yuyf/cs539/b18-tapped-20261205/source",
+    "command": "/home/yuyf/cs539/b6-env/bin/python -u -B B_nutrition_estimation/train_b18_tapped.py --variant B18 --image-root /home/yuyf/cs539/b6-inputs --artifact-root /home/yuyf/cs539/b11-clip-vitb16-20261129/features --clip-cache /home/yuyf/cs539/b11-clip-vitb16-20261129/clip-cache --reference-clip-cache /home/yuyf/cs539/b6-clip-cache --metadata /home/yuyf/cs539/b13-composition-20261130/incoming/dish_metadata_cafe1.csv --depth /home/yuyf/cs539/b18-tapped-20261205/checkout/data/splits/train_dev_depth_features.csv --output-root /home/yuyf/cs539/b18-tapped-20261205/run/smoke-B18 --batch-size 8 --accumulation-steps 4 --head-lr 0.001 --clip-lr 0.00001 --weight-decay 0.001 --workers 2 --epochs 1 --warmup-epochs 0 --seeds 0",
+    "environment_overrides": {
+      "CUDA_VISIBLE_DEVICES": "0",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "HF_HUB_OFFLINE": "1",
+      "TRANSFORMERS_OFFLINE": "1"
+    },
+    "start_utc": "2026-12-05T18:56:53.750538+00:00",
+    "finish_utc": "2026-12-05T18:57:57.426770+00:00",
+    "returncode": 0
+  },
+  {
+    "name": "full-B18",
+    "cwd": "/home/yuyf/cs539/b18-tapped-20261205/source",
+    "command": "/home/yuyf/cs539/b6-env/bin/python -u -B B_nutrition_estimation/train_b18_tapped.py --variant B18 --image-root /home/yuyf/cs539/b6-inputs --artifact-root /home/yuyf/cs539/b11-clip-vitb16-20261129/features --clip-cache /home/yuyf/cs539/b11-clip-vitb16-20261129/clip-cache --reference-clip-cache /home/yuyf/cs539/b6-clip-cache --metadata /home/yuyf/cs539/b13-composition-20261130/incoming/dish_metadata_cafe1.csv --depth /home/yuyf/cs539/b18-tapped-20261205/checkout/data/splits/train_dev_depth_features.csv --output-root /home/yuyf/cs539/b18-tapped-20261205/run/results --batch-size 8 --accumulation-steps 4 --head-lr 0.001 --clip-lr 0.00001 --weight-decay 0.001 --workers 2 --epochs 30 --warmup-epochs 3 --seeds 0 1 2",
+    "environment_overrides": {
+      "CUDA_VISIBLE_DEVICES": "0",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "HF_HUB_OFFLINE": "1",
+      "TRANSFORMERS_OFFLINE": "1"
+    },
+    "start_utc": "2026-12-05T18:57:57.427602+00:00",
+    "finish_utc": "2026-12-05T19:26:55.289818+00:00",
+    "returncode": 0
+  },
+  {
+    "name": "paired_B18_vs_B11",
+    "cwd": "/home/yuyf/cs539/b18-tapped-20261205/checkout",
+    "command": "/home/yuyf/cs539/b6-env/bin/python -B B_nutrition_estimation/train_ingredient_head.py --compare experiments/024-tapped-foods-gpu/results/B18 experiments/013-b-clip-vitb16/results/B11",
+    "start_utc": "2026-12-05T19:26:55.293919+00:00",
+    "finish_utc": "2026-12-05T19:26:56.474374+00:00",
+    "returncode": 0
+  },
+  {
+    "name": "paired_B18-auto_vs_B11",
+    "cwd": "/home/yuyf/cs539/b18-tapped-20261205/checkout",
+    "command": "/home/yuyf/cs539/b6-env/bin/python -B B_nutrition_estimation/train_ingredient_head.py --compare experiments/024-tapped-foods-gpu/results/B18-auto experiments/013-b-clip-vitb16/results/B11",
+    "start_utc": "2026-12-05T19:26:56.474717+00:00",
+    "finish_utc": "2026-12-05T19:26:57.646146+00:00",
+    "returncode": 0
+  },
+  {
+    "name": "paired_B18-auto-adds_vs_B11",
+    "cwd": "/home/yuyf/cs539/b18-tapped-20261205/checkout",
+    "command": "/home/yuyf/cs539/b6-env/bin/python -B B_nutrition_estimation/train_ingredient_head.py --compare experiments/024-tapped-foods-gpu/results/B18-auto-adds experiments/013-b-clip-vitb16/results/B11",
+    "start_utc": "2026-12-05T19:26:57.646487+00:00",
+    "finish_utc": "2026-12-05T19:26:58.822553+00:00",
+    "returncode": 0
+  }
+]
