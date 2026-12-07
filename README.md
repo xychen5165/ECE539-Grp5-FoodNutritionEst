@@ -6,7 +6,7 @@ ECE 539 Fall 2026, Group 5: Photo-Based Daily Nutrition and Gordon Meal Planning
 
 Start with [Final results and pipeline demo](final/Final_results_with_Pipeline_demo.ipynb).
 
-**[Open the notebook in Google Colab](https://colab.research.google.com/drive/1ivw8bR8PQGvEf3Otj5Og4Mhdnrrmkgte)**
+**[Open the notebook in Google Colab]([https://colab.research.google.com/drive/1ivw8bR8PQGvEf3Otj5Og4Mhdnrrmkgte](https://colab.research.google.com/github/xychen5165/ECE539-Grp5-FoodNutritionEst/blob/main/你的路径/Final_results_with_Pipeline_demo.ipynb))**
 
 This opens the shared Drive copy. If the Colab link does not load, [open or download the notebook from Google Drive](https://drive.google.com/file/d/1ivw8bR8PQGvEf3Otj5Og4Mhdnrrmkgte/view), then upload the `.ipynb` file through Colab's **File > Upload notebook**. Sign in to Google if prompted. The shared file must be accessible to your account; save a copy to your own Drive before editing.
 
