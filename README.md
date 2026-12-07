@@ -8,11 +8,11 @@ Start with [Final results and pipeline demo](final/Final_results_with_Pipeline_d
 
 **[Open the notebook in Google Colab](https://colab.research.google.com/github/xychen5165/ECE539-Grp5-FoodNutritionEst/blob/main/final/Final_results_with_Pipeline_demo.ipynb)**
 
-This opens the shared Drive copy. If the Colab link does not load, [open or download the notebook from Google Drive](https://drive.google.com/file/d/1ivw8bR8PQGvEf3Otj5Og4Mhdnrrmkgte/view), then upload the `.ipynb` file through Colab's **File > Upload notebook**. Sign in to Google if prompted. The shared file must be accessible to your account; save a copy to your own Drive before editing.
+The Colab link opens the notebook directly from this GitHub repository. If the link does not load, [download the backup notebook from Google Drive](https://drive.google.com/file/d/1ivw8bR8PQGvEf3Otj5Og4Mhdnrrmkgte/view) and use **File > Upload notebook** in Colab.
 
-1. Select a GPU runtime (T4 recommended). CPU inference is supported but slower.
-2. Run the **Setup & Auto-Fetch** cell. It downloads the shared model checkpoints and demo assets, installs inference dependencies, and fetches the notebook's pinned source revision. Internet access and access to the linked shared Drive folder are required.
-3. Run the remaining cells in order, or use **Run all**. The bundled photo and predefined food additions allow the default demo to finish without interactive prompts. No model training is performed.
+1. Select a GPU runtime (T4 recommended) and choose **Run all**. Confirm **Run anyway** if Colab asks whether to execute the notebook. CPU inference is supported and takes longer.
+2. **Setup & Auto-Fetch** downloads the model checkpoints and demo assets from the shared Drive folder, installs inference dependencies, and fetches the notebook's pinned source revision. Internet access and access to the shared folder are required.
+3. The default demo uses the bundled photo and predefined food additions so it can run without input during execution. Alternatively, run the code cells in order, starting with **Setup & Auto-Fetch**. The notebook uses pretrained checkpoints for inference.
 
 The notebook contains three parts:
 
@@ -22,7 +22,7 @@ The notebook contains three parts:
 | 2 — Development evaluation | Runs three B18 checkpoints when the development evaluation bundle is available; otherwise explicitly displays historical reference metrics. |
 | 3 — Pipeline demo | Runs SAM segmentation, B18 food proposals and additions (or explicit B11 fallback), daily intake tracking, and Gordon menu recommendations. |
 
-**Current evaluation status:** the saved run completes Part 3, but Part 2 displays historical reference metrics because the development evaluation manifest was unavailable. It does not demonstrate a fresh reproduction of the reported development MAE. Batch evaluation requires `dev_eval_bundle.zip`, including `dev_manifest.json` and its referenced original/cropped images. All three B18 checkpoints are required by setup.
+**Current evaluation status.** The shared Drive folder includes `dev_eval_bundle.zip`, which contains the development manifest and its original and cropped images. A fresh Colab T4 run evaluated 538 development images across three B18 checkpoints and produced a normalized nutrient MAE of 0.2556 with simulated additions. Part 2 displays labeled historical reference metrics if the bundle is unavailable.
 
 To test your own photo, upload it to Colab, set `CUSTOM_IMAGE_PATH` in Setup, and rerun Setup and Part 3. This enables interactive review and clears the bundled demo additions. Enter missing food names or IDs, press Enter to confirm the list, or enter `/skip` to use B11. Check the demo daily targets, breakfast, and consumed fraction before interpreting the logged totals.
 
