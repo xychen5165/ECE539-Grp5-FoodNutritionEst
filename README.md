@@ -2,6 +2,30 @@
 
 ECE 539 Fall 2026, Group 5: Photo-Based Daily Nutrition and Gordon Meal Planning.
 
+## Setup & Run
+
+Start with [Final results and pipeline demo](final/Final_results_with_Pipeline_demo.ipynb).
+
+**[Open the notebook in Google Colab](https://colab.research.google.com/github/xychen5165/ECE539-Grp5-FoodNutritionEst/blob/main/final/Final_results_with_Pipeline_demo.ipynb)**
+
+1. Select a GPU runtime (T4 recommended). CPU inference is supported but slower.
+2. Run the **Setup & Auto-Fetch** cell. It downloads the shared model checkpoints and demo assets, installs inference dependencies, and fetches the notebook's pinned source revision. Internet access and access to the linked shared Drive folder are required.
+3. Run the remaining cells in order, or use **Run all**. The bundled photo and predefined food additions allow the default demo to finish without interactive prompts. No model training is performed.
+
+The notebook contains three parts:
+
+| Part | What it does |
+|---|---|
+| 1 — Training curves | Displays saved training logs and development-error curves. |
+| 2 — Development evaluation | Runs three B18 checkpoints when the development evaluation bundle is available; otherwise explicitly displays historical reference metrics. |
+| 3 — Pipeline demo | Runs SAM segmentation, B18 food proposals and additions (or explicit B11 fallback), daily intake tracking, and Gordon menu recommendations. |
+
+**Current evaluation status:** the saved run completes Part 3, but Part 2 displays historical reference metrics because the development evaluation manifest was unavailable. It does not demonstrate a fresh reproduction of the reported development MAE. Batch evaluation requires `dev_eval_bundle.zip`, including `dev_manifest.json` and its referenced original/cropped images. All three B18 checkpoints are required by setup.
+
+To test your own photo, upload it to Colab, set `CUSTOM_IMAGE_PATH` in Setup, and rerun Setup and Part 3. This enables interactive review and clears the bundled demo additions. Enter missing food names or IDs, press Enter to confirm the list, or enter `/skip` to use B11. Check the demo daily targets, breakfast, and consumed fraction before interpreting the logged totals.
+
+Part 3 uses a saved menu snapshot when available; otherwise it requests the Gordon menu for the configured `DEMO_DATE` and `MENU_MEAL`. The default date is December 6, 2026. Change these settings to request a different menu. Results are saved under `ASSETS_DIR/runs/`, including the mask, crop, intake database, menu, recommendations, and pipeline summary.
+
 ## Goal and current status
 
 Based on our November 1, 2026 proposal, we plan to build a system that estimates meal nutrients from photos, tracks user-confirmed intake against editable daily targets, and recommends Gordon meals based on remaining needs and dietary preferences. Nutrition5k supplies photo-regression data; Gordon's published menu supplies serving and nutrition data for recommendations.
@@ -46,7 +70,7 @@ docs/                     Architecture, work plan, development log, and referenc
 
 Add `app/` when product development starts and `tests/` alongside implementation checks.
 
-## Setup and run
+## Earlier training and data preparation scripts
 
 Python 3.13. Data stays outside the repository, in `data/` next to the repository folder (`c:\Projects\data\nutrition5k`); scripts look there by default or take `--data-root`.
 
