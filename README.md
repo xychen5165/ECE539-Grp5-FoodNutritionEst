@@ -64,6 +64,7 @@ Pipeline, in order (run from the repository folder with `.venv/Scripts/python`):
 | Median baseline | `B_nutrition_estimation/baseline_median.py` | [experiments/001-median-baseline](experiments/001-median-baseline/README.md) |
 | CLIP features | `B_nutrition_estimation/extract_clip_features.py` | 512 numbers per photo, outside Git ([details](B_nutrition_estimation/README.md#clip-features)) |
 | Regression head | `B_nutrition_estimation/train_head.py --model mlp --loss l1` | [experiments/002-clip-head-original](experiments/002-clip-head-original/README.md) |
+| Ingredient-composition head | `B_nutrition_estimation/train_ingredient_head.py --mode composition --ingredient-weight 0.1` | [experiments/016-ingredient-composition](experiments/016-ingredient-composition/README.md) |
 
 ## Reproducibility and delivery
 

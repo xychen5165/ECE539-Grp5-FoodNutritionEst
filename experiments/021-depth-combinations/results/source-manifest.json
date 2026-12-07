@@ -1,0 +1,18 @@
+{
+  "experiments/019-similar-dish-lookup/code/export_b11_features.py": {
+    "sha256": "4625361183c9ae0fb5ad4356ed1783f4c30db34b06964a938cdda16b467b6ac1",
+    "bytes": 9509
+  },
+  "experiments/021-depth-combinations/code/train_b15_depth.py": {
+    "sha256": "64e590c37e4f2bab4861f4d23f7030f19bb0a0fac095ad00f48841ea4741094a",
+    "bytes": 34305
+  },
+  "data/splits/train_dev_depth_features.csv": {
+    "sha256": "5cfce1a9d156e9211701536e7e266a0c48adc76c5da55f0ce90c0c299762fa05",
+    "bytes": 372902
+  },
+  "data/splits/train_sequence_pairs.csv": {
+    "sha256": "1bffefc4154216adababcecbfffd252834dd020af1681f3c19c420830aa408b8",
+    "bytes": 133899
+  }
+}

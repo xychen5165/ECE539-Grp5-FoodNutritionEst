@@ -1,0 +1,66 @@
+{
+  "environment": {
+    "python": "3.10.12",
+    "numpy": "2.2.6",
+    "torch": "2.14.1"
+  },
+  "steps": [
+    {
+      "run": "B15",
+      "reference": "B11",
+      "command": [
+        "/Users/yifei/cs539/project/ECE539-Grp5-FoodNutritionEst/.venv/bin/python",
+        "-B",
+        "B_nutrition_estimation/train_ingredient_head.py",
+        "--compare",
+        "experiments/021-depth-combinations/results/B15",
+        "experiments/013-b-clip-vitb16/results/B11"
+      ],
+      "cwd": "/Users/yifei/cs539/project/ECE539-Grp5-FoodNutritionEst-depth-runs-results",
+      "output": "paired_B15_vs_B11.json",
+      "started_utc": "2026-12-04T22:44:15.039071+00:00",
+      "finished_utc": "2026-12-04T22:44:20.813660+00:00",
+      "exit_code": 0,
+      "stderr": "",
+      "status": "completed"
+    },
+    {
+      "run": "B16",
+      "reference": "B15",
+      "command": [
+        "/Users/yifei/cs539/project/ECE539-Grp5-FoodNutritionEst/.venv/bin/python",
+        "-B",
+        "B_nutrition_estimation/train_ingredient_head.py",
+        "--compare",
+        "experiments/021-depth-combinations/results/B16",
+        "experiments/021-depth-combinations/results/B15"
+      ],
+      "cwd": "/Users/yifei/cs539/project/ECE539-Grp5-FoodNutritionEst-depth-runs-results",
+      "output": "paired_B16_vs_B15.json",
+      "started_utc": "2026-12-04T22:44:20.814407+00:00",
+      "finished_utc": "2026-12-04T22:44:22.353264+00:00",
+      "exit_code": 0,
+      "stderr": "",
+      "status": "completed"
+    },
+    {
+      "run": "B17",
+      "reference": "B15",
+      "command": [
+        "/Users/yifei/cs539/project/ECE539-Grp5-FoodNutritionEst/.venv/bin/python",
+        "-B",
+        "B_nutrition_estimation/train_ingredient_head.py",
+        "--compare",
+        "experiments/021-depth-combinations/results/B17",
+        "experiments/021-depth-combinations/results/B15"
+      ],
+      "cwd": "/Users/yifei/cs539/project/ECE539-Grp5-FoodNutritionEst-depth-runs-results",
+      "output": "paired_B17_vs_B15.json",
+      "started_utc": "2026-12-04T22:44:22.353843+00:00",
+      "finished_utc": "2026-12-04T22:44:23.906336+00:00",
+      "exit_code": 0,
+      "stderr": "",
+      "status": "completed"
+    }
+  ]
+}

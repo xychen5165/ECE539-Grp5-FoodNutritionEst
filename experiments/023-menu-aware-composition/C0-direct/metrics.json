@@ -1,0 +1,100 @@
+{
+  "condition": "C0-direct",
+  "menu_size": 65,
+  "train_mean": {
+    "mass_g": 219.07259953161594,
+    "energy_kcal": 255.86379957845384,
+    "protein_g": 18.4047437470726,
+    "carbohydrate_g": 19.22044234192037,
+    "fat_g": 12.718032740046874
+  },
+  "per_seed": {
+    "0": {
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 49.089,
+          "energy_kcal": 72.616,
+          "protein_g": 6.831,
+          "carbohydrate_g": 6.618,
+          "fat_g": 5.377
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 22.6,
+          "energy_kcal": 28.0,
+          "protein_g": 37.3,
+          "carbohydrate_g": 35.7,
+          "fat_g": 39.8
+        },
+        "normalized_nutrient_mae": 0.3555,
+        "normalized_nutrient_mae_95ci": [
+          0.316,
+          0.4023
+        ]
+      },
+      "best_epoch": 24
+    },
+    "1": {
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 50.209,
+          "energy_kcal": 73.007,
+          "protein_g": 6.957,
+          "carbohydrate_g": 6.623,
+          "fat_g": 5.282
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 23.1,
+          "energy_kcal": 28.1,
+          "protein_g": 38.0,
+          "carbohydrate_g": 35.7,
+          "fat_g": 39.1
+        },
+        "normalized_nutrient_mae": 0.3558,
+        "normalized_nutrient_mae_95ci": [
+          0.3128,
+          0.4051
+        ]
+      },
+      "best_epoch": 27
+    },
+    "2": {
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 48.337,
+          "energy_kcal": 72.037,
+          "protein_g": 6.773,
+          "carbohydrate_g": 6.623,
+          "fat_g": 5.355
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 22.3,
+          "energy_kcal": 27.8,
+          "protein_g": 36.9,
+          "carbohydrate_g": 35.7,
+          "fat_g": 39.6
+        },
+        "normalized_nutrient_mae": 0.3538,
+        "normalized_nutrient_mae_95ci": [
+          0.3103,
+          0.4039
+        ]
+      },
+      "best_epoch": 12
+    }
+  },
+  "summary": {
+    "normalized_nutrient_mae_mean": 0.355,
+    "normalized_nutrient_mae_std": 0.0011,
+    "mae_mass_g_mean": 49.21,
+    "mae_energy_kcal_mean": 72.55,
+    "mae_protein_g_mean": 6.85,
+    "mae_carbohydrate_g_mean": 6.62,
+    "mae_fat_g_mean": 5.34
+  }
+}

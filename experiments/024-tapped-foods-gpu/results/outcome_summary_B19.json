@@ -1,0 +1,143 @@
+{
+  "B19": {
+    "B19": {
+      "normalized_nutrient_mae_mean": 0.23086666666666666,
+      "normalized_nutrient_mae_std": 0.004147690120215505,
+      "other_lists": {
+        "auto": {
+          "normalized_nutrient_mae_mean": 0.5185666666666667,
+          "normalized_nutrient_mae_std": 0.03762397285419674
+        },
+        "auto-adds": {
+          "normalized_nutrient_mae_mean": 0.2531666666666667,
+          "normalized_nutrient_mae_std": 0.005034216258101502
+        },
+        "menu65": {
+          "normalized_nutrient_mae_mean": 0.4992666666666667,
+          "normalized_nutrient_mae_std": 0.004400378771575611
+        },
+        "all": {
+          "normalized_nutrient_mae_mean": 0.5357666666666666,
+          "normalized_nutrient_mae_std": 0.00896344427847541
+        }
+      },
+      "seconds": 1729.1292912489735
+    },
+    "B19-auto": {
+      "normalized_nutrient_mae_mean": 0.5185666666666667,
+      "normalized_nutrient_mae_std": 0.03762397285419674
+    },
+    "B19-auto-adds": {
+      "normalized_nutrient_mae_mean": 0.2531666666666667,
+      "normalized_nutrient_mae_std": 0.005034216258101502
+    },
+    "B19-menu65": {
+      "normalized_nutrient_mae_mean": 0.4992666666666667,
+      "normalized_nutrient_mae_std": 0.004400378771575611
+    },
+    "B19-all": {
+      "normalized_nutrient_mae_mean": 0.5357666666666666,
+      "normalized_nutrient_mae_std": 0.00896344427847541
+    }
+  },
+  "references": {
+    "B11": {
+      "normalized_nutrient_mae_mean": 0.2778333333333333,
+      "normalized_nutrient_mae_std": 0.00020816659994661257,
+      "seconds": 1634.2007660819218
+    },
+    "B15": {
+      "normalized_nutrient_mae_mean": 0.27049999999999996,
+      "normalized_nutrient_mae_std": 0.0008185352771872396,
+      "seconds": 1678.7166313560447
+    },
+    "B16": {
+      "normalized_nutrient_mae_mean": 0.26853333333333335,
+      "normalized_nutrient_mae_std": 0.0006110100926607659,
+      "seconds": 1687.82042590098
+    },
+    "B18": {
+      "normalized_nutrient_mae_mean": 0.23650000000000002,
+      "normalized_nutrient_mae_std": 0.004331281565541543,
+      "other_lists": {
+        "auto": {
+          "normalized_nutrient_mae_mean": 0.5153,
+          "normalized_nutrient_mae_std": 0.013817742217887851
+        },
+        "auto-adds": {
+          "normalized_nutrient_mae_mean": 0.2555,
+          "normalized_nutrient_mae_std": 0.0012767145334803755
+        },
+        "menu65": {
+          "normalized_nutrient_mae_mean": 0.5049,
+          "normalized_nutrient_mae_std": 0.01122808977520219
+        },
+        "all": {
+          "normalized_nutrient_mae_mean": 0.5447000000000001,
+          "normalized_nutrient_mae_std": 0.01907642524164315
+        }
+      },
+      "seconds": 1728.1407781301532
+    }
+  },
+  "paired": {
+    "B15": {
+      "0": {
+        "delta": -0.0376,
+        "ci95": [
+          -0.0608,
+          -0.0169
+        ],
+        "favors_a": true
+      },
+      "1": {
+        "delta": -0.0368,
+        "ci95": [
+          -0.0623,
+          -0.0152
+        ],
+        "favors_a": true
+      },
+      "2": {
+        "delta": -0.0444,
+        "ci95": [
+          -0.0686,
+          -0.022
+        ],
+        "favors_a": true
+      }
+    },
+    "B16": {
+      "0": {
+        "delta": -0.0373,
+        "ci95": [
+          -0.0597,
+          -0.0153
+        ],
+        "favors_a": true
+      },
+      "1": {
+        "delta": -0.034,
+        "ci95": [
+          -0.056,
+          -0.0133
+        ],
+        "favors_a": true
+      },
+      "2": {
+        "delta": -0.0417,
+        "ci95": [
+          -0.0653,
+          -0.0195
+        ],
+        "favors_a": true
+      }
+    }
+  },
+  "checks_passed": true,
+  "protected_existing_files": 195,
+  "B18_preserved": true,
+  "branch": "024-tapped-foods-results",
+  "github_commit": false,
+  "github_push": false
+}

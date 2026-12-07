@@ -1,0 +1,144 @@
+{
+  "B18": {
+    "B18": {
+      "normalized_nutrient_mae_mean": 0.23650000000000002,
+      "normalized_nutrient_mae_std": 0.004331281565541543,
+      "other_lists": {
+        "auto": {
+          "normalized_nutrient_mae_mean": 0.5153,
+          "normalized_nutrient_mae_std": 0.013817742217887851
+        },
+        "auto-adds": {
+          "normalized_nutrient_mae_mean": 0.2555,
+          "normalized_nutrient_mae_std": 0.0012767145334803755
+        },
+        "menu65": {
+          "normalized_nutrient_mae_mean": 0.5049,
+          "normalized_nutrient_mae_std": 0.01122808977520219
+        },
+        "all": {
+          "normalized_nutrient_mae_mean": 0.5447000000000001,
+          "normalized_nutrient_mae_std": 0.01907642524164315
+        }
+      },
+      "seconds": 1728.1407781301532
+    },
+    "B18-auto": {
+      "normalized_nutrient_mae_mean": 0.5153,
+      "normalized_nutrient_mae_std": 0.013817742217887851
+    },
+    "B18-auto-adds": {
+      "normalized_nutrient_mae_mean": 0.2555,
+      "normalized_nutrient_mae_std": 0.0012767145334803755
+    },
+    "B18-menu65": {
+      "normalized_nutrient_mae_mean": 0.5049,
+      "normalized_nutrient_mae_std": 0.01122808977520219
+    },
+    "B18-all": {
+      "normalized_nutrient_mae_mean": 0.5447000000000001,
+      "normalized_nutrient_mae_std": 0.01907642524164315
+    }
+  },
+  "references": {
+    "B11": {
+      "normalized_nutrient_mae_mean": 0.2778333333333333,
+      "normalized_nutrient_mae_std": 0.00020816659994661257,
+      "seconds": 1634.2007660819218
+    },
+    "B15": {
+      "normalized_nutrient_mae_mean": 0.27049999999999996,
+      "normalized_nutrient_mae_std": 0.0008185352771872396,
+      "seconds": 1678.7166313560447
+    },
+    "B16": {
+      "normalized_nutrient_mae_mean": 0.26853333333333335,
+      "normalized_nutrient_mae_std": 0.0006110100926607659,
+      "seconds": 1687.82042590098
+    }
+  },
+  "paired": {
+    "B18": {
+      "0": {
+        "delta": -0.0417,
+        "ci95": [
+          -0.0709,
+          -0.015
+        ],
+        "favors_a": true
+      },
+      "1": {
+        "delta": -0.0367,
+        "ci95": [
+          -0.0613,
+          -0.0145
+        ],
+        "favors_a": true
+      },
+      "2": {
+        "delta": -0.0455,
+        "ci95": [
+          -0.0702,
+          -0.0227
+        ],
+        "favors_a": true
+      }
+    },
+    "B18-auto": {
+      "0": {
+        "delta": 0.2269,
+        "ci95": [
+          0.1798,
+          0.2822
+        ],
+        "favors_a": false
+      },
+      "1": {
+        "delta": 0.2531,
+        "ci95": [
+          0.205,
+          0.3026
+        ],
+        "favors_a": false
+      },
+      "2": {
+        "delta": 0.2324,
+        "ci95": [
+          0.1936,
+          0.2729
+        ],
+        "favors_a": false
+      }
+    },
+    "B18-auto-adds": {
+      "0": {
+        "delta": -0.0235,
+        "ci95": [
+          -0.0512,
+          0.0033
+        ],
+        "favors_a": false
+      },
+      "1": {
+        "delta": -0.0212,
+        "ci95": [
+          -0.0424,
+          0.0006
+        ],
+        "favors_a": false
+      },
+      "2": {
+        "delta": -0.0222,
+        "ci95": [
+          -0.0465,
+          0.0001
+        ],
+        "favors_a": false
+      }
+    }
+  },
+  "checks_passed": true,
+  "protected_files": 113,
+  "branch": "024-tapped-foods-results",
+  "github_push": false
+}

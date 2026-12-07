@@ -82,6 +82,8 @@ No dish has both flags.
 | `plate_links.csv` | Every same-plate link, the method that found it (`found_by`), and its evidence |
 | `plate_pair_review.html` | Photo pairs side by side for checking grouping by eye; shows whether the combined grouping links each pair (open in a browser; photos load online) |
 | `summary.json` | Counts, settings and file fingerprints (hashes) |
+| `train_dev_depth_features.csv` | 16 height and volume numbers per training and development dish from Nutrition5k's overhead depth images (experiment 020; used by 021). Empty for `dish_1564159636`, whose depth file is empty in the dataset. Test dishes are not included |
+| `train_sequence_pairs.csv` | 2,312 before → after photo pairs of the same plate inside `train.csv` (each photo linked to the photo it was built from, calorie-lens's method; reproduces calorie-lens's groups exactly). Used only as an extra training signal (experiment 018). Rebuild: `python B_nutrition_estimation/plate_sequences.py` |
 
 ## Rebuild
 

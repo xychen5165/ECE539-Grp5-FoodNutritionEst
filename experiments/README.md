@@ -1,68 +1,125 @@
 # Experiments
 
-Keep each experiment's settings, optional notebook, and small results together. Use names such as `001-baseline` and `002-<technical-change>` once the experiment is defined.
+All Part B experiments in one place: what each one tested, who ran it, and what it found. Each folder holds the full record; this page is the overview.
 
-Copy [run-template.md](run-template.md) into the experiment directory as a run record. For repeated runs, use distinct run IDs and separate result paths. Update this index with links, status, and a short verified conclusion.
+**How to read the numbers.** Every score is the **normalized nutrient error** on the development split (538 dishes, 182 plate groups): for energy, protein, carbohydrate and fat, the average error divided by a typical dish's amount (training average), averaged over the four. Read it as a fraction of a typical dish: 0.737 ≈ 74% off; lower is better. Mass is reported separately. "±" is the standard deviation over three training seeds. The test split has not been used by any experiment.
 
-Shared implementation belongs in `src/`. Notebooks and configuration files are optional; exact reproducible settings and commands are required for reported results. Store large artifacts externally and document access.
+**Folders vs. "B" labels.** Folders are numbered 001–016. Model variants inside them are labelled B0–B12: for example, folder 005 contains B0–B3.
 
-The evaluation plan includes a training-set median baseline, an original-versus-SAM-masked image comparison, and joint meal ranking versus protein-only ranking. See the [evaluation plan](../docs/architecture.md#training-and-evaluation). Add run records and measured results here as experiments are executed.
+## All experiments, by person
 
-## Index
+### xychen5165
 
-| Run | Status | Result (development split) |
+Data splits, photo pipeline, baseline, first CLIP models, ingredient-composition pilot.
+
+| Folder | Variant | What it tests | Score | Verdict |
+|---|---|---|---|---|
+| [001](001-median-baseline/README.md) | Baseline | Guess the training median for every dish; no photo | 0.737 (95% interval 0.672–0.812) | Reference: any model must beat it. Energy error 172.1 kcal |
+| [002](002-clip-head-original/README.md) | — | Frozen CLIP ViT-B/32 features of the original photo → small network (also linear model, squared loss) | 0.360 ± 0.009 | Halves the baseline error. Linear 0.397; squared loss 0.372 |
+| [003](003-regularization/README.md) | — | Weight decay × dropout grid for 002 | 0.354 ± 0.002 | Gain within noise; dropout 0.5 + weight decay 0.001 adopted as default |
+| [016](016-ingredient-composition/README.md) | — | Predict total mass + each ingredient's share, then nutrients from Nutrition5k's per-gram table (pilot on 002's frozen features) | 0.338 ± 0.004 | Better than the matched direct head (0.355) in 2 of 3 seeds; no gain when applied to B11 (017) |
+| [017](017-b13-composition/README.md) | B13 | B11 with the composition head from 016 (mass + ingredient shares; weight 0.1); run by YifeiDorthy | 0.2819 ± 0.0023 | No gain over B11 (0.2778); all paired intervals include zero. Recognizes ingredients better than 016, but the totals do not improve |
+| [018](018-sequential-differences/README.md) | B14 | Extra training signal from before-and-after photos of the same plate (change in labels, added ingredients; calorie-lens pairs). Pilot on frozen features, then on B11 (B14, run by YifeiDorthy) | Pilot 0.353 (matched 0.355); B14 0.2905 ± 0.0010 | No gain: pilot within noise; B14 worse than B11 (clearly in 2 of 3 seeds) and no more consistent on before → after pairs |
+| [019](019-similar-dish-lookup/README.md) | — | Average the labels of the 10 most similar training photos (frozen features); alone and blended into B11 | Lookup alone 0.419; B11 + 25% lookup 0.2847 | No gain: finds the right kind of food but copies other plates' amounts. B11 + 25% is worse in 2 of 3 seeds; also no gain with B11's and B15's trained features (021) |
+| [020](020-depth-volume/README.md) | — | Add 16 height and volume numbers from Nutrition5k's overhead depth images to 002's frozen features (pilot) | 0.347 (CLIP only 0.355; depth only 0.576) | Small gain in all 3 seeds (clear in 1), mostly mass; big plates still underestimated. Research only: phone photos have no depth |
+| [021](021-depth-combinations/README.md) | B15–B17 | Depth on B11 (B15), plus the ingredient answer (B16) or before → after pairs (B17); run by YifeiDorthy | B15 0.2705 ± 0.0008; B16 0.2686 ± 0.0006; B17 0.2838 ± 0.0020 | Depth: small gain over B11 (all 3 seeds, intervals include zero), mostly mass; full plates still underestimated. B16 about equal to B15; B17 worse. Lookups on the trained features (019 lookup; ingredients + lookup) do not help. Research only: phone photos have no depth |
+| [022](022-gordon-menu-match/README.md) | — | App-side fix for hidden fat: CLIP picks today's Gordon menu items from the photo, nutrients come from Gordon's recipe values | Main food in CLIP's top 5 of a 65-item list: 72% (single foods 90%, mixed plates 54%), on Nutrition5k photos | Prototype; end-to-end accuracy at Gordon needs weighed Gordon photos; needs team agreement |
+| [023](023-menu-aware-composition/README.md) | — | Mass × shares of the items on a known list (pilot on frozen features): the day's 65-item menu, the items the user taps, or items guessed automatically | Menu 0.337; tapped visible items **0.290**; automatic 0.458 (direct 0.355, 016 composition 0.338) | Knowing which foods are on the plate clearly lowers the error (all 3 seeds), including fat; a menu alone does not, and automatic item guessing with frozen features is too weak. Next: on B11 (GPU) |
+| [024](024-tapped-foods-gpu/README.md) | B18–B19 | 023's food list on B11 (B18) and on B11 + depth (B19), with the model's own food guess; scored with tapped, automatic, automatic + user additions, menu-only and no list | B18 tapped 0.2365 ± 0.0043; B19 tapped 0.2309 ± 0.0041; suggest + user adds 0.2555 / 0.2532; automatic 0.52 | Tapped foods lower the error in all seeds (vs B11, B15, B16). Suggest + add is borderline (intervals touch zero): the guess finds only 25% of the foods. Without a list, worse. Depth adds little |
+| [025](025-automatic-food-list/README.md) | — | Photo-only food list: the model's own food guess used softly, with the menu, or as a list trained on its own guesses (pilot on frozen features) | Best 0.335 (no list 0.338) | No gain: a guess from the same photo adds no information. The guess is still useful as a suggestion list for the user |
+
+### Tardirisu
+
+Connecting part A to part B, and input variants B0–B5 (Google Colab).
+
+| Folder | Variant | What it tests | Score | Verdict |
+|---|---|---|---|---|
+| [004](004-ab-integration/README.md) | — | Does part A's output plug into part B? (9-photo smoke test) | — | Interface works; no accuracy claim |
+| [005](005-b-input-comparison/README.md) | B0 | Original photo (re-run of 002/003's setup) | 0.3423 ± 0.0014 | Reference for B1–B4 |
+|  | B1 | Grey-masked photo only | 0.3615 ± 0.0025 | Worse than B0 |
+|  | B2 | Original + grey-masked photo | 0.3390 ± 0.0008 | Recovers B1's loss; not clearly better than B0 |
+|  | B3 | B2 + eight mask shape values | 0.3384 ± 0.0022 | Not clearly better than B0 or B2 |
+| [006](006-b-natural-crop/README.md) | B4 | Original + natural crop around the food (mask box + 10% margin) | 0.3255 ± 0.0020 | Clearly better than B0 in all 3 seeds; better than B2 in 1 of 3 |
+| [007](007-b-partial-clip-finetune/README.md) | B5 | B4 + CLIP's last block trainable | 0.3169 ± 0.0048 | Better than B4 in 1 of 3 seeds |
+
+### YifeiDorthy
+
+CLIP adaptation, loss and encoder variants B6–B12, error analysis (server), and part A.
+
+| Folder | Variant | What it tests | Score | Verdict |
+|---|---|---|---|---|
+| [008](008-b-two-block-clip/README.md) | B6 | Last two CLIP blocks trainable | 0.2996 ± 0.0017 | Clearly better than B4 and B5 in all six comparisons |
+| [009](009-b-full-visual-clip/README.md) | B7 | All of CLIP's image part trainable | 0.2994 ± 0.0018 | No reliable gain over B6 |
+| [010](010-b-gated-residual/README.md) | B8 | Gated fusion of the two views, CLIP frozen | 0.3307 ± 0.0027 | No gain over B4 |
+| [011](011-b-log-huber/README.md) | B9 | B8 + log targets and Huber loss | 0.3435 ± 0.0019 | No gain over B8 |
+| [012](012-b-energy-consistency/README.md) | B10 | B9 + penalty when energy ≠ 9·fat + 4·carbohydrate + 4·protein | 0.3428 ± 0.0025 | Slightly lower than B9; inconclusive |
+| [013](013-b-clip-vitb16/README.md) | **B11** | Official CLIP **ViT-B/16**, last two blocks trainable, original + crop | **0.2778 ± 0.0002** | **Best single model**; better than B6 in all 3 seeds (about 7% lower) |
+| [014](014-b-mass-density/README.md) | B12 | Predict mass × nutrients per gram, with an auxiliary density loss | 0.2790 ± 0.0045 | No reliable gain over B11 |
+| [015](015-b-dev-error-analysis/README.md) | — | Where B11's error comes from (diagnostics, no new model) | — | See key findings below |
+| [Part A](../A_food_segmentation/method_comparison/README.md) | — | Four SAM segmentation variants on 103 annotated development photos | — | Selected no-prompt fine-tuned decoder: mean IoU 0.9717 |
+
+"Clearly better" means the paired plate-group bootstrap 95% interval of the score difference excludes zero for that seed.
+
+## What is best now
+
+| | Score | What it is |
 |---|---|---|
-| [001-median-baseline](001-median-baseline/README.md) | Completed | Normalized nutrient error 0.737; energy error 172.1 kcal |
-| [002-clip-head-original](002-clip-head-original/README.md) | Completed | Network on CLIP features: 0.360; energy error 74.7 kcal |
-| [003-regularization](003-regularization/README.md) | Completed | Best (weight decay 0.001, dropout 0.5): 0.354; gain within noise |
-| [004-ab-integration](004-ab-integration/README.md) | Completed smoke / full comparison pending | Real-image A→B smoke passed; no predictive-benefit claim |
-| [005-b-input-comparison](005-b-input-comparison/README.md) | Completed | B3 0.3384; gray-mask-only B1 worsened, and B2/B3 did not establish improvement over B0 |
-| [006-b-natural-crop](006-b-natural-crop/README.md) | Completed | B4 0.3255; all three paired B4−B0 intervals favored natural-crop dual view |
-| [007-b-partial-clip-finetune](007-b-partial-clip-finetune/README.md) | Completed | B5 0.3169; numerically best, but only 1/3 paired seed intervals excluded zero |
-| [008-b-two-block-clip](008-b-two-block-clip/README.md) | Completed; record package | B6: 0.2996 +/- 0.0017; all six paired B5/B4 intervals favored B6; runtime differences disclosed |
-| [009-b-full-visual-clip](009-b-full-visual-clip/README.md) | Completed; record package | B7: 0.2994 +/- 0.0018; no reliable paired improvement over B6 |
-| [010-b-gated-residual](010-b-gated-residual/README.md) | Completed; record package | B8: 0.3307 +/- 0.0027; no numerical improvement over B4 |
-| [011-b-log-huber](011-b-log-huber/README.md) | Completed; record package | B9: 0.3435 +/- 0.0019; no numerical improvement over B8 |
-| [012-b-energy-consistency](012-b-energy-consistency/README.md) | Completed; record package | B10: 0.3428 +/- 0.0025; slight numerical reduction vs B9, inconclusive paired evidence |
-| [013-b-clip-vitb16](013-b-clip-vitb16/README.md) | Completed; record package | B11 0.2778 +/- 0.0002; post-hoc three-model mean predictions 0.2687387 |
-| [014-b-mass-density](014-b-mass-density/README.md) | Completed; record package | B12 0.2790 +/- 0.0045; no reliable improvement over B11 |
-| [015-b-dev-error-analysis](015-b-dev-error-analysis/README.md) | Completed diagnostics | Error concentration, annotated crop-retention checks and one-case neighboring-food controls; no new model performance claim |
-| [017-b13-composition](017-b13-composition/README.md) | Completed; record package | B13 0.2819 +/- 0.0023; B11 0.2778 +/- 0.0002; all paired intervals include zero |
-| [Part A method comparison](../A_food_segmentation/method_comparison/README.md) | Completed on development | Five template-based run records; selected no-prompt fine-tuned decoder reached 0.9717 mean IoU |
+| Best single model | **B11, 0.2778 ± 0.0002** | Average of three separately trained B11 runs' errors. The reference model |
+| Lowest computed score | B11 three-model average, 0.2687 | Average the three B11 runs' predictions per dish, then score. Post-hoc, no new training; using it would need three models per photo ([record](013-b-clip-vitb16/run-records/B11-ensemble.md)) |
+| With depth (research only) | B16, 0.2686 ± 0.0006; B15 + B16 six-model average 0.2510 | Needs Nutrition5k's depth images, which phone photos do not have ([021](021-depth-combinations/README.md)) |
+| Lowest single run | B12 seed 1, 0.2752 | One lucky seed; B12's three-seed mean is 0.2790. Do not choose a method by its best seed |
 
-Record-format and evidence compliance for entries 001-007 and Part A is reviewed in
-[record-audit.md](record-audit.md). The 008-012 record package is checked separately in
-[package validation](008-b-two-block-clip/checks/package-validation.json). “Completed” describes the recorded development
-run, not final-test evaluation or teammate approval.
+## What worked and what did not
 
-The remaining B6–B10 numbering, controlled settings, branch workflow and report
-requirements are frozen in the [Part B experiment handoff](b-remaining-experiment-handoff.md).
+- **Worked:** keeping the original photo; adding a natural crop around the food (B4); letting CLIP's last two blocks adapt (B6); a stronger encoder (B11, the largest single gain); predicting through ingredient shares on frozen features (016, pilot); height and volume numbers from depth images (020 pilot and B15 on B11, small gains; not available from phone photos); the ingredient answer together with depth (B16).
+- **Did not help:** a grey-masked photo alone (B1); mask shape values (B3); unfreezing all of CLIP beyond two blocks (B7); gated fusion (B8); log targets and Huber loss (B9); an energy-consistency penalty (B10); predicting mass × density (B12); stronger regularization (003, gain within noise); predicting each ingredient's grams directly (016, P1); the ingredient-composition head on B11 (017); learning from before-and-after photos of the same plate (018, frozen and on B11; 021, B17 with depth); looking up the most similar training photos (019; also with trained features, 021); copying nutrients per gram from similar photos (021).
 
-## Supplementary record package (008-012)
+## Key findings and limits
 
-Added from main commit `94e6ba091545208d17358ef61220b5f0b40dc1cd` at the owner's request.
-Only experiments/ is changed. Existing 001-007 records, shared implementation, data
-splits and root development log remain as main. Terminal-run instructions are in
-each RUN.md; notebooks are optional and were not invented for these server runs.
+- **Error concentration (015):** the worst 54 of 538 dishes cause 33.5% of B11's total error. Portion and nutrient-density errors both occur. Keep all dishes; removing hard cases is not an improvement.
+- **What B11 gets wrong:** mass error is 17% of a typical dish, protein 28%, carbohydrate 26%, fat 33%. Most remaining error is about what the food is rather than how much (analysis behind 016).
+- **True-mass check (015):** if B11 were given each dish's true mass, the score would be 0.2388. This uses the answer and is a diagnostic only, never a deployable result.
+- **Crops (015):** on the 103 annotated development photos, the crop boxes keep all annotated food pixels. This does not prove every mask outline or background is correct. Only 45 archived masks exactly match the handoff hashes.
+- **Neighbouring food (015, D1):** in one manually chosen dish (true 96 g), B11 predicts 230 g; covering a strip of neighbouring food gives 131–143 g, while an equal-area control gives 194–201 g. One case only, not a general rule.
+- **B12 vs. B11:** per-gram density errors fell, but whole-dish nutrition did not improve; all three paired intervals include zero. This tests this version and budget, not mass-density methods in general.
+- **Development reuse:** every choice above was made on the development split, so scores are somewhat optimistic. The final model must be scored once on the test split under the team protocol.
+- **Runtime differences:** 001–003 and 016 ran on a laptop processor; 005–007 on Google Colab; 008–015 on a server (B11's ViT-B/16 features were re-encoded in FP32). Each record discloses its environment; comparisons across these groups are not fully isolated.
 
-The measured code is stored verbatim under each code/ directory. A shared helper
-materializes its original paths in a fresh external workspace so the root product
-code stays unchanged. Original execution SHAs and environment/source fingerprints
-are historical provenance, not new runs under this packaging commit. Metrics,
-predictions, logs and frozen protocol/environment JSON are copied unchanged.
+## What is in each experiment folder
 
-All five conditions are development evidence. No new training or final-test access
-occurred during packaging. Branch publication was explicitly authorized by the owner. The author subsequently requested main integration on November 29, 2026. Independent teammate
-review has not been recorded; no approval is claimed. Preparing records does not trigger automatic GitHub synchronization.
+| File | Purpose | Present in |
+|---|---|---|
+| `README.md` | Main record: question, method, results, conclusion | All |
+| `run-records/B*.md` (also `E1`, `D1`) | One template-based record per variant | 005–015 |
+| `metrics.json`, `training_log.csv`, `dev_predictions_seed<N>.csv` | Per-seed metrics, per-epoch logs, per-dish predictions | All model experiments (in `results/` for 005–015) |
+| `COLAB.md` / `RUN.md` | How to rerun (Colab notebook path / server terminal path) | 005–007 / 008–015 |
+| `protocol.json`, `comparison.json`, `environment.json`, `artifact-manifest*.json` | Frozen settings, paired comparisons, runtime, hashes of external files | 005–015 |
+| `code/` and `code/README.md` | Exact code that produced the result, stored verbatim | 008–015 |
+| `checks/` | Verification outputs (for example `package-validation.json`) | 008–015 |
+| `CONTRIBUTING_REVIEW.md` | Author's self-check against the contributing guide | 008–015 |
 
-## B11/B12 and diagnostic record package (013-015)
+Large files (model weights, photos, crops, masks, feature arrays) stay outside Git; each record's artifact manifest lists their hashes and storage.
 
-See [RESULTS_SUMMARY.md](RESULTS_SUMMARY.md) for the best computed predictor, best single-model method by three-run mean and lowest individual run, with their distinct limits. The [supplementary development log](DEVELOPMENT_LOG.md) retains positive and negative attempts. The author requested main integration on November 29, 2026; the verified experiment records were fast-forward merged from yifei/ab-combined-experiments at 5cec389. No product-code or split change, automatic PR/review action, or independent teammate approval is claimed. Historical no-publication flags describe execution time.
+## Reference documents (in [reference/](reference/))
 
-The 013 helper restores an external source overlay and its verifier numerically checks B11/B12, mean predictions and diagnostics without training or final test. The original 008 helper/001-012 records remain unchanged and can be checked independently. Large artifacts and RGB/mask pixels remain external. Independent teammate review has not been recorded. Individual record-package review notes retain their pre-integration status; this index records the subsequent author-requested main integration.
+| Document | Purpose | Status |
+|---|---|---|
+| [RESULTS_SUMMARY.md](reference/RESULTS_SUMMARY.md) | YifeiDorthy's summary of B4–B12, merged into this page | Kept as the original record |
+| [DEVELOPMENT_LOG.md](reference/DEVELOPMENT_LOG.md) | YifeiDorthy's log of the 013–015 attempts | Kept; the team log is [docs/development-log.md](../docs/development-log.md) |
+| [record-audit.md](reference/record-audit.md) | Tardirisu's check that records 001–007 and Part A follow the record template (conforms / partial / exception) | Reference; dated November 22 |
+| [b-remaining-experiment-handoff.md](reference/b-remaining-experiment-handoff.md) | The frozen plan for B6–B10 (numbering, settings, branch workflow) | Completed: B6–B10 are in 008–012 |
+| [run-template.md](run-template.md) | Template for new run records | Use for new experiments |
 
-## B13 composition record package (017)
+## Provenance and review status
 
-Added at the owner's request on November 30, 2026, from `b13-results` commit `5a9c9743edb3694879455c1f7478bafaacaed3a6`. Only B13 and the three experiment-level index/summary/log documents are integrated; unrelated 016 results and source-branch reorganizations are not imported. The unchanged comparison dependency is archived under 017/code, with restoration instructions in [017 RUN.md](017-b13-composition/RUN.md). Existing measured 001-015 records, product code and split files remain unchanged.
+- **001–003, 016, 018 (pilot), 019, 020:** run and committed by xychen5165 on `xin-workspace`.
+- **018 (B14):** script by xychen5165; run by YifeiDorthy on the B11 server, pushed on branch `018-b14-sequence-pairs-results` and merged into `xin-workspace` on December 2.
+- **017:** script by xychen5165; run by YifeiDorthy on the B11 server and pushed on branch `b13-results`. YifeiDorthy also integrated it into `main` at the owner's request on November 30 (`ffcb913`), adding [RUN.md](017-b13-composition/RUN.md), `protocol.json` and an archived copy of the code it depends on (`017-b13-composition/code/`); both copies of the results are identical.
+- **004–007:** run on Colab by Tardirisu and merged into `main` on November 22.
+- **008–012:** a record package added from `main` commit `94e6ba0`. The measured code is stored verbatim in each `code/` folder; a shared helper recreates its original paths in a fresh external workspace, so the shared product code is unchanged. Metrics, predictions, logs and frozen protocol and environment files are copied unchanged; original execution hashes are historical provenance.
+- **013–015:** published on `yifei/ab-combined-experiments` and fast-forward merged into `main` at `5cec389` on November 29 at the author's request. The 013 helper restores the external source and its verifier rechecks B11/B12, the three-model average and the diagnostics without training or test access ([RUN.md](013-b-clip-vitb16/RUN.md)).
+- **Review:** independent teammate review of 008–015 has not been recorded. "Completed" means the development run finished, not that it was reviewed or tested on the final split.
 
-B13 does not establish improvement over B11. Original results and execution notes retain their measured bytes and pre-integration status. No new training, final-test access or independent teammate approval is claimed for this integration.
+## Adding an experiment
+
+Use the next folder number (`026-<short-name>`) and copy [run-template.md](run-template.md) as its record. Keep settings, small results and the record together; reusable code belongs in `src/` or the part's folder. Give exact commands and settings for every reported result, store large files outside Git with access instructions, and add a row to the table above. The evaluation plan is in [docs/architecture.md](../docs/architecture.md#training-and-evaluation).

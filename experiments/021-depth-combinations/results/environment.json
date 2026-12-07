@@ -1,0 +1,13 @@
+{
+  "python": "3.9.25",
+  "packages": {
+    "torch": "2.8.0+cu128",
+    "torchvision": "0.23.0+cu128",
+    "open_clip_torch": "2.24.0",
+    "numpy": "2.0.2",
+    "Pillow": "11.3.0"
+  },
+  "CUDA_VISIBLE_DEVICES": "0",
+  "workspace_commit": "94249505a0853cef0494b183ef976c11ec246384",
+  "gpu_query": "index, name, driver_version, memory.total [MiB]\n0, NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 590.48.01, 97887 MiB\n1, NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 590.48.01, 97887 MiB\n"
+}

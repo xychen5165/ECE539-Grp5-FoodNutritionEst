@@ -1,0 +1,17 @@
+{
+  "only_B18_trained": true,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "epochs_each": 30,
+  "no_test_evaluation": true,
+  "all_checkpoint_reload_checks_passed": true,
+  "protected_run_files_unchanged": 113,
+  "tracked_repository_files_modified": [],
+  "weights_or_images_in_result_records": false,
+  "git_commit": false,
+  "git_push": false,
+  "note": "Three requested small feature exports exist in results/B18; the repository-wide ignore rule excludes .npz by default, so explicitly include these three files if a later publication is authorized."
+}

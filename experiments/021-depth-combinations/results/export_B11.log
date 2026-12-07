@@ -1,0 +1,6 @@
+/home/yuyf/heart-vit-env/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+seed 0: largest difference from saved dev predictions 0.00051
+seed 1: largest difference from saved dev predictions 0.00053
+seed 2: largest difference from saved dev predictions 0.00051
+done: /home/yuyf/cs539/b15-depth-20261202/exports

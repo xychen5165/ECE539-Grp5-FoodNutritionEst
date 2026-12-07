@@ -1,0 +1,75 @@
+station,item,serving,grams_per_serving,energy_kcal,protein_g,carbohydrate_g,fat_g,source,note
+Deli Sandwich,Avocado,1/4 cup,37,59.2,0.74,3.16,5.42,"USDA 171705: Avocados, raw, all commercial varieties",
+Deli Sandwich,Bagel,1 bagel,98,245.0,10.0,47.91,1.5,"USDA 167533: Bagels, wheat",
+Deli Sandwich,Banana Peppers,1 oz,28,7.56,0.46,1.5,0.13,"USDA 169394: Pepper, banana, raw",
+Deli Sandwich,Cheddar Cheese,1 slice,21,86.1,5.09,0.45,7.1,"USDA 170899: Cheese, cheddar, sharp, sliced",
+Deli Sandwich,Ham,2 oz,57,60.99,9.6,0.4,2.3,"USDA 173863: Ham, sliced, pre-packaged, deli meat (96%fat free, water added)",
+Deli Sandwich,Hard Roll,1 roll,57,167.01,5.64,30.04,2.45,"USDA 175031: Rolls, hard (includes kaiser)",
+Deli Sandwich,Jalapenos,1 Tbsp,9,2.61,0.08,0.58,0.03,"USDA 168576: Peppers, jalapeno, raw",
+Deli Sandwich,Lettuce (sandwich),1/4 cup,18,2.52,0.16,0.53,0.03,"USDA 169248: Lettuce, iceberg (includes crisphead types), raw",
+Deli Sandwich,Mayonnaise,1 Tbsp,14,95.2,0.13,0.08,10.48,"USDA 171009: Salad dressing, mayonnaise, regular",
+Deli Sandwich,Mozzarella Cheese,1 oz,28,83.72,6.21,0.67,6.2,"USDA 170845: Cheese, mozzarella, whole milk",
+Deli Sandwich,Mustard,1 tsp,5,3.0,0.19,0.29,0.17,"USDA 172234: Mustard, prepared, yellow",
+Deli Sandwich,Peanut Butter,2 Tbsp,32,188.16,7.02,7.67,15.85,"USDA 174294: Peanut Butter, smooth (Includes foods for USDA's Food Distribution Program)",
+Deli Sandwich,Pepperoni,1 oz,28,141.12,5.39,0.33,12.96,"USDA 174575: Pepperoni, beef and pork, sliced",
+Deli Sandwich,Pickles,1 oz,28,3.36,0.14,0.67,0.08,"USDA 168558: Pickles, cucumber, dill or kosher dill",
+Deli Sandwich,Roast Beef,2 oz,57,65.55,10.61,0.36,2.1,"USDA 174570: Roast beef, deli style, prepackaged, sliced",
+Deli Sandwich,Salami,1 oz,28,119.0,6.08,0.34,10.36,"USDA 174603: Salami, Italian, pork",
+Deli Sandwich,Sub Roll (6 inch),1 roll,70,193.9,6.02,35.14,3.01,"USDA 172795: Rolls, french",
+Deli Sandwich,Swiss Cheese,1 slice,21,82.53,5.66,0.3,6.51,"USDA 171251: Cheese, swiss",
+Deli Sandwich,Tomato Slices,2 slices,40,7.2,0.35,1.56,0.08,"USDA 170457: Tomatoes, red, ripe, raw, year round average",
+Deli Sandwich,Turkey,2 oz,57,62.13,12.43,2.0,0.47,"USDA 174572: Turkey breast, low salt, prepackaged or deli, luncheon meat",
+Deli Sandwich,Wheat Bread,1 slice,25,68.5,2.67,11.88,1.13,"USDA 172686: Bread, wheat",
+Deli Sandwich,White Bread,1 slice,25,66.5,2.21,12.36,0.83,"USDA 174924: Bread, white, commercially prepared (includes soft bread crumbs)",
+Fruit,Banana,1 medium,118,105.02,1.29,26.95,0.39,"USDA 173944: Bananas, raw",
+Que Rico,Cheddar Cheese,1 Tbsp,,28,1.8,0.2,2.3,Gordon (Nutrislice option page),
+Que Rico,Corn and Black Bean Salsa,1/4 cup,,39,1.5,7.7,0.3,Gordon (Nutrislice option page),
+Que Rico,Dairy Free Sour Cream,1 oz,,90,0.0,2.0,9.0,Gordon (Nutrislice option page),
+Que Rico,Flour Tortilla (10 inch),1 tortilla,,208,5.3,35.4,6.3,Gordon (Nutrislice option page),
+Que Rico,Flour Tortilla Shell (6 inch),1 shell,,93,2.1,14.5,2.6,Gordon (Nutrislice option page),
+Que Rico,Gluten Free Tortilla,1 each,,229,4.0,41.6,6.5,Gordon (Nutrislice option page),fat and protein hard to read in the screenshot
+Que Rico,Guacamole,1 oz,,34,0.4,2.4,3.0,Gordon (Nutrislice option page),
+Que Rico,Hard Corn Taco Shell,1 shell,,53.3,0.67,7.0,2.33,Gordon (Nutrislice option page),"listed per 200 shells (10,659 kcal); divided by 200"
+Que Rico,Iceberg Lettuce,1/4 cup,,8,0.5,1.8,0.1,Gordon (Nutrislice option page),
+Que Rico,Jalapeno Peppers,1 oz,,5,0.0,1.0,0.0,Gordon (Nutrislice option page),
+Que Rico,Nacho Cheese Sauce,1 oz,,55,2.5,1.6,4.1,Gordon (Nutrislice option page),
+Que Rico,Roma Tomatoes,1/4 cup,,9,0.4,1.8,0.1,Gordon (Nutrislice option page),
+Que Rico,Salsa Pico de Gallo,1/4 cup,,12.82,0.65,2.85,0.11,Gordon (Nutrislice option page),listed per 1 lb (97 kcal); scaled to a 1/4-cup scoop (about 60 g)
+Que Rico,Salsa Verde,2 oz,,12,0.7,3.0,0.0,Gordon (Nutrislice option page),
+Que Rico,Sour Cream,1 Tbsp,,16,0.3,0.6,1.3,Gordon (Nutrislice option page),
+Que Rico,Tortilla Chips,1/4 cup (as listed),,283,4.0,36.5,14.2,Gordon (Nutrislice option page),"listed 283 kcal per 1/4 cup, far more than 1/4 cup of chips; serving on the menu looks wrong"
+Que Rico,Vegan Mozzarella Shredded Cheese,1/4 cup,,81,0.0,6.1,7.1,Gordon (Nutrislice option page),
+Que Rico,White Corn Tortilla,1 each,,35,1.0,6.5,0.3,Gordon (Nutrislice option page),
+Que Rico,White Onion,1 oz,,11,0.3,2.6,0.0,Gordon (Nutrislice option page),
+Salad Bar,Bacon Bits,1 Tbsp,7,38.36,2.5,0.09,3.03,"USDA 167914: Pork, cured, bacon, cooked, baked",
+Salad Bar,Balsamic Vinegar (USDA),1 Tbsp,16,14.08,0.08,2.72,0.0,"USDA 172241: Vinegar, balsamic",
+Salad Bar,Blue Cheese Dressing,2 oz,,227.0,2.0,4.0,23.0,Gordon (menu),Gordon menu item 'Blue Cheese Dressing'
+Salad Bar,Broccoli Florets,1 oz,,8.75,0.75,1.75,0.1,Gordon (menu),Gordon menu item 'Broccoli Florets' x 0.25
+Salad Bar,Caesar Dressing (USDA),2 Tbsp,30,162.6,0.65,0.99,17.36,"USDA 169055: Salad dressing, caesar dressing, regular",
+Salad Bar,Carrots,1/8 cup,14,5.74,0.13,1.34,0.03,"USDA 170393: Carrots, raw",
+Salad Bar,Cheddar Cheese,1 Tbsp,,28,1.8,0.2,2.3,Gordon (Nutrislice option page),same option and value as Que Rico's cheddar
+Salad Bar,Cottage Cheese,1/4 cup,57,55.86,6.34,1.93,2.45,"USDA 172179: Cheese, cottage, creamed, large or small curd",
+Salad Bar,Cucumber,1/2 cup,52,5.2,0.31,1.12,0.08,"USDA 169225: Cucumber, peeled, raw",
+Salad Bar,"French Dressing, orange (USDA)",2 Tbsp,30,125.7,0.26,5.64,11.72,"USDA 171414: Salad dressing, french dressing, commercial, regular",
+Salad Bar,Grape Tomatoes,1 each,8,1.44,0.07,0.31,0.02,"USDA 170457: Tomatoes, red, ripe, raw, year round average",
+Salad Bar,Green Pepper,1/4 cup,,5.0,0.0,1.0,0.0,Gordon (menu),Gordon menu item 'Green Pepper'
+Salad Bar,Hard Cooked Egg,1 each,,45.0,4.0,0.0,2.8,Gordon (menu),Gordon menu item 'Hard Cooked Egg'
+Salad Bar,Homestyle Croutons,1 Tbsp,2.5,11.62,0.27,1.59,0.46,"USDA 172752: Croutons, seasoned",
+Salad Bar,Honey Mustard Dressing (USDA),2 Tbsp,30,139.2,0.26,7.0,12.25,"USDA 171043: Salad dressing, honey mustard, regular",
+Salad Bar,Italian Dressing (USDA),2 Tbsp,30,72.0,0.12,3.64,6.34,"USDA 171019: Salad dressing, italian dressing, commercial, regular",
+Salad Bar,Lettuce & Romaine Mix,1 cup,47,7.99,0.58,1.55,0.14,"USDA 169247: Lettuce, cos or romaine, raw",
+Salad Bar,Mushrooms,1/4 cup,,4.0,1.0,1.0,0.1,Gordon (menu),Gordon menu item 'Mushrooms'
+Salad Bar,Olive Oil (USDA),1 Tbsp,13.5,119.34,0.0,0.0,13.5,"USDA 171413: Oil, olive, salad or cooking",
+Salad Bar,Ranch Dressing,2 oz,,196.0,0.0,2.0,22.0,Gordon (menu),Gordon menu item 'Ranch Dressing'
+Salad Bar,Sliced Red Onion,1/4 cup,29,11.6,0.32,2.71,0.03,"USDA 170000: Onions, raw",
+Salad Bar,Spinach,1/2 cup,,13.0,2.0,2.0,0.2,Gordon (menu),Gordon menu item 'Spinach'
+Salad Bar,Spring Mix Greens,1 cup,36,5.4,0.49,1.03,0.05,"USDA 169249: Lettuce, green leaf, raw",
+Salad Bar,Sunflower Seeds,1 Tbsp,8,46.56,1.55,1.93,3.98,"USDA 170563: Seeds, sunflower seed kernels, dry roasted, without salt",
+Salad Bar,Thousand Island Dressing (USDA),2 Tbsp,30,113.7,0.33,4.39,10.52,"USDA 171402: Salad dressing, thousand island, commercial, regular",
+Yogurt Bar,Chocolate Chips,1 Tbsp,10,48.0,0.42,6.39,3.0,"USDA 167976: Candies, semisweet chocolate",
+Yogurt Bar,Craisins,1 Tbsp,,22.0,0.0,5.0,0.0,Gordon (menu),Gordon menu item 'Craisins'
+Yogurt Bar,Non Fat Plain Greek Yogurt,1/4 cup,,34.0,6.0,2.0,0.0,Gordon (menu),Gordon menu item 'Non Fat Plain Greek Yogurt'
+Yogurt Bar,Sweetened Coconut Flakes,1 Tbsp,,24.0,0.0,3.0,1.3,Gordon (menu),Gordon menu item 'Sweetened Coconut Flakes'
+Yogurt Bar,Vanilla Coconut Milk Yogurt,1/4 cup,,107.0,1.0,13.0,5.0,Gordon (menu),Gordon menu item 'Vanilla Coconut Milk Yogurt'
+Yogurt Bar,Vanilla Granola,1/4 cup,,223.0,4.0,32.0,8.0,Gordon (menu),Gordon menu item 'Vanilla Granola'
+Yogurt Bar,Vanilla Greek Yogurt,1/4 cup,,49.0,5.0,7.0,0.0,Gordon (menu),Gordon menu item 'Vanilla Greek Yogurt'

@@ -1,0 +1,21 @@
+{
+  "checked_utc": "2026-12-05T20:42:47.342828+00:00",
+  "files_before": 195,
+  "files_after": 195,
+  "changed": [],
+  "missing": [],
+  "added_in_protected_run_folders": [],
+  "input_files_still_match": {
+    "script": true,
+    "depth": true,
+    "metadata": true,
+    "clip_original.npz": true,
+    "clip_crop.npz": true,
+    "train": true,
+    "dev": true,
+    "clip_b16": true,
+    "clip_b32": true,
+    "self_test_reused": true
+  },
+  "passed": true
+}

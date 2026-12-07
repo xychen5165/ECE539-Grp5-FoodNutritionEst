@@ -1,0 +1,88 @@
+{
+  "name": "B16-mass-x-lookup-half",
+  "role": "sensitivity only",
+  "train_mean": {
+    "mass_g": 219.07259953161594,
+    "energy_kcal": 255.86379957845384,
+    "protein_g": 18.4047437470726,
+    "carbohydrate_g": 19.22044234192037,
+    "fat_g": 12.718032740046874
+  },
+  "per_seed": {
+    "0": {
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 35.465,
+          "energy_kcal": 54.801,
+          "protein_g": 4.971,
+          "carbohydrate_g": 4.835,
+          "fat_g": 4.308
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 16.3,
+          "energy_kcal": 21.1,
+          "protein_g": 27.1,
+          "carbohydrate_g": 26.1,
+          "fat_g": 31.9
+        },
+        "normalized_nutrient_mae": 0.2686,
+        "normalized_nutrient_mae_95ci": [
+          0.2331,
+          0.3042
+        ]
+      }
+    },
+    "1": {
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 35.678,
+          "energy_kcal": 54.769,
+          "protein_g": 4.908,
+          "carbohydrate_g": 4.993,
+          "fat_g": 4.401
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 16.4,
+          "energy_kcal": 21.1,
+          "protein_g": 26.8,
+          "carbohydrate_g": 26.9,
+          "fat_g": 32.6
+        },
+        "normalized_nutrient_mae": 0.2716,
+        "normalized_nutrient_mae_95ci": [
+          0.2372,
+          0.3073
+        ]
+      }
+    },
+    "2": {
+      "dev": {
+        "n_dishes": 538,
+        "n_plates": 182,
+        "mae": {
+          "mass_g": 38.395,
+          "energy_kcal": 55.273,
+          "protein_g": 5.06,
+          "carbohydrate_g": 4.986,
+          "fat_g": 4.331
+        },
+        "mae_pct_of_mean": {
+          "mass_g": 17.7,
+          "energy_kcal": 21.3,
+          "protein_g": 27.6,
+          "carbohydrate_g": 26.9,
+          "fat_g": 32.0
+        },
+        "normalized_nutrient_mae": 0.2727,
+        "normalized_nutrient_mae_95ci": [
+          0.2373,
+          0.3071
+        ]
+      }
+    }
+  }
+}
