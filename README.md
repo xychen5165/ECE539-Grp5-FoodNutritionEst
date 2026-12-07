@@ -10,7 +10,7 @@ Start with [Final results and pipeline demo](final/Final_results_with_Pipeline_d
 
 The Colab link opens the notebook directly from this GitHub repository. If the link does not load, [download the backup notebook from Google Drive](https://drive.google.com/file/d/1ivw8bR8PQGvEf3Otj5Og4Mhdnrrmkgte/view) and use **File > Upload notebook** in Colab.
 
-1. Select a GPU runtime (T4 recommended) and choose **Run all**. Confirm **Run anyway** if Colab asks whether to execute the notebook. CPU inference is supported and takes longer.
+1. To view the saved charts and demo outputs, open the notebook without running it. To reproduce them, save a copy to your Drive, connect to a GPU runtime (T4 recommended), and choose **Run all**. Confirm **Run anyway** if prompted. If Colab disables automatic execution of multiple cells, run each code cell in order with its play button or **Shift+Enter**. CPU inference is supported and takes longer.
 2. **Setup & Auto-Fetch** downloads the model checkpoints and demo assets from the shared Drive folder, installs inference dependencies, and fetches the notebook's pinned source revision. Internet access and access to the shared folder are required.
 3. The default demo uses the bundled photo and predefined food additions so it can run without input during execution. Alternatively, run the code cells in order, starting with **Setup & Auto-Fetch**. The notebook uses pretrained checkpoints for inference.
 
@@ -28,30 +28,43 @@ To test your own photo, upload it to Colab, set `CUSTOM_IMAGE_PATH` in Setup, an
 
 Part 3 uses a saved menu snapshot when available; otherwise it requests the Gordon menu for the configured `DEMO_DATE` and `MENU_MEAL`. The default date is December 6, 2026. Change these settings to request a different menu. Results are saved under `ASSETS_DIR/runs/`, including the mask, crop, intake database, menu, recommendations, and pipeline summary.
 
-## Goal and current status
+## Final system: B18 with food review
 
-Based on our November 1, 2026 proposal, we plan to build a system that estimates meal nutrients from photos, tracks user-confirmed intake against editable daily targets, and recommends Gordon meals based on remaining needs and dietary preferences. Nutrition5k supplies photo-regression data; Gordon's published menu supplies serving and nutrition data for recommendations.
+The implemented pipeline estimates meal nutrients from a photo, records confirmed intake, and recommends Gordon menu combinations against remaining daily targets. **B18 is the final nutrition model.** B11 is the matched experimental baseline and the explicit fallback when food review is skipped. The notebook runs inference with team-trained checkpoints; it does not retrain the models.
 
-The planned pipeline connects four components:
+| Stage | Implemented behavior and handoff |
+|---|---|
+| A — Food segmentation | SAM ViT-B with a team-fine-tuned mask decoder; image and prompt encoders remain frozen. The mask defines a natural RGB crop with a 10% margin. Both the original photo and crop go to B18. |
+| B18 — Nutrition estimation | CLIP ViT-B/16 encodes both views. Two 512→64 branches form a 128-dimensional representation. B18 predicts total mass and ingredient shares, then computes nutrients from ingredient grams and a training-derived per-gram table. Food suggestions can be supplemented by the user before the prediction goes to C. |
+| C — Daily tracking | Applies the consumed fraction once, stores confirmed intake in SQLite, and computes daily totals and remaining targets. It also provides dated Gordon menu data to D. |
+| D — Meal planning | Ranks combinations of menu items and serving amounts against energy, protein, carbohydrate, and fat targets, subject to exclusions and an optional energy ceiling. Recommendations require confirmation before being logged as consumed. |
 
-1. **A - Food segmentation:** frozen SAM ViT-B generates food-region masks and passes a masked RGB image to B.
-2. **B - Nutrition estimation:** frozen CLIP ViT-B/32 produces 512-dimensional features. A team-trained MLP predicts mass, energy, protein, carbohydrate, and fat.
-3. **C - Daily tracking:** calculates daily targets, records confirmed consumption and corrections, and supplies remaining needs and dated Gordon menu data.
-4. **D - Meal planning:** ranks food and serving combinations against daily goals and dietary constraints. Users confirm consumption before a recommendation enters their intake log.
+Part 3 uses **B18 seed 0**, with predefined additions for the bundled photo or interactive additions for a custom photo. It is not a three-model ensemble. The demo uses configured daily targets and an optional example breakfast; the C package separately supports profile-based target calculation.
 
-The training plan uses a 512 → 128 (ReLU) → 5 (Softplus) MLP with frozen SAM and CLIP. Evaluation includes a training-set median baseline, original-versus-masked image comparison, and joint meal ranking versus protein-only ranking. See the [architecture and evaluation plan](docs/architecture.md) for interfaces, settings, rationale, and remaining uncertainties.
+## Evaluation and evidence
 
-We have tested Gordon menu retrieval and a basic recommendation prototype independently. Photo inference, target calculation, joint planning, and end-to-end integration are planned. Data access, image-label matching, plate grouping, and compute availability still require verification.
+Nutrition5k is split by inferred physical plate group into **2,135 training, 538 development, and 506 held-out test dishes**. The results below are development results, with checkpoints selected on development data. No held-out final test score is reported here.
 
-Repository: https://github.com/xychen5165/ECE539-Grp5-FoodNutritionEst
+| Model / food-list condition | Historical normalized nutrient MAE, mean ± SD over 3 seeds |
+|---|---|
+| B11 — no food-list input | 0.2778 ± 0.0002 |
+| B18 auto — model proposals within a simulated menu | 0.5153 ± 0.0138 |
+| B18 auto-adds — proposals plus simulated user additions | 0.2555 ± 0.0013 |
+| B18 tapped — correct visible-food list | 0.2365 ± 0.0043 |
+
+The score is the mean of energy, protein, carbohydrate, and fat MAEs divided by their respective training means; mass MAE is separate. These are averages of individual-seed scores, not scores of averaged predictions or per-dish percentage errors. See the [B18 training and comparison record](experiments/024-tapped-foods-gpu/results/RUN_NOTES_B18.md) for losses, updated/frozen parameters, matched settings, per-target errors, and paired confidence intervals.
+
+The batch evaluation's 65-item menus are simulated and contain the true ingredients. Additions and tapped lists are derived from annotations to simulate user input. The single-photo demo proposes foods from the vocabulary without that simulated-menu restriction, so the batch scores do not directly measure its unrestricted performance. Auto-adds has a lower point estimate than B11, but all three paired 95% intervals include zero. The tapped improvement is conditional on a correct food list. Neither result establishes fully automatic or Gordon-photo accuracy. The saved Colab rerun's auto-adds score is 0.2556; the table above preserves the historical experimental values.
+
+See the [final architecture](docs/architecture.md) for training settings, interfaces, the demonstrated example, and remaining evaluation limits. Nutrition5k paper test values shown in the notebook are external context, not a matched baseline proving an improvement over the paper.
 
 ## Start here
 
 - [Contribution guide](CONTRIBUTING.md): branches, reviews, experiments, and public-repository rules.
-- [Architecture](docs/architecture.md): component and interface planning.
+- [Architecture](docs/architecture.md): final B18 design, training, interfaces, evidence, and limitations.
 - [Work plan](docs/work-plan.md): responsibilities, milestones, and open decisions.
 - [Development log](docs/development-log.md): attempts, outcomes, and lessons.
-- [Data guide](data/README.md): access and split requirements.
+- [Data splits](data/splits/README.md): current counts, plate grouping, manifests, and data preparation.
 - [Experiments](experiments/README.md): run records and evidence.
 - [References](docs/references.md): sources supporting the design.
 
@@ -68,11 +81,14 @@ src/                      Shared implementation
 data/                     Data access documentation and split manifests
 experiments/              Experiment settings, notebooks, and small results
 docs/                     Architecture, work plan, development log, and references
+tests/                    Component and interface checks
 ```
 
-Add `app/` when product development starts and `tests/` alongside implementation checks.
+The notebook is the integrated demonstration entry point. Historical proposal plans and individual experiment records describe earlier stages of development.
 
 ## Earlier training and data preparation scripts
+
+These commands document the initial frozen-feature experiments. For the final B18 recipe, use the [recorded training commands and environment](experiments/024-tapped-foods-gpu/results/RUN_NOTES_B18.md); for inference, use the notebook setup above.
 
 Python 3.13. Data stays outside the repository, in `data/` next to the repository folder (`c:\Projects\data\nutrition5k`); scripts look there by default or take `--data-root`.
 

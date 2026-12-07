@@ -1,62 +1,119 @@
-# Architecture and evaluation plan
+# Final B18 architecture and evaluation
 
-This plan is based on our November 1, 2026 proposal, *Photo-Based Daily Nutrition and Gordon Meal Planning*. We have independently tested Gordon menu retrieval and a basic recommendation prototype. The following sections describe the planned complete system. Sources are listed in [References](references.md).
+The final system connects **A → B18 with food review → C → D** in [Final_results_with_Pipeline_demo.ipynb](../final/Final_results_with_Pipeline_demo.ipynb). B18 is the selected nutrition model. B11 supplies the experimental baseline and the fallback for an explicit skip of food review. This document describes the implemented notebook and recorded experiments, replacing the November proposal's frozen-SAM, frozen-ViT-B/32 plan.
 
-## User flow
+## User flow and component handoffs
 
-Users enter their profile, activity, goals, and dietary preferences, then confirm editable daily targets. They upload a meal photo, review nutrient estimates and consumed amounts, and confirm intake; manual entry is also supported. The system updates daily totals and remaining needs. Users select a Gordon menu date and meal, review suggested foods and portions, and confirm consumption to update the log.
+The default notebook runs a bundled photo with predefined food additions. For a custom photo, the user sets `CUSTOM_IMAGE_PATH`, reruns Setup and Part 3, then adds missing food names or IDs, confirms the current list, or enters `/skip` for B11. The review interface adds foods; it does not remove incorrect automatic suggestions.
 
-## Components and interfaces
+| Handoff | Data passed |
+|---|---|
+| Photo → A | Original RGB image |
+| A → B18 | Original RGB plus a natural crop from the predicted food-mask bounding box, expanded by 10% |
+| B18 → review → C | Selected whole-plate mass, energy, protein, carbohydrate, and fat estimates; review mode and additions |
+| C → D | Daily nutrient totals, targets/ranges, remaining needs, incomplete-log state, and normalized dated menu |
+| D → user | Ranked foods and portions, projected totals, score components, warnings, and feasibility status |
 
-### A - Food segmentation
+The notebook uses configured demo targets, breakfast, and consumed fraction. The component packages also expose profile-based targets and confirmed recommendation logging; the notebook is not a complete profile-entry application.
 
-Workspace: [A_food_segmentation](../A_food_segmentation/README.md).
+## A — Neural food segmentation
 
-Frozen SAM ViT-B [2] generates candidate masks from an internal point grid. Area, location, and overlap rules selected on development data identify the food region. A replaces the background with a neutral color while preserving image scale, then passes the masked RGB image to B.
+[SAM ViT-B](https://arxiv.org/abs/2304.02643) uses a team-fine-tuned mask decoder with frozen image and prompt encoders. The selected method uses no external point, box, or mask prompts. Its learned no-mask embedding remains part of SAM.
 
-Segmentation is intended to reduce background influence. Mask errors may remove food or retain distracting regions; the original-versus-masked comparison will measure its effect on nutrition prediction.
+The runtime returns a binary food mask. Part 3 takes its bounding box, expands each side by 10% of the box dimension within the image boundary, and crops the original RGB pixels. It rejects empty or full masks. B18 receives both the original and cropped images; the final notebook does not use the earlier grey-background masked image as B18's second view.
 
-### B - Nutrition estimation
+This retains the whole-plate context while giving the nutrition model a closer food view. Segmentation errors can still change the crop or retain neighbouring food. Crop coverage and ingredient-level mask accuracy are distinct: a correct bounding box does not establish a perfect mask.
 
-Workspace: [B_nutrition_estimation](../B_nutrition_estimation/README.md).
+Training uses 454 annotated training dishes and 103 development dishes, excluding test and test-linked plates. The decoder is trained with BCE plus soft Dice, AdamW learning rate 1e-4, weight decay 0.01, accumulation 4, gradient clipping 1, seed 539, up to 12 epochs, and early-stopping patience 4. Development IoU selects the checkpoint; the selected no-prompt run chose epoch 12. The recorded mean development IoU is 0.9717. This is segmentation evidence, not a measured downstream nutrition improvement.
 
-Frozen CLIP ViT-B/32 [3] maps an RGB image to 512 features. A trained MLP maps those features to mass (g), energy (kcal), protein (g), carbohydrate (g), and fat (g). The planned head is 512 → 128 (ReLU) → 5 (Softplus). B passes its estimates to C for user review.
+Evidence: [A implementation and setup](../A_food_segmentation/README.md), [four-method comparison and training records](../A_food_segmentation/method_comparison/COMPARISON.md), [annotation source](https://doi.org/10.3389/fnut.2026.1927530).
 
-This adapts Nutrition5k's RGB regression task [4]. Freezing the encoder reduces trainable parameters and allows feature caching, while limiting adaptation of the visual representation to meal imagery. Inference uses RGB images; measured mass and depth are excluded from model inputs.
+## B18 — Neural nutrition estimation with food review
 
-### C - Daily tracking and menu access
+### Representation and prediction
 
-Workspace: [C_daily_tracking](../C_daily_tracking/README.md).
+B18 builds on B11's adapted [CLIP](https://arxiv.org/abs/2103.00020) ViT-B/16 encoder. Each view is padded to a square using the established CLIP-mean background and transformed by the model preprocessing. Checkpoint normalization buffers standardize the 512-dimensional view features. Separate 512→64 linear/ReLU branches are concatenated into 128 dimensions, followed by dropout 0.5 during training.
 
-C calculates editable daily energy and macronutrient targets using references [5–7]. For generally healthy adults aged 19+, the planned starting values use 2023 DRI EER equations, carbohydrate and fat ranges of 45–65% and 20–35% of energy, and protein at 0.8 g/kg/day. Users confirm exercise-related protein and goal-specific energy adjustments. These are planning targets; implementation and calculation tests remain pending.
+The B18 head predicts a positive total mass and logits for ingredient shares. A masked softmax distributes that mass over allowed ingredients:
 
-C applies user-confirmed consumption fractions to estimates, records intake under unique IDs, and replaces entries when corrected. Energy and macronutrients drive daily totals and remaining needs; predicted mass is evaluated separately. Profiles and logs are planned to be stored locally.
+- ingredient grams = predicted mass × allowed ingredient share;
+- energy, protein, carbohydrate, and fat = ingredient grams multiplied by the training-derived per-gram nutrient table.
 
-The menu client retrieves Gordon items for the selected date and meal, timestamps and caches responses, and validates units. C supplies remaining needs and menu data to D. Menu completeness and freshness affect which candidates D can evaluate.
+The vocabulary contains 191 training ingredients. Hidden-type ingredients are offered through the checkpoint-compatible keyword rule. A presence classifier proposes visible foods using probability threshold 0.3, retaining at least one visible proposal. User additions expand the allowed list. Total mass is independent of list membership; changing the list changes composition.
 
-### D - Meal planning
+The Part 3 demo generates proposals over the vocabulary without a simulated menu restriction, uses seed 0, and performs its model forward passes in FP32. It accepts configured additions for the bundled photo and interactive additions for a custom photo. It does not use depth, measured mass, or nutrient labels as photo-inference inputs.
 
-Workspace: [D_meal_planning](../D_meal_planning/README.md).
+If the user explicitly skips review, B11 seed 0 predicts the five totals directly from the same original/crop pair. B11's nutrient output is then used by C/D, and the output labels identify the fallback. B11 is not the default final model.
 
-D enumerates combinations of 1–3 Gordon foods at 0.5, 1, or 1.5 listed servings. Candidates require complete energy, protein, carbohydrate, and fat values. D applies dietary exclusions and an energy ceiling, then ranks projected daily totals using an equally weighted sum of normalized energy-target deviation, protein shortfall, and carbohydrate/fat distance from their planning ranges. Range penalties are zero within range; normalization uses the target or range midpoint. Ties favor fewer foods.
+### Team training and matched comparison
 
-The output includes food choices, serving amounts, stations, and projected daily totals. User-confirmed consumption is returned to C for logging. Tests will cover infeasible, already-met, and incomplete-log scenarios.
+The [archived B18 training script](../experiments/024-tapped-foods-gpu/code/train_b18_tapped.py) and [executed run record](../experiments/024-tapped-foods-gpu/results/RUN_NOTES_B18.md) document the recipe:
 
-## Training and evaluation
+| Setting | Recorded B18 recipe |
+|---|---|
+| Training / development | 2,135 / 538 dishes; common formal split manifests |
+| Inputs | Same original RGBs and fixed natural predicted-mask crops as B11 |
+| Optimizer | AdamW; head learning rate 0.001; selected CLIP learning rate 0.00001; weight decay 0.001 |
+| Batch / schedule | Batch 8, accumulation 4; 30 epochs; first 3 epochs head-only |
+| Updated parameters | Branches and B18 heads; CLIP blocks 10/11, post-LN, and projection after warmup |
+| Frozen / unused parameters | Remaining CLIP parameters stay frozen; B11's original final layer is unused by B18 |
+| Loss | Training-mean-normalized total-target L1 + 0.1 × ingredient-share cross-entropy + presence BCE |
+| Presence gradient | Receives detached fused features, so its loss does not update the shared representation |
+| Seeds / selection | 0, 1, 2; best checkpoint per seed by tapped development score, epochs 19 / 23 / 23 |
 
-SAM and CLIP remain frozen; the team trains the MLP. Targets are normalized by their training-set means to balance regression losses. The planned configuration uses AdamW, learning rate 0.001, weight decay 0.0001, batch size 32, up to 30 epochs, and seeds 0/1/2. Checkpoints are selected using development-set normalized nutrient MAE. The exact training loss function remains to be specified.
+Vocabulary, nutrient table, and target scales are fitted on training dishes. The recorded B18 script also reads/verifies the shared depth artifact for its common experiment setup, but B18's neural model has no depth input. B19 is a separate depth experiment and is not the final deployed choice.
 
-- **Photo baseline:** each target's training-set median, which minimizes absolute error for a constant predictor.
-- **Controlled comparison:** original versus SAM-masked RGB, with matched preprocessing, encoder, MLP, splits, seeds, and optimization.
-- **Photo metrics:** MAE in original units, four-nutrient MAE normalized by training means, separate mass MAE, three-seed results, and paired plate-group bootstrap intervals.
-- **Segmentation check:** planned IoU evaluation against published food-region annotations [8], subject to matching development images.
-- **Planner comparison:** joint ranking versus protein-only ranking with the same menus, portions, histories, and constraints. Measure composite goal deviation, nutrient gaps, constraint violations, and menu membership.
-- **Error propagation:** compare recommendations based on reference versus predicted intake. Select settings on development data and evaluate held-out plates and scenario families.
+B11 and B18 share the input pairs, split, encoder adaptation recipe, and training budget. The technical change is the list-constrained composition output and its auxiliary objectives. Correct lists/additions supply additional user information, so these comparisons must state their list conditions.
 
-## Data and feasibility
+### Development metrics and result conditions
 
-The initial plan uses up to 1,000 matched Nutrition5k overhead records: up to 800 official training records, group-split into approximately 640 training and 160 development records, and 200 official test records. Related incremental scans stay together. Access, licensing, image-label matching, missing values, duplicates, and physical-plate grouping must be checked before fixing manifests. Test labels are reserved for final evaluation. Synthetic profile/intake scenarios are split by family, with referenced plate IDs disjoint across partitions.
+For each seed, the normalized nutrient score is the mean of the four nutrient MAEs divided by their respective training means. Mass MAE is reported separately. Three-seed summaries average individual-seed scores; they are not prediction ensembles or per-dish percentage errors.
 
-We budget 4–6 hours per member per week, 16 GB RAM, up to 10 GB data/cache, and up to 10 accelerator-hours on an 8–16 GB GPU or local accelerator. A/B will verify resources by November 8. Main risks are data access/grouping, portion estimation, and differences between training and user photos.
+| Condition | Historical 3-seed score, mean ± sample SD | Information available |
+|---|---|---|
+| B11 | 0.2778 ± 0.0002 | Original and crop; no food-list input |
+| B18 auto | 0.5153 ± 0.0138 | Model proposals constrained by a simulated 65-item menu |
+| B18 auto-adds | 0.2555 ± 0.0013 | Same proposals plus missed true visible ingredients |
+| B18 tapped | 0.2365 ± 0.0043 | Correct visible-food list |
 
-By November 10, the team will decide whether to use the fallback: approximately 300 grouped records (200/50/50), 32 MLP hidden units, and 15 epochs, preserving official test separation and both neural stages.
+The simulated menus include the true dish ingredients and distractors. Additions and tapped lists come from annotations to simulate users. They are not observed real-user reviews or actual Gordon menus. The historical run also evaluates menu-only and all-ingredient conditions; see its complete tables.
+
+Paired plate-group bootstrap uses matched dish IDs, seed-matched predictions, 1,000 resamples, and RNG seed 0. All three auto-adds-versus-B11 95% intervals include zero, despite a lower mean. All tapped intervals are below zero under the correct-list condition. Automatic lists are worse than B11 and find only about one quarter of visible foods. The list cannot allocate mass to omitted foods, explaining a major composition failure mode. Mass MAE is 37.101 g for B18 versus 37.011 g for B11; the list-related gain concerns nutrients rather than mass.
+
+The saved Colab execution reports auto-adds 0.2556, compared with historical 0.2555. Keep these run-specific values separately labelled. Part 2 reruns B18 when its bundle is available and otherwise labels stored references. Its B11 comparison is a stored historical reference, not a fresh B11 batch evaluation. Nutrition5k paper test values have different views/splits and are external context, not a matched improvement claim.
+
+## C — Confirmed daily tracking and menu access
+
+[Component C](../C_daily_tracking/README.md) stores intake in a caller-selected SQLite database. Whole-plate nutrient estimates and a confirmed consumption fraction enter one record; aggregation applies the fraction once. Reusing an entry ID replaces the record, allowing corrections without double-counting. Day boundaries use America/Chicago.
+
+The package supports sourced, editable profile-based reference targets; details and citations are in the component README and [references](references.md). Part 3 instead constructs targets directly from `DEMO_TARGETS`. Missing nutrient values produce known subtotals and an incomplete-log state.
+
+The menu client fetches a selected Gordon date and meal, caches timestamped responses, normalizes kcal/g fields, and marks incomplete foods. Part 3 uses a saved menu snapshot when available, otherwise the live menu for its configured date/meal.
+
+## D — Constrained menu combination ranking
+
+[Component D](../D_meal_planning/README.md) enumerates one to three distinct eligible menu foods at 0.5, 1, or 1.5 servings. Foods need complete energy, protein, carbohydrate, and fat values. Exclusions and an optional projected-energy ceiling filter candidates.
+
+Joint ranking equally weights normalized energy-target deviation, protein shortfall, and carbohydrate/fat distance from their ranges. Range penalties are zero inside the range; ties prefer fewer foods. A protein-only baseline ranks the same feasible candidates. Outputs include portions, projected daily totals, score components, warnings, and `ok`, `already_met`, or `infeasible` status.
+
+Recommendations enter the intake ledger only through subsequent confirmation. Part 3 logs the reviewed photo meal and shows recommendations; it does not automatically record those recommendations as eaten.
+
+## Demonstrated interaction and saved outputs
+
+The saved notebook run proposes scrambled eggs for the bundled image, adds bacon and wheat bread, and uses B18 for the downstream prediction. With the example 500 kcal breakfast and 0.75 consumed fraction, C reports 823.33 kcal consumed and 1,176.67 kcal remaining against its 2,000 kcal target. D uses the configured Gordon dinner menu and returns status `ok`.
+
+This traces an executed handoff across two neural stages and two downstream components. It is one demonstration, not a measured recommendation-quality benchmark. Food-list errors alter nutrient estimates, which alter C's remaining needs and D's ranking inputs. Menu completeness, target choices, and consumed fractions also affect the final output. [C/D integration tests](../tests/test_cd_integration.py) check interface behavior, including incomplete-log propagation; they do not measure population-level recommendation quality.
+
+Each Part 3 run writes a unique directory under `ASSETS_DIR/runs/` with original/mask/crop images, intake database, normalized menu, recommendations, and pipeline summary.
+
+## Splits, reproduction, and limits
+
+The [formal split guide](../data/splits/README.md) records 2,135 train / 538 dev / 506 held-out test dishes, grouped into 746 / 182 / 204 inferred physical plates. Test-linked training candidates are excluded. Grouping is inferred and can miss repeat plates. A uses the annotated subset within the approved train/dev partitions.
+
+Recorded model selection and reported results use development data. No held-out final test score is reported in these materials. Repeated development comparisons can make scores optimistic. A final test evaluation requires freezing the model and protocol first. A quantitative reference-intake-versus-predicted-intake recommendation study is also not reported here.
+
+For inference, follow the [root setup instructions](../README.md#setup--run). Setup downloads shared Drive assets, SAM/CLIP base weights, and source pinned to `3ed9ad1fc448d85e4e648ea4ee8066c42955892e`. It checks the configured B18 and base-model hashes. The notebook pins OpenCLIP 2.24.0, timm 1.0.27, and SAM source; the Colab PyTorch environment is not fully pinned. Internet access and shared-asset access are required. Saved outputs can be viewed without rerunning.
+
+For training reproduction, use the archived command/environment records linked above rather than the earlier frozen-feature commands. Keep original experimental records intact and identify the repository version, checkpoint, list condition, and execution environment used for any reported result.
+
+The evidence supports a runnable B18-assisted nutrition-and-planning demonstration and conditional development improvements with user ingredient information. It does not establish fully automatic food recognition, final-test generalization, actual Gordon-photo accuracy, clinical benefit, or a quantified improvement in final recommendations.
