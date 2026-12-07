@@ -2,18 +2,21 @@
 
 Component workspace and implementation for reference targets, confirmed intake records and menu access.
 
-## Deliverables
-- Implement sourced, editable reference targets from profile and goal inputs.
-- Apply user-confirmed consumption fractions, record meals/snacks and calculate daily totals and remaining goals.
-- Support corrections without double-counting; identify incomplete logs and unknown nutrients.
-- Fetch Gordon menus by America/Chicago date and selected breakfast/lunch/dinner; cache dated responses and validate nutrient units.
-- Test calculation rules, date rollover, meal switching and record updates.
+## Implemented scope
+
+- Sourced, editable reference targets from profile and goal inputs.
+- Confirmed consumption fractions, meal/snack records, daily totals, and remaining goals.
+- Corrections without double-counting, incomplete-log flags, and explicit unknown nutrients.
+- Gordon menus by America/Chicago date and selected breakfast/lunch/dinner, with dated caches and normalized nutrient units.
+- Existing tests for target calculations, date rollover, meal-specific caching, and record updates.
 
 ## Interface
 Input: component B nutrient estimates, confirmed consumption, manual records and user profile/goals.
 Output: daily totals, remaining targets/bounds and validated Gordon menu data for component D.
 
-Generic meal-photo estimates are independent of Gordon menu recipes. Keep component notes here and reusable code in ../src/. Profiles, food logs and private identity mappings must stay outside this public repository.
+Generic meal-photo estimates are independent of Gordon menu recipes. Reusable C implementations live here in `targets.py`, `tracker.py`, and `menu.py`; shared dataset preparation and nutrition evaluation live in [src](../src/README.md). Profiles, food logs and private identity mappings must stay outside this public repository.
+
+In the [final B18 notebook](../final/Final_results_with_Pipeline_demo.ipynb), C receives the selected B18 whole-plate prediction, or B11 when food review is explicitly skipped. It applies `CONSUMED_FRACTION` once during aggregation. The demo constructs `DailyTargets` from `DEMO_TARGETS` and optionally adds an example breakfast; profile-based calculation is available separately through this package. C's normalized menu and daily summary feed D via `plan_from_component_c`. See the [final architecture](../docs/architecture.md).
 
 ## Implemented behavior
 
@@ -49,7 +52,8 @@ print(tracker.daily_summary(datetime.now(ZoneInfo("America/Chicago")).date(), ta
 Run the dependency-free tests from the repository root:
 
 ```bash
-python -m unittest tests.test_daily_tracking -v
+python -m unittest discover -s tests -p 'test_daily_tracking.py' -v
+python -m unittest discover -s tests -p 'test_cd_integration.py' -v
 ```
 
 The default Gordon endpoint is `https://wisc-housingdining.api.nutrislice.com`. Live menu availability remains an external dependency; automated tests use injected fixtures and do not contact it.

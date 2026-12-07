@@ -2,14 +2,34 @@
 
 This directory contains shared data preparation (`build_splits.py`,
 `download_photos.py`, `html_plate_review.py`), nutrition evaluation (`evaluate.py`),
-and A/B integration checks (`audit_ab_integration.py`, `smoke_ab_pipeline.py`).
+and historical A/B integration checks (`audit_ab_integration.py`,
+`smoke_ab_pipeline.py`).
 
-Component B's feature extraction, regression training, and median baseline are
-in [B_nutrition_estimation](../B_nutrition_estimation/README.md). Import them using
-the `B_nutrition_estimation` package, or run their scripts from the repository root.
+## Final integrated entry point
 
-Experiments and the future product interface should call the same shared logic. Document component input/output contracts before integration. Add dependencies, run instructions, and appropriate interface checks with implementation.
+Use [Final_results_with_Pipeline_demo.ipynb](../final/Final_results_with_Pipeline_demo.ipynb)
+for the final **A → B18 with food review → C → D** demonstration. It uses
+B18 seed 0 and an explicit B11 fallback when review is skipped. The
+[root setup guide](../README.md#setup--run) describes asset access and execution;
+the [architecture](../docs/architecture.md) describes current interfaces.
 
-## Implemented packages
+## Implementation locations
 
-- Component C and D implementations live in their component directories: [`C_daily_tracking`](../C_daily_tracking/) and [`D_meal_planning`](../D_meal_planning/).
+| Location | Role |
+|---|---|
+| [A_food_segmentation](../A_food_segmentation/README.md) | SAM runtime, decoder adaptation, and standalone segmentation |
+| [B_nutrition_estimation](../B_nutrition_estimation/README.md) | Early feature extraction/regression/baseline scripts and navigation to final B18 |
+| [experiments/024](../experiments/024-tapped-foods-gpu/README.md) | Archived B18/B19 training source, settings, and results |
+| [C_daily_tracking](../C_daily_tracking/README.md) | Reference targets, SQLite intake tracking, and dated menu access |
+| [D_meal_planning](../D_meal_planning/README.md) | Menu-combination ranking and the C→D adapter |
+| [tests](../tests/) | Existing component and interface checks |
+
+Final B18 model/loading code is embedded in the notebook. Its recorded training
+source uses the historical B11 workspace setup described in
+[024's run notes](../experiments/024-tapped-foods-gpu/results/RUN_NOTES.md).
+Archived experiment code can depend on its restored source environment; it is
+not interchangeable with every script in the current root component packages.
+
+Experiments should reuse the formal [split manifests](../data/splits/README.md)
+and shared evaluation definitions. Preserve executed source snapshots and
+historical records when updating the integrated implementation.

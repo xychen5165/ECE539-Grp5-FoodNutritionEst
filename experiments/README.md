@@ -2,9 +2,9 @@
 
 All Part B experiments in one place: what each one tested, who ran it, and what it found. Each folder holds the full record; this page is the overview.
 
-**How to read the numbers.** Every score is the **normalized nutrient error** on the development split (538 dishes, 182 plate groups): for energy, protein, carbohydrate and fat, the average error divided by a typical dish's amount (training average), averaged over the four. Read it as a fraction of a typical dish: 0.737 ≈ 74% off; lower is better. Mass is reported separately. "±" is the standard deviation over three training seeds. The test split has not been used by any experiment.
+**How to read the numbers.** Nutrition scores below are normalized nutrient MAE on the development split (538 dishes, 182 plate groups): average the energy, protein, carbohydrate, and fat MAEs after dividing each by its training mean. Lower is better; mass MAE is separate. This is not per-dish percentage error or accuracy. Where reported, "±" is the standard deviation across three training seeds. Single-run and diagnostic results are labelled separately. No held-out final-test score is reported in these records.
 
-**Folders vs. "B" labels.** Folders are numbered 001–016. Model variants inside them are labelled B0–B12: for example, folder 005 contains B0–B3.
+**Folders vs. "B" labels.** Experiment folders currently run from 001 through 025; numbered model variants include B0–B19, and some folders contain pilots or diagnostics without a B label. For example, folder 005 contains B0–B3, and 024 contains B18/B19.
 
 ## All experiments, by person
 
@@ -24,7 +24,7 @@ Data splits, photo pipeline, baseline, first CLIP models, ingredient-composition
 | [020](020-depth-volume/README.md) | — | Add 16 height and volume numbers from Nutrition5k's overhead depth images to 002's frozen features (pilot) | 0.347 (CLIP only 0.355; depth only 0.576) | Small gain in all 3 seeds (clear in 1), mostly mass; big plates still underestimated. Research only: phone photos have no depth |
 | [021](021-depth-combinations/README.md) | B15–B17 | Depth on B11 (B15), plus the ingredient answer (B16) or before → after pairs (B17); run by YifeiDorthy | B15 0.2705 ± 0.0008; B16 0.2686 ± 0.0006; B17 0.2838 ± 0.0020 | Depth: small gain over B11 (all 3 seeds, intervals include zero), mostly mass; full plates still underestimated. B16 about equal to B15; B17 worse. Lookups on the trained features (019 lookup; ingredients + lookup) do not help. Research only: phone photos have no depth |
 | [022](022-gordon-menu-match/README.md) | — | App-side fix for hidden fat: CLIP picks today's Gordon menu items from the photo, nutrients come from Gordon's recipe values | Main food in CLIP's top 5 of a 65-item list: 72% (single foods 90%, mixed plates 54%), on Nutrition5k photos | Prototype; end-to-end accuracy at Gordon needs weighed Gordon photos; needs team agreement |
-| [023](023-menu-aware-composition/README.md) | — | Mass × shares of the items on a known list (pilot on frozen features): the day's 65-item menu, the items the user taps, or items guessed automatically | Menu 0.337; tapped visible items **0.290**; automatic 0.458 (direct 0.355, 016 composition 0.338) | Knowing which foods are on the plate clearly lowers the error (all 3 seeds), including fat; a menu alone does not, and automatic item guessing with frozen features is too weak. Next: on B11 (GPU) |
+| [023](023-menu-aware-composition/README.md) | — | Mass × shares of the items on a known list (pilot on frozen features): the day's 65-item menu, the items the user taps, or items guessed automatically | Menu 0.337; tapped visible items **0.290**; automatic 0.458 (direct 0.355, 016 composition 0.338) | Knowing which foods are on the plate clearly lowers the error (all 3 seeds), including fat; a menu alone does not, and automatic item guessing with frozen features is too weak. Follow-up on B11 completed in 024 |
 | [024](024-tapped-foods-gpu/README.md) | B18–B19 | 023's food list on B11 (B18) and on B11 + depth (B19), with the model's own food guess; scored with tapped, automatic, automatic + user additions, menu-only and no list | B18 tapped 0.2365 ± 0.0043; B19 tapped 0.2309 ± 0.0041; suggest + user adds 0.2555 / 0.2532; automatic 0.52 | Tapped foods lower the error in all seeds (vs B11, B15, B16). Suggest + add is borderline (intervals touch zero): the guess finds only 25% of the foods. Without a list, worse. Depth adds little |
 | [025](025-automatic-food-list/README.md) | — | Photo-only food list: the model's own food guess used softly, with the menu, or as a list trained on its own guesses (pilot on frozen features) | Best 0.335 (no list 0.338) | No gain: a guess from the same photo adds no information. The guess is still useful as a suggestion list for the user |
 
@@ -53,31 +53,39 @@ CLIP adaptation, loss and encoder variants B6–B12, error analysis (server), an
 | [010](010-b-gated-residual/README.md) | B8 | Gated fusion of the two views, CLIP frozen | 0.3307 ± 0.0027 | No gain over B4 |
 | [011](011-b-log-huber/README.md) | B9 | B8 + log targets and Huber loss | 0.3435 ± 0.0019 | No gain over B8 |
 | [012](012-b-energy-consistency/README.md) | B10 | B9 + penalty when energy ≠ 9·fat + 4·carbohydrate + 4·protein | 0.3428 ± 0.0025 | Slightly lower than B9; inconclusive |
-| [013](013-b-clip-vitb16/README.md) | **B11** | Official CLIP **ViT-B/16**, last two blocks trainable, original + crop | **0.2778 ± 0.0002** | **Best single model**; better than B6 in all 3 seeds (about 7% lower) |
+| [013](013-b-clip-vitb16/README.md) | **B11** | Official CLIP **ViT-B/16**, last two blocks trainable, original + crop | **0.2778 ± 0.0002** | **RGB baseline without food-list input**; better than B6 in all 3 seeds (about 7% lower) |
 | [014](014-b-mass-density/README.md) | B12 | Predict mass × nutrients per gram, with an auxiliary density loss | 0.2790 ± 0.0045 | No reliable gain over B11 |
 | [015](015-b-dev-error-analysis/README.md) | — | Where B11's error comes from (diagnostics, no new model) | — | See key findings below |
 | [Part A](../A_food_segmentation/method_comparison/README.md) | — | Four SAM segmentation variants on 103 annotated development photos | — | Selected no-prompt fine-tuned decoder: mean IoU 0.9717 |
 
 "Clearly better" means the paired plate-group bootstrap 95% interval of the score difference excludes zero for that seed.
 
-## What is best now
+## Final model and comparison conditions
 
-| | Score | What it is |
+**B18 with food review is the final integrated choice.** [Part 3 of the notebook](../final/Final_results_with_Pipeline_demo.ipynb) uses seed 0; B11 seed 0 is the explicit fallback when review is skipped. The reported three-seed means average separately evaluated models' scores and are not the demo's single-seed score or an ensemble.
+
+| Role / condition | Historical development score | Interpretation |
 |---|---|---|
-| Best single model | **B11, 0.2778 ± 0.0002** | Average of three separately trained B11 runs' errors. The reference model |
-| Lowest computed score | B11 three-model average, 0.2687 | Average the three B11 runs' predictions per dish, then score. Post-hoc, no new training; using it would need three models per photo ([record](013-b-clip-vitb16/run-records/B11-ensemble.md)) |
-| With depth (research only) | B16, 0.2686 ± 0.0006; B15 + B16 six-model average 0.2510 | Needs Nutrition5k's depth images, which phone photos do not have ([021](021-depth-combinations/README.md)) |
-| Lowest single run | B12 seed 1, 0.2752 | One lucky seed; B12's three-seed mean is 0.2790. Do not choose a method by its best seed |
+| B11 — RGB baseline, no food-list input | 0.2778 ± 0.0002 | Matched baseline and demo fallback |
+| B18 auto | 0.5153 ± 0.0138 | Proposals within a simulated 65-item menu; worse than B11 |
+| B18 auto-adds | 0.2555 ± 0.0013 | Simulated user additions; lower point estimate, but all paired 95% intervals include zero |
+| B18 tapped | 0.2365 ± 0.0043 | Correct visible-food list; improvement is conditional on this additional information |
+| B19 tapped — depth research | 0.2309 ± 0.0041 | Requires depth; not the final phone-photo model |
+| B11 three-model ensemble — post-hoc analysis | 0.2687 | Averages predictions; separate from three-seed score averaging and not deployed |
+
+The batch menus contain the true ingredients, and annotations simulate user additions/tapped lists. Part 3's single-photo B18 proposals use the vocabulary without that simulated-menu restriction. These batch scores do not establish unrestricted demo or Gordon-photo accuracy. The saved Colab auto-adds rerun reports 0.2556; the table preserves the historical experimental values.
+
+Other retained research includes B16 at 0.2686 ± 0.0006 and the B15+B16 six-model ensemble at 0.2510, both requiring depth. B12 seed 1 scored 0.2752, while its three-seed mean was 0.2790; that earlier seed diagnostic is not a model-selection rule. See [024 results](024-tapped-foods-gpu/results/README.md) and the [final architecture](../docs/architecture.md) for settings, information conditions, and limitations.
 
 ## What worked and what did not
 
-- **Worked:** keeping the original photo; adding a natural crop around the food (B4); letting CLIP's last two blocks adapt (B6); a stronger encoder (B11, the largest single gain); predicting through ingredient shares on frozen features (016, pilot); height and volume numbers from depth images (020 pilot and B15 on B11, small gains; not available from phone photos); the ingredient answer together with depth (B16).
-- **Did not help:** a grey-masked photo alone (B1); mask shape values (B3); unfreezing all of CLIP beyond two blocks (B7); gated fusion (B8); log targets and Huber loss (B9); an energy-consistency penalty (B10); predicting mass × density (B12); stronger regularization (003, gain within noise); predicting each ingredient's grams directly (016, P1); the ingredient-composition head on B11 (017); learning from before-and-after photos of the same plate (018, frozen and on B11; 021, B17 with depth); looking up the most similar training photos (019; also with trained features, 021); copying nutrients per gram from similar photos (021).
+- **Worked:** keeping the original photo; adding a natural crop around the food (B4); letting CLIP's last two blocks adapt (B6); a stronger encoder (B11, the largest single gain); predicting through ingredient shares on frozen features (016, pilot); height and volume numbers from depth images (020 pilot and B15 on B11, small gains; not available from phone photos); the ingredient answer together with depth (B16); list-constrained composition with correct visible foods (B18/B19, assisted development conditions).
+- **Did not help:** a grey-masked photo alone (B1); mask shape values (B3); unfreezing all of CLIP beyond two blocks (B7); gated fusion (B8); log targets and Huber loss (B9); an energy-consistency penalty (B10); predicting mass × density (B12); stronger regularization (003, gain within noise); automatic food-list proposals as a substitute for user information (024/025); predicting each ingredient's grams directly (016, P1); the ingredient-composition head on B11 (017); learning from before-and-after photos of the same plate (018, frozen and on B11; 021, B17 with depth); looking up the most similar training photos (019; also with trained features, 021); copying nutrients per gram from similar photos (021).
 
 ## Key findings and limits
 
 - **Error concentration (015):** the worst 54 of 538 dishes cause 33.5% of B11's total error. Portion and nutrient-density errors both occur. Keep all dishes; removing hard cases is not an improvement.
-- **What B11 gets wrong:** mass error is 17% of a typical dish, protein 28%, carbohydrate 26%, fat 33%. Most remaining error is about what the food is rather than how much (analysis behind 016).
+- **What B11 gets wrong:** mass MAE is about 17% of the training mean, protein 28%, carbohydrate 26%, and fat 33%. These normalized MAEs are not per-dish relative errors. Portion and composition errors both matter; 016 and 024 investigate ingredient information.
 - **True-mass check (015):** if B11 were given each dish's true mass, the score would be 0.2388. This uses the answer and is a diagnostic only, never a deployable result.
 - **Crops (015):** on the 103 annotated development photos, the crop boxes keep all annotated food pixels. This does not prove every mask outline or background is correct. Only 45 archived masks exactly match the handoff hashes.
 - **Neighbouring food (015, D1):** in one manually chosen dish (true 96 g), B11 predicts 230 g; covering a strip of neighbouring food gives 131–143 g, while an equal-area control gives 194–201 g. One case only, not a general rule.
@@ -91,14 +99,14 @@ CLIP adaptation, loss and encoder variants B6–B12, error analysis (server), an
 |---|---|---|
 | `README.md` | Main record: question, method, results, conclusion | All |
 | `run-records/B*.md` (also `E1`, `D1`) | One template-based record per variant | 005–015 |
-| `metrics.json`, `training_log.csv`, `dev_predictions_seed<N>.csv` | Per-seed metrics, per-epoch logs, per-dish predictions | All model experiments (in `results/` for 005–015) |
+| `metrics.json`, `training_log.csv`, `dev_predictions_seed<N>.csv` | Per-seed metrics, per-epoch logs, per-dish predictions | See each folder; 024 retains these under `results/` |
 | `COLAB.md` / `RUN.md` | How to rerun (Colab notebook path / server terminal path) | 005–007 / 008–015 |
 | `protocol.json`, `comparison.json`, `environment.json`, `artifact-manifest*.json` | Frozen settings, paired comparisons, runtime, hashes of external files | 005–015 |
-| `code/` and `code/README.md` | Exact code that produced the result, stored verbatim | 008–015 |
+| `code/` and `code/README.md` | Archived executed source; restore its recorded dependencies | 008–015 and later archived GPU experiments, including 024 |
 | `checks/` | Verification outputs (for example `package-validation.json`) | 008–015 |
 | `CONTRIBUTING_REVIEW.md` | Author's self-check against the contributing guide | 008–015 |
 
-Large files (model weights, photos, crops, masks, feature arrays) stay outside Git; each record's artifact manifest lists their hashes and storage.
+Large source inputs and model checkpoints generally stay outside Git. Some retained result packages include derived feature exports; check each record for its actual contents. Artifact manifests record fingerprints and historical locations. Integrated B18 inference downloads its configured weights/assets through notebook Setup; historical server paths alone are not a fresh-machine setup.
 
 ## Reference documents (in [reference/](reference/))
 
@@ -118,8 +126,9 @@ Large files (model weights, photos, crops, masks, feature arrays) stay outside G
 - **004–007:** run on Colab by Tardirisu and merged into `main` on November 22.
 - **008–012:** a record package added from `main` commit `94e6ba0`. The measured code is stored verbatim in each `code/` folder; a shared helper recreates its original paths in a fresh external workspace, so the shared product code is unchanged. Metrics, predictions, logs and frozen protocol and environment files are copied unchanged; original execution hashes are historical provenance.
 - **013–015:** published on `yifei/ab-combined-experiments` and fast-forward merged into `main` at `5cec389` on November 29 at the author's request. The 013 helper restores the external source and its verifier rechecks B11/B12, the three-model average and the diagnostics without training or test access ([RUN.md](013-b-clip-vitb16/RUN.md)).
+- **024:** retained B18/B19 training, prediction, comparison, environment, and source records are in [results/](024-tapped-foods-gpu/results/README.md). Historical no-push/no-merge statements describe those execution/publication stages, not the current presence of the records on main.
 - **Review:** independent teammate review of 008–015 has not been recorded. "Completed" means the development run finished, not that it was reviewed or tested on the final split.
 
 ## Adding an experiment
 
-Use the next folder number (`026-<short-name>`) and copy [run-template.md](run-template.md) as its record. Keep settings, small results and the record together; reusable code belongs in `src/` or the part's folder. Give exact commands and settings for every reported result, store large files outside Git with access instructions, and add a row to the table above. The evaluation plan is in [docs/architecture.md](../docs/architecture.md#training-and-evaluation).
+Use the next folder number (`026-<short-name>`) and copy [run-template.md](run-template.md) as its record. Keep settings, small results and the record together; reusable code belongs in `src/` or the part's folder. Give exact commands and settings for every reported result, store large files outside Git with access instructions, and add a row to the table above. The final design and evaluation conditions are in [docs/architecture.md](../docs/architecture.md).

@@ -40,9 +40,19 @@ accepted. Existing output directories are rejected to preserve earlier runs.
 
 Outputs are `mask.png` (0/255), `masked_rgb.png` (background RGB 128),
 `overlay.png`, and `prediction.json`. Dimensions match the original image, and
-food pixels retain their original RGB values. This is the image interface for
-Part B. No annotation, cached feature, nutrient label or human click is needed
+food pixels retain their original RGB values. These are the standalone A command's
+outputs. No annotation, cached feature, nutrient label or human click is needed
 at inference time. `sam_runtime.infer_rgb` exposes the same logic as a Python API.
+
+## Handoff to final B18
+
+The [final notebook](../final/Final_results_with_Pipeline_demo.ipynb) calls
+`sam_runtime.infer_rgb`, takes the predicted mask's bounding box, expands each
+side by 10% of the box dimension within the image boundary, and crops the
+original RGB. B18 receives both the original photo and that natural crop.
+The grey-background `masked_rgb.png` remains a standalone output and supports
+earlier experiments; it is not the final notebook's second B18 input.
+See the [final architecture](../docs/architecture.md) for the complete handoff.
 
 ## Setup and training
 
