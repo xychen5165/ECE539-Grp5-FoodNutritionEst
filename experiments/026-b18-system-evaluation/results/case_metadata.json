@@ -1,0 +1,23 @@
+{
+  "largest_regression": {
+    "dish_id": "dish_1560370804",
+    "plate_group": "group_01264",
+    "n_ingredients": "1",
+    "energy_mismatch_flag": "0",
+    "deprecated_ingredient_flag": "0"
+  },
+  "primary_failure": {
+    "dish_id": "dish_1568401090",
+    "plate_group": "group_01942",
+    "n_ingredients": "5",
+    "energy_mismatch_flag": "0",
+    "deprecated_ingredient_flag": "0"
+  },
+  "success_contrast": {
+    "dish_id": "dish_1563476463",
+    "plate_group": "group_01627",
+    "n_ingredients": "23",
+    "energy_mismatch_flag": "0",
+    "deprecated_ingredient_flag": "0"
+  }
+}

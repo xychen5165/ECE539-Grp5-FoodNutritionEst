@@ -1,0 +1,2 @@
+# Python csv.writer emits standard CRLF; preserve the executed CSV bytes.
+results/*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

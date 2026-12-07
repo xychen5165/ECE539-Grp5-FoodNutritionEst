@@ -220,3 +220,12 @@ Use the following format for each entry:
 - Outcome: Tapped 0.2365 (B18, vs B11 0.2778) and 0.2309 (B19, vs B15 0.2705), lower in all 3 seeds. Suggest + user adds: 0.2555 / 0.2532, lower in every seed but the intervals touch zero. Guess only: about 0.52. The guess keeps a median of 1 food and finds 25% of the visible foods; half of its suggestions are wrong. B19 vs B18: within noise.
 - Lesson and next action: Knowing the foods is worth about 0.04. The automatic suggestion is the weak part. The app should let the user add missing foods and remove wrong ones. B18 is the app candidate, with B11 as the fallback.
 - Evidence: [experiments/024-tapped-foods-gpu](../experiments/024-tapped-foods-gpu/README.md).
+
+### 2026-12-07 — Downstream B18 system replay and concrete cases
+
+- Scope: development replay and case analysis on `experiment/b18-system-evaluation`.
+- Attempt: Replay all 538 dev dishes and three seeds through C/D with the fixed historical Gordon dinner menu; score final outcomes using true labels. Compare B11/B18 simulated add-only intake and joint/protein-only ranking.
+- Outcome: Joint target deviation 0.01035 (B11) vs 0.01020 (B18); paired 95% interval includes zero. Both show 2.04% true ceiling violations despite satisfying perceived constraints. All 7,532 decisions independently reconstructed with zero score discrepancy.
+- Diagnostic: Rule-selected worst B18 case underestimates energy/fat; seed-0 planning produces 2,433.24 true daily kcal. Separate regression/success contrasts and limitations are retained.
+- Lesson and next action: Nutrient-error improvements do not automatically establish better final recommendations. Review scenario assumptions and evidence before merging; retain development and simulated-user labels. No retraining or final-test evaluation.
+- Evidence: [experiment 026](../experiments/026-b18-system-evaluation/README.md), [run record](../experiments/026-b18-system-evaluation/run-records/system-replay.md).
