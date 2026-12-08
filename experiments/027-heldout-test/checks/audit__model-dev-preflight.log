@@ -1,0 +1,4 @@
+/home/yuyf/heart-vit-env/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+preflight: completed B11 seed 0, 16 dishes
+preflight: completed B18 seed 0, 16 dishes

@@ -1,0 +1,8 @@
+{
+  "frozen_protocol_commit": "1b9e298fc23262ca0a47897e08811f1501828f14",
+  "parent_commit": "7e43cb2a1ca4362a0613f10a9275f277fd262d41",
+  "protocol_sha256": "684dfb7a246fefe8d971f4939d91eb02b106ce5a88038e25a3a63a8ac4e09f89",
+  "recorded_utc": "2026-12-08T22:26:07.312587+00:00",
+  "test_predictions_before_receipt": false,
+  "test_metrics_before_receipt": false
+}

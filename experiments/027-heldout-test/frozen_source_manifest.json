@@ -1,0 +1,26 @@
+{
+  "registered_utc": "2026-12-08T22:29:57.337527+00:00",
+  "before_first_test_prediction": true,
+  "frozen_protocol_commit": "1b9e298fc23262ca0a47897e08811f1501828f14",
+  "source_sha256": {
+    "experiments/027-heldout-test/code/run_evaluation.py": "269357ccf8645e608e723b5e09e97a279caa549e3b3636d05083c41ba952e2c6",
+    "experiments/027-heldout-test/code/verify_results.py": "4085ecb200fedccc934f14b6e83c481adf74a29da89305fa24646048c9abfb7f",
+    "experiments/027-heldout-test/code/prepare_inputs.py": "ea86dc2ce6529f09eaef3dbc749dfccb75ff0bd9855bca928f6800e981456f57",
+    "experiments/027-heldout-test/code/checkpoint_runtime.py": "499d3763641e1b30ea4a931a9a1886b45299256e6fcd677e15229d6d34e63f28",
+    "experiments/027-heldout-test/code/common.py": "f66c15045b5d20aeb2ef9cdb0cc8658d5cfe32abdf36303f4e25375126281da8",
+    "experiments/027-heldout-test/code/evaluate_heldout.py": "9471c00699eac5827bced0730824dee88e3e57c040a979cbc15980fe89646680",
+    "experiments/027-heldout-test/code/plot_results.py": "0e251bd4f78528e39caf049234cb5ab41cd73ebc8d52c23321015ae051964312",
+    "experiments/027-heldout-test/code/evaluate_system_test.py": "3d1d5ca48e0c39fd80ccf85d532686b66570b01b0111aa89e53416237ec21a91",
+    "experiments/027-heldout-test/code/test_heldout.py": "9565ec643227042aa5290294a6c46f55fe9c86dfd9d32d44aaebfcff7ee0a783",
+    "experiments/027-heldout-test/protocol.json": "684dfb7a246fefe8d971f4939d91eb02b106ce5a88038e25a3a63a8ac4e09f89",
+    "C_daily_tracking/targets.py": "bf95a908387436ec785216b84aaae1bd671864c56eb492f3182ba7c999300271",
+    "C_daily_tracking/__init__.py": "66c7ee34dba893de93e50d679d0f8b5e2bf2d8aa4ce5e3f46837e7c3d5125205",
+    "C_daily_tracking/menu.py": "8cda39f8d292e13a8e4a245a4b2ec0a3c9d34e6474fdda6588fe9b326d97d7e5",
+    "C_daily_tracking/tracker.py": "768998212a3558fcea51f7b88d79c9ea034e6d37296991b4276a02cb141dfb28",
+    "D_meal_planning/__init__.py": "b1c41f3f121a7df1ccefe17a53db9803267c2b6f82de80d87816d562607fc604",
+    "D_meal_planning/meal_planner.py": "f69165fbe8b00f9e0b40c875b3e9b5caec2fb1d4154305430ce555a592010235",
+    "A_food_segmentation/sam_runtime.py": "80085b0301d0478266d1b6911756fcc2d870b5e1e979af760d25bb62e68224a0",
+    "experiments/026-b18-system-evaluation/code/evaluate_system.py": "8dd275bce5f72a82a4a14babdd53d225c7b1ad5c098de5f973cc6df1632a72a6",
+    "experiments/026-b18-system-evaluation/inputs/gordon_2026-12-06_dinner.json": "5b31c5c2cf275fca21e11e127913dc297c7d51f8605ecc2912c5728330365072"
+  }
+}

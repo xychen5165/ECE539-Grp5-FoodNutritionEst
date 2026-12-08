@@ -1,0 +1,42 @@
+{
+  "end_utc": "2026-12-08T22:27:30.728220+00:00",
+  "model_training": false,
+  "records": [
+    {
+      "box_xyxy": [
+        256,
+        117,
+        601,
+        361
+      ],
+      "crop_sha256": "2de41eb935af25d6e5d009bebe2c39cb3f82c80fbccb0398d0e0ea9fd6c14a24",
+      "dish_id": "dish_1557853229",
+      "exact_historical_crop_match": true
+    },
+    {
+      "box_xyxy": [
+        285,
+        151,
+        482,
+        349
+      ],
+      "crop_sha256": "3212136b44085e663f6fbbb529ffc325d5b0dcf27af0b8452707d77691c21641",
+      "dish_id": "dish_1557861697",
+      "exact_historical_crop_match": true
+    },
+    {
+      "box_xyxy": [
+        310,
+        143,
+        514,
+        358
+      ],
+      "crop_sha256": "88fbcb1a8d28e1d9e9bcbcf335a6c8195d85d413ed3a2f1bbd58793e85986c87",
+      "dish_id": "dish_1557863012",
+      "exact_historical_crop_match": true
+    }
+  ],
+  "start_utc": "2026-12-08T22:27:20.122229+00:00",
+  "status": "passed",
+  "test_split_read": false
+}
