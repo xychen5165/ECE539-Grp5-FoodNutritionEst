@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "joint_policy": {
+    "B11": {
+      "seed_dish_decisions": 1518,
+      "true_ceiling_violations": 24,
+      "distinct_test_dishes_with_a_violation": 12,
+      "violation_rate": 0.015810276679841896,
+      "all_true_violations_have_underestimated_current_energy": true,
+      "maximum_energy_error_propagation_identity_difference": 3.410605131648481e-13
+    },
+    "B18-auto-adds": {
+      "seed_dish_decisions": 1518,
+      "true_ceiling_violations": 44,
+      "distinct_test_dishes_with_a_violation": 22,
+      "violation_rate": 0.028985507246376812,
+      "all_true_violations_have_underestimated_current_energy": true,
+      "maximum_energy_error_propagation_identity_difference": 3.410605131648481e-13
+    }
+  },
+  "scope": "Consistency check of predeclared outcomes; not a new model comparison or clinical study."
+}

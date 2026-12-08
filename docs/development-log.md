@@ -229,3 +229,12 @@ Use the following format for each entry:
 - Diagnostic: Rule-selected worst B18 case underestimates energy/fat; seed-0 planning produces 2,433.24 true daily kcal. Separate regression/success contrasts and limitations are retained.
 - Lesson and next action: Nutrient-error improvements do not automatically establish better final recommendations. Review scenario assumptions and evidence before merging; retain development and simulated-user labels. No retraining or final-test evaluation.
 - Evidence: [experiment 026](../experiments/026-b18-system-evaluation/README.md), [run record](../experiments/026-b18-system-evaluation/run-records/system-replay.md).
+
+### 2026-12-08 — Fixed-model reserved test and downstream audit
+
+- Contributor: YifeiDorthy (protocol, server evaluation, independent verification, and write-up).
+- Purpose: distinguish development selection/replay from independent final testing. Freeze the protocol at `1b9e298` and evaluator/preflight at `2f0cc92`, then run all 506 formal test dishes / 204 groups with existing development-selected SAM/B11/B18 weights. No training or test-based selection.
+- Outcome: B11 normalized nutrient MAE 0.2799; B18 + simulated additions 0.2627. Paired delta −0.01717 [−0.03575, 0.00095]: a 6.1% lower point estimate with uncertainty including zero. B18 calorie MAE is higher despite lower macro errors.
+- System finding: unchanged joint planner gives true final deviation 0.00992 vs 0.01015, with paired interval including zero. True energy-ceiling violations increase from 1.58% to 2.90%; all involve underestimated intake. Lower average nutrient error does not establish better recommendations.
+- Audit: 9,108 neural rows and 7,084 decisions independently reconstructed with zero metric discrepancy; all protected weights unchanged. The prior-access 505-dish sensitivity preserves the conclusions. Six dishes with unsupported ingredients retained; zero crop fallbacks. GPU run completed in about 9 min 15 sec including input preparation.
+- Evidence: [experiment 027](../experiments/027-heldout-test/README.md), [run record](../experiments/027-heldout-test/run-records/heldout-test.md), [report additions](../experiments/027-heldout-test/REPORT_ADDITIONS.md). Work remains on `experiment/b18-system-evaluation`, not main.

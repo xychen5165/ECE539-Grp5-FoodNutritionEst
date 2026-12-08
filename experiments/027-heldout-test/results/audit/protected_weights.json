@@ -1,0 +1,14 @@
+{
+  "sha256_before_and_after": {
+    "/home/yuyf/cs539/b11-clip-vitb16-20261129/clip-cache/ViT-B-16.pt": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+    "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/results/B11/checkpoints/seed0.pt": "6146065b65ebcc68de35c036fef92d0669ba7f7b283cac3641300d8f28ed61d4",
+    "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/results/B11/checkpoints/seed1.pt": "45e28a9aa0814d95cd32db8abef2f86ec12a193858a8e5913cd1c66633f9cc09",
+    "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/results/B11/checkpoints/seed2.pt": "af48aa0714ad3df7af2e08fdb082e6bfbbbaab9cdbb8fc8647b6fd276d2d5d7c",
+    "/home/yuyf/cs539/b18-tapped-20261205/run/results/B18/checkpoints/seed0.pt": "55e85f16a046977512659a28225853ffe79244aeb5a488deeefbef1982de76c7",
+    "/home/yuyf/cs539/b18-tapped-20261205/run/results/B18/checkpoints/seed1.pt": "7725999b815774cbf8cd3c639c82a8ce8fd981bc80ea91982e0380ba3b64d83b",
+    "/home/yuyf/cs539/b18-tapped-20261205/run/results/B18/checkpoints/seed2.pt": "6a52b2809386d4f759ad2066ca787c5b8771f52e1ed45733d235f86b91024f18",
+    "/home/yuyf/cs539/sam_prompt_free_20261120/A_food_segmentation/debug_validation/outputs/prompt_free_sam_v1/best_decoder.pt": "456c7afdc12dcb8e6ec009526178f5bc542f35493492904f09bc3a1d6af2c4ba",
+    "/home/yuyf/cs539/sam_prompt_free_20261120/checkpoints/sam_vit_b_01ec64.pth": "ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912"
+  },
+  "status": "unchanged"
+}

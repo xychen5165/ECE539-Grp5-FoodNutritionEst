@@ -1,0 +1,21 @@
+{
+  "A_train_tune_disjoint_verified": true,
+  "end_utc": "2026-12-08T22:37:00.901868+00:00",
+  "full_frame_fallbacks": 0,
+  "model_updates": false,
+  "n_test": 506,
+  "n_test_groups": 204,
+  "numpy": "2.0.2",
+  "open_clip_torch": "2.24.0",
+  "python": "3.9.25 (main, Apr 17 2026, 00:00:00) \n[GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "start_utc": "2026-12-08T22:31:37.004920+00:00",
+  "statistics_fit_on_test": false,
+  "status": "completed",
+  "torch": "2.8.0+cu128",
+  "unsupported_ingredient_dishes": 6,
+  "unsupported_names": [
+    "bread",
+    "tuna salad"
+  ],
+  "unsupported_total_ingredient_grams": 1186.0
+}

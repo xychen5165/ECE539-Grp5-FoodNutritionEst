@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "n_formal_test_dishes": 506,
+  "neural_prediction_rows_verified": 9108,
+  "all_truth_values_ids_and_groups_verified": true,
+  "all_neural_metrics_and_paired_intervals_reconstructed": true,
+  "maximum_neural_score_difference": 0.0,
+  "system_decision_rows_verified": 7084,
+  "unique_decisions": 7084,
+  "maximum_true_score_reconstruction_difference": 0.0,
+  "menu_membership_portions_ledger_and_true_constraints_verified": true,
+  "primary_system_aggregate_metrics_and_paired_intervals_reconstructed": true
+}

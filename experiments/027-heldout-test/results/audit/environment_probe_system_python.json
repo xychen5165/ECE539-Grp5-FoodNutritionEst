@@ -1,0 +1,9 @@
+{
+  "torch": "not registered",
+  "torchvision": "not registered",
+  "numpy": "2.0.2",
+  "Pillow": "not registered",
+  "open_clip_torch": "not registered",
+  "timm": "not registered",
+  "matplotlib": "not registered"
+}

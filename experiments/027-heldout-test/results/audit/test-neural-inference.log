@@ -1,0 +1,16 @@
+/home/yuyf/heart-vit-env/lib/python3.9/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+test: completed B11 seed 0, 506 dishes
+test: completed B18 seed 0, 506 dishes
+test: completed B11 seed 1, 506 dishes
+test: completed B18 seed 1, 506 dishes
+test: completed B11 seed 2, 506 dishes
+test: completed B18 seed 2, 506 dishes
+{
+  "B11": 0.27991728152376105,
+  "B18-auto": 0.5163567494441804,
+  "B18-auto-adds": 0.2627476379586269,
+  "B18-tapped": 0.24614246339761137,
+  "B18-full-auto": 0.510707403650705,
+  "B18-full-adds": 0.2722247691677007
+}

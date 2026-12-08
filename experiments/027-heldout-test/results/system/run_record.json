@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/home/yuyf/cs539/heldout-test-20261208/source/experiments/027-heldout-test/code/evaluate_system_test.py",
+    "--predictions",
+    "/home/yuyf/cs539/heldout-test-20261208/evaluation/neural",
+    "--output",
+    "/home/yuyf/cs539/heldout-test-20261208/evaluation/system"
+  ],
+  "elapsed_seconds": 58.46619230392389,
+  "end_utc": "2026-12-08T22:40:50.205659+00:00",
+  "fresh_neural_inference": false,
+  "menu_sha256": "5b31c5c2cf275fca21e11e127913dc297c7d51f8605ecc2912c5728330365072",
+  "numpy": "2.0.2",
+  "python": "3.9.25 (main, Apr 17 2026, 00:00:00) \n[GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "reused_replay_source_sha256": "8dd275bce5f72a82a4a14babdd53d225c7b1ad5c098de5f973cc6df1632a72a6",
+  "start_utc": "2026-12-08T22:39:51.739482+00:00",
+  "test_split_sha256": "2fc67f6693e91c285ad23220c5d3469bbf957529633800f385aab44216a13c66",
+  "training": false
+}

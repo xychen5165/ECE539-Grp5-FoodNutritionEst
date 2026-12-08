@@ -1,0 +1,229 @@
+Production D parity passed; 50 foods, 540375 actions
+Test C/D replay 50/506
+Test C/D replay 100/506
+Test C/D replay 150/506
+Test C/D replay 200/506
+Test C/D replay 250/506
+Test C/D replay 300/506
+Test C/D replay 350/506
+Test C/D replay 400/506
+Test C/D replay 450/506
+Test C/D replay 500/506
+{
+  "aggregate": [
+    {
+      "model": "B11",
+      "policy": "joint",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "true_joint_score_mean": 0.009923594025199838,
+      "true_joint_score_mean_seed_sd": 0.0006379882415767866,
+      "true_energy_target_gap_kcal_mean": 43.1678787878788,
+      "true_energy_target_gap_kcal_mean_seed_sd": 1.4770052721436409,
+      "true_protein_shortfall_g_mean": 0.6335441370223981,
+      "true_protein_shortfall_g_mean_seed_sd": 0.1592001691115194,
+      "true_carbohydrate_range_gap_g_mean": 0.3063109354413702,
+      "true_carbohydrate_range_gap_g_mean_seed_sd": 0.074386460065026,
+      "true_fat_range_gap_g_mean": 0.6503293807641634,
+      "true_fat_range_gap_g_mean_seed_sd": 0.1271761785077788,
+      "true_ceiling_violation_mean": 0.015810276679841896,
+      "true_ceiling_violation_mean_seed_sd": 0.005928853754940711,
+      "perceived_ceiling_violation_mean": 0.0,
+      "perceived_ceiling_violation_mean_seed_sd": 0.0,
+      "same_action_as_reference_policy_mean": 0.11264822134387352,
+      "same_action_as_reference_policy_mean_seed_sd": 0.013692101245603775,
+      "infeasible_rate": 0.0,
+      "infeasible_rate_seed_sd": 0.0,
+      "already_met_rate": 0.0,
+      "already_met_rate_seed_sd": 0.0,
+      "conditional_feasible_regret_mean": 0.008068654471960124,
+      "conditional_feasible_regret_mean_seed_sd": 0.0003265268273996211
+    },
+    {
+      "model": "B11",
+      "policy": "protein_only",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "true_joint_score_mean": 0.10818205029953525,
+      "true_joint_score_mean_seed_sd": 0.0013265550794387593,
+      "true_energy_target_gap_kcal_mean": 248.39949934123845,
+      "true_energy_target_gap_kcal_mean_seed_sd": 7.9682188419347755,
+      "true_protein_shortfall_g_mean": 0.8648287220026353,
+      "true_protein_shortfall_g_mean_seed_sd": 0.17091384225959677,
+      "true_carbohydrate_range_gap_g_mean": 68.67552700922266,
+      "true_carbohydrate_range_gap_g_mean_seed_sd": 0.7502250935043921,
+      "true_fat_range_gap_g_mean": 3.059209486166008,
+      "true_fat_range_gap_g_mean_seed_sd": 0.18092714729908943,
+      "true_ceiling_violation_mean": 0.005928853754940711,
+      "true_ceiling_violation_mean_seed_sd": 0.001976284584980237,
+      "perceived_ceiling_violation_mean": 0.0,
+      "perceived_ceiling_violation_mean_seed_sd": 0.0,
+      "same_action_as_reference_policy_mean": 0.4189723320158103,
+      "same_action_as_reference_policy_mean_seed_sd": 0.005228757531748204,
+      "infeasible_rate": 0.0,
+      "infeasible_rate_seed_sd": 0.0,
+      "already_met_rate": 0.0,
+      "already_met_rate_seed_sd": 0.0,
+      "conditional_feasible_regret_mean": 0.10695952936096763,
+      "conditional_feasible_regret_mean_seed_sd": 0.001226236348432448
+    },
+    {
+      "model": "B18-auto-adds",
+      "policy": "joint",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "true_joint_score_mean": 0.01014520711472268,
+      "true_joint_score_mean_seed_sd": 0.0009561466852965929,
+      "true_energy_target_gap_kcal_mean": 44.74320158102767,
+      "true_energy_target_gap_kcal_mean_seed_sd": 1.685676668875849,
+      "true_protein_shortfall_g_mean": 0.4405862977602108,
+      "true_protein_shortfall_g_mean_seed_sd": 0.01876848589922694,
+      "true_carbohydrate_range_gap_g_mean": 0.3015085638998682,
+      "true_carbohydrate_range_gap_g_mean_seed_sd": 0.04379090936264063,
+      "true_fat_range_gap_g_mean": 0.775125164690382,
+      "true_fat_range_gap_g_mean_seed_sd": 0.17971434074033482,
+      "true_ceiling_violation_mean": 0.028985507246376812,
+      "true_ceiling_violation_mean_seed_sd": 0.004973540471192853,
+      "perceived_ceiling_violation_mean": 0.0,
+      "perceived_ceiling_violation_mean_seed_sd": 0.0,
+      "same_action_as_reference_policy_mean": 0.13965744400527008,
+      "same_action_as_reference_policy_mean_seed_sd": 0.003018824568482118,
+      "infeasible_rate": 0.0,
+      "infeasible_rate_seed_sd": 0.0,
+      "already_met_rate": 0.0,
+      "already_met_rate_seed_sd": 0.0,
+      "conditional_feasible_regret_mean": 0.007289245916185371,
+      "conditional_feasible_regret_mean_seed_sd": 0.0004552417270483018
+    },
+    {
+      "model": "B18-auto-adds",
+      "policy": "protein_only",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "true_joint_score_mean": 0.11167037256842383,
+      "true_joint_score_mean_seed_sd": 0.0007146516795421567,
+      "true_energy_target_gap_kcal_mean": 258.5197628458498,
+      "true_energy_target_gap_kcal_mean_seed_sd": 1.3483217714278313,
+      "true_protein_shortfall_g_mean": 0.6669631093544138,
+      "true_protein_shortfall_g_mean_seed_sd": 0.068704092748141,
+      "true_carbohydrate_range_gap_g_mean": 70.76363636363637,
+      "true_carbohydrate_range_gap_g_mean_seed_sd": 0.3783363867645939,
+      "true_fat_range_gap_g_mean": 3.2592094861660086,
+      "true_fat_range_gap_g_mean_seed_sd": 0.16749088577015991,
+      "true_ceiling_violation_mean": 0.00790513833992095,
+      "true_ceiling_violation_mean_seed_sd": 0.0034230253114009438,
+      "perceived_ceiling_violation_mean": 0.0,
+      "perceived_ceiling_violation_mean_seed_sd": 0.0,
+      "same_action_as_reference_policy_mean": 0.4341238471673254,
+      "same_action_as_reference_policy_mean_seed_sd": 0.016808103850030398,
+      "infeasible_rate": 0.0,
+      "infeasible_rate_seed_sd": 0.0,
+      "already_met_rate": 0.0,
+      "already_met_rate_seed_sd": 0.0,
+      "conditional_feasible_regret_mean": 0.11007806333834826,
+      "conditional_feasible_regret_mean_seed_sd": 0.0004885883803939301
+    },
+    {
+      "model": "true-intake",
+      "policy": "joint",
+      "seeds": [
+        -1
+      ],
+      "true_joint_score_mean": 0.0008312203778208445,
+      "true_joint_score_mean_seed_sd": 0.0,
+      "true_energy_target_gap_kcal_mean": 3.7558102766798425,
+      "true_energy_target_gap_kcal_mean_seed_sd": 0.0,
+      "true_protein_shortfall_g_mean": 0.030652173913043517,
+      "true_protein_shortfall_g_mean_seed_sd": 0.0,
+      "true_carbohydrate_range_gap_g_mean": 0.18942687747035583,
+      "true_carbohydrate_range_gap_g_mean_seed_sd": 0.0,
+      "true_fat_range_gap_g_mean": 0.027549407114624502,
+      "true_fat_range_gap_g_mean_seed_sd": 0.0,
+      "true_ceiling_violation_mean": 0.0,
+      "true_ceiling_violation_mean_seed_sd": 0.0,
+      "perceived_ceiling_violation_mean": 0.0,
+      "perceived_ceiling_violation_mean_seed_sd": 0.0,
+      "same_action_as_reference_policy_mean": 1.0,
+      "same_action_as_reference_policy_mean_seed_sd": 0.0,
+      "infeasible_rate": 0.0,
+      "infeasible_rate_seed_sd": 0.0,
+      "already_met_rate": 0.0,
+      "already_met_rate_seed_sd": 0.0,
+      "conditional_feasible_regret_mean": 0.0,
+      "conditional_feasible_regret_mean_seed_sd": 0.0
+    },
+    {
+      "model": "true-intake",
+      "policy": "protein_only",
+      "seeds": [
+        -1
+      ],
+      "true_joint_score_mean": 0.11207185237654847,
+      "true_joint_score_mean_seed_sd": 0.0,
+      "true_energy_target_gap_kcal_mean": 274.86245059288535,
+      "true_energy_target_gap_kcal_mean_seed_sd": 0.0,
+      "true_protein_shortfall_g_mean": 0.0,
+      "true_protein_shortfall_g_mean_seed_sd": 0.0,
+      "true_carbohydrate_range_gap_g_mean": 73.20498023715415,
+      "true_carbohydrate_range_gap_g_mean_seed_sd": 0.0,
+      "true_fat_range_gap_g_mean": 2.72403162055336,
+      "true_fat_range_gap_g_mean_seed_sd": 0.0,
+      "true_ceiling_violation_mean": 0.0,
+      "true_ceiling_violation_mean_seed_sd": 0.0,
+      "perceived_ceiling_violation_mean": 0.0,
+      "perceived_ceiling_violation_mean_seed_sd": 0.0,
+      "same_action_as_reference_policy_mean": 1.0,
+      "same_action_as_reference_policy_mean_seed_sd": 0.0,
+      "infeasible_rate": 0.0,
+      "infeasible_rate_seed_sd": 0.0,
+      "already_met_rate": 0.0,
+      "already_met_rate_seed_sd": 0.0,
+      "conditional_feasible_regret_mean": 0.11124063199872763,
+      "conditional_feasible_regret_mean_seed_sd": 0.0
+    }
+  ],
+  "paired": [
+    {
+      "contrast": "B18-auto-adds minus B11",
+      "policy": "joint",
+      "metric": "true_joint_score",
+      "delta": 0.0002216130895228444,
+      "paired_plate_bootstrap_ci95": [
+        -0.0008884013814933728,
+        0.0013754934376396773
+      ],
+      "n_dishes": 506,
+      "n_plate_groups": 204,
+      "bootstrap_resamples": 1000,
+      "rng_seed": 539,
+      "seed_aggregation": "mean paired outcome difference per dish across seeds before group resampling"
+    },
+    {
+      "contrast": "B18-auto-adds minus B11",
+      "policy": "protein_only",
+      "metric": "true_joint_score",
+      "delta": 0.0034883222688885866,
+      "paired_plate_bootstrap_ci95": [
+        0.000629411759696777,
+        0.006506736073231247
+      ],
+      "n_dishes": 506,
+      "n_plate_groups": 204,
+      "bootstrap_resamples": 1000,
+      "rng_seed": 539,
+      "seed_aggregation": "mean paired outcome difference per dish across seeds before group resampling"
+    }
+  ]
+}

@@ -36,7 +36,7 @@ The historical development scores are B11 0.2778, B18 auto 0.5153, B18 auto-adds
 
 Batch auto/auto-adds use simulated 65-item menus containing the true ingredients. Additions and tapped lists simulate user input from annotations. The single-photo demo proposes over the vocabulary without that menu restriction. The batch scores therefore do not measure unrestricted demo or Gordon-photo accuracy. Auto-adds has a lower point estimate than B11, but all three paired 95% intervals include zero.
 
-The formal split has 2,135 training, 538 development, and 506 held-out test dishes. The displayed results are development results; no final-test score is reported. Nutrition5k paper test values are external context, not a matched baseline.
+The formal split has 2,135 training, 538 development, and 506 held-out test dishes. This notebook's displayed batch results remain development results. The separate [experiment 027 final evaluation](../experiments/027-heldout-test/README.md), completed December 8 with fixed development-selected weights, reports test scores of 0.2799 for B11 and 0.2627 for B18 + simulated additions. Its paired interval includes zero, and downstream planning did not improve. Saved predictions support fast CPU metric verification; fresh image inference has separate GPU instructions. No model was retrained. Nutrition5k paper test values are external context, not a matched baseline.
 
 Evidence and details:
 

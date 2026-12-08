@@ -43,7 +43,7 @@ Part 3 uses **B18 seed 0**, with predefined additions for the bundled photo or i
 
 ## Evaluation and evidence
 
-Nutrition5k is split by inferred physical plate group into **2,135 training, 538 development, and 506 held-out test dishes**. The results below are development results, with checkpoints selected on development data. No held-out final test score is reported here.
+Nutrition5k is split by inferred physical plate group into **2,135 training, 538 development, and 506 held-out test dishes**. The table below retains historical development results, with checkpoints selected on development data. The separate [fixed-model final test evaluation](experiments/027-heldout-test/README.md), completed December 8, reports B11 0.2799 and B18 + simulated additions 0.2627 normalized nutrient MAE. The paired interval includes zero, and downstream recommendations did not improve. Experiment 027 includes saved predictions, independent CPU verification, frozen settings, access caveats, and full GPU reproduction instructions; the integrated notebook still evaluates development data.
 
 | Model / food-list condition | Historical normalized nutrient MAE, mean ± SD over 3 seeds |
 |---|---|

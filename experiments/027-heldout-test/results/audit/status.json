@@ -1,0 +1,113 @@
+{
+  "completed_stages": [
+    {
+      "command": [
+        "/home/yuyf/cs539/b6-env/bin/python",
+        "-u",
+        "/home/yuyf/cs539/heldout-test-20261208/source/experiments/027-heldout-test/code/prepare_inputs.py",
+        "test",
+        "--sam",
+        "/home/yuyf/cs539/sam_prompt_free_20261120/checkpoints/sam_vit_b_01ec64.pth",
+        "--decoder",
+        "/home/yuyf/cs539/sam_prompt_free_20261120/A_food_segmentation/debug_validation/outputs/prompt_free_sam_v1/best_decoder.pt",
+        "--metadata",
+        "/home/yuyf/cs539/b13-composition-20261130/incoming/dish_metadata_cafe1.csv",
+        "--b18-checkpoint",
+        "/home/yuyf/cs539/b18-tapped-20261205/run/results/B18/checkpoints/seed0.pt",
+        "--output",
+        "/home/yuyf/cs539/heldout-test-20261208/evaluation/inputs"
+      ],
+      "end_utc": "2026-12-08T22:37:03.368542+00:00",
+      "exit_code": 0,
+      "stage": "prepare-test-inputs",
+      "start_utc": "2026-12-08T22:31:36.904762+00:00"
+    },
+    {
+      "command": [
+        "/home/yuyf/cs539/b6-env/bin/python",
+        "-u",
+        "/home/yuyf/cs539/heldout-test-20261208/source/experiments/027-heldout-test/code/evaluate_heldout.py",
+        "--mode",
+        "test",
+        "--manifest",
+        "/home/yuyf/cs539/heldout-test-20261208/evaluation/inputs/test_manifest.json",
+        "--b11-dir",
+        "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/results/B11/checkpoints",
+        "--b18-dir",
+        "/home/yuyf/cs539/b18-tapped-20261205/run/results/B18/checkpoints",
+        "--clip-cache",
+        "/home/yuyf/cs539/b11-clip-vitb16-20261129/clip-cache",
+        "--output",
+        "/home/yuyf/cs539/heldout-test-20261208/evaluation/neural"
+      ],
+      "end_utc": "2026-12-08T22:39:51.459756+00:00",
+      "exit_code": 0,
+      "stage": "test-neural-inference",
+      "start_utc": "2026-12-08T22:37:03.369133+00:00"
+    },
+    {
+      "command": [
+        "/home/yuyf/cs539/b6-env/bin/python",
+        "-u",
+        "/home/yuyf/cs539/heldout-test-20261208/source/experiments/027-heldout-test/code/verify_results.py",
+        "--neural",
+        "/home/yuyf/cs539/heldout-test-20261208/evaluation/neural"
+      ],
+      "end_utc": "2026-12-08T22:39:51.673199+00:00",
+      "exit_code": 0,
+      "stage": "verify-neural",
+      "start_utc": "2026-12-08T22:39:51.460178+00:00"
+    },
+    {
+      "command": [
+        "/home/yuyf/cs539/b6-env/bin/python",
+        "-u",
+        "/home/yuyf/cs539/heldout-test-20261208/source/experiments/027-heldout-test/code/evaluate_system_test.py",
+        "--predictions",
+        "/home/yuyf/cs539/heldout-test-20261208/evaluation/neural",
+        "--output",
+        "/home/yuyf/cs539/heldout-test-20261208/evaluation/system"
+      ],
+      "end_utc": "2026-12-08T22:40:50.420796+00:00",
+      "exit_code": 0,
+      "stage": "test-system-replay",
+      "start_utc": "2026-12-08T22:39:51.673414+00:00"
+    },
+    {
+      "command": [
+        "/home/yuyf/cs539/b6-env/bin/python",
+        "-u",
+        "/home/yuyf/cs539/heldout-test-20261208/source/experiments/027-heldout-test/code/verify_results.py",
+        "--neural",
+        "/home/yuyf/cs539/heldout-test-20261208/evaluation/neural",
+        "--system",
+        "/home/yuyf/cs539/heldout-test-20261208/evaluation/system"
+      ],
+      "end_utc": "2026-12-08T22:40:50.784752+00:00",
+      "exit_code": 0,
+      "stage": "verify-neural-and-system",
+      "start_utc": "2026-12-08T22:40:50.421333+00:00"
+    },
+    {
+      "command": [
+        "/home/yuyf/cs539/b6-env/bin/python",
+        "-u",
+        "/home/yuyf/cs539/heldout-test-20261208/source/experiments/027-heldout-test/code/plot_results.py",
+        "--neural",
+        "/home/yuyf/cs539/heldout-test-20261208/evaluation/neural",
+        "--system",
+        "/home/yuyf/cs539/heldout-test-20261208/evaluation/system",
+        "--output",
+        "/home/yuyf/cs539/heldout-test-20261208/evaluation/figures"
+      ],
+      "end_utc": "2026-12-08T22:40:51.235874+00:00",
+      "exit_code": 0,
+      "stage": "export-figures",
+      "start_utc": "2026-12-08T22:40:50.785028+00:00"
+    }
+  ],
+  "end_utc": "2026-12-08T22:40:51.877567+00:00",
+  "model_training": false,
+  "status": "completed",
+  "test_checkpoint_selection": false
+}
