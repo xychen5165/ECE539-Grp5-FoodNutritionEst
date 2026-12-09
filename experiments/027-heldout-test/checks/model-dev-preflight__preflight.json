@@ -1,0 +1,24 @@
+{
+  "comparisons_with_verified_dev_run": {
+    "B11": {
+      "max_absolute_prediction_difference": 0.0,
+      "within_rtol_1e-4_atol_0_002": true
+    },
+    "B18-auto": {
+      "max_absolute_prediction_difference": 0.0,
+      "within_rtol_1e-4_atol_0_002": true
+    },
+    "B18-auto-adds": {
+      "max_absolute_prediction_difference": 0.0,
+      "within_rtol_1e-4_atol_0_002": true
+    },
+    "B18-tapped": {
+      "max_absolute_prediction_difference": 0.0,
+      "within_rtol_1e-4_atol_0_002": true
+    }
+  },
+  "n_dev": 16,
+  "status": "passed",
+  "test_split_read": false,
+  "training": false
+}

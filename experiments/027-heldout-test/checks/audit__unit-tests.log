@@ -1,0 +1,12 @@
+test_add_only_review_retains_a_wrong_proposal (test_heldout.HeldoutGuards) ... ok
+test_crop_uses_exclusive_edge_and_ceiling_padding (test_heldout.HeldoutGuards) ... ok
+test_empty_and_full_masks_retain_the_dish (test_heldout.HeldoutGuards) ... ok
+test_full_vocabulary_fallback_excludes_hidden_top_score (test_heldout.HeldoutGuards) ... ok
+test_paired_identical_predictions_have_zero_interval (test_heldout.HeldoutGuards) ... ok
+test_shared_plate_is_rejected_even_with_different_dish_ids (test_heldout.HeldoutGuards) ... ok
+test_unsupported_test_ingredients_do_not_expand_vocabulary (test_heldout.HeldoutGuards) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.087s
+
+OK

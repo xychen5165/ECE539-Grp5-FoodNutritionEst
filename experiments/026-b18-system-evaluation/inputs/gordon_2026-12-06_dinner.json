@@ -1,0 +1,907 @@
+{
+  "cache_status": "miss",
+  "data_source": "LIVE GORDON NUTRISLICE",
+  "date": "2026-12-06",
+  "fetched_at": "2026-12-06T17:01:23.389329-06:00",
+  "items": [
+    {
+      "complete_for_planning": true,
+      "id": "1303567",
+      "name": "Buttermilk Biscuit",
+      "nutrients": {
+        "carbohydrate_g": 35.0,
+        "energy_kcal": 263.0,
+        "fat_g": 11.0,
+        "protein_g": 5.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "each"
+      },
+      "station": "side"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "2050465",
+      "name": "Mango Beef Curry",
+      "nutrients": {
+        "carbohydrate_g": 4.0,
+        "energy_kcal": 302.0,
+        "fat_g": 20.0,
+        "protein_g": 24.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "4 oz"
+      },
+      "station": "entree"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1303751",
+      "name": "French Cut Green Beans",
+      "nutrients": {
+        "carbohydrate_g": 8.0,
+        "energy_kcal": 64.0,
+        "fat_g": 2.9,
+        "protein_g": 1.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "4 oz"
+      },
+      "station": "side"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1303440",
+      "name": "Thai Veggie Meatballs w/ Green Curry",
+      "nutrients": {
+        "carbohydrate_g": 26.0,
+        "energy_kcal": 324.0,
+        "fat_g": 20.0,
+        "protein_g": 10.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "8.9 oz"
+      },
+      "station": "entree"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1336291",
+      "name": "Apricot Glazed Pork",
+      "nutrients": {
+        "carbohydrate_g": 6.0,
+        "energy_kcal": 82.0,
+        "fat_g": 3.3,
+        "protein_g": 8.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "serving"
+      },
+      "station": "entree"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1340267",
+      "name": "Jasmine Rice (VN)",
+      "nutrients": {
+        "carbohydrate_g": 33.0,
+        "energy_kcal": 153.0,
+        "fat_g": 0.3,
+        "protein_g": 3.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "4 oz"
+      },
+      "station": "side"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1303442",
+      "name": "Italian Roasted Normandy Vegetables",
+      "nutrients": {
+        "carbohydrate_g": 6.0,
+        "energy_kcal": 46.0,
+        "fat_g": 2.0,
+        "protein_g": 1.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "4 oz"
+      },
+      "station": "side"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1303507",
+      "name": "Refried Beans",
+      "nutrients": {
+        "carbohydrate_g": 17.0,
+        "energy_kcal": 108.0,
+        "fat_g": 1.8,
+        "protein_g": 5.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "4 oz"
+      },
+      "station": "side"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1303489",
+      "name": "Beef Taco Meat",
+      "nutrients": {
+        "carbohydrate_g": 3.0,
+        "energy_kcal": 151.0,
+        "fat_g": 10.0,
+        "protein_g": 9.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "2 oz"
+      },
+      "station": "meat"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1303517",
+      "name": "Chicken Tinga",
+      "nutrients": {
+        "carbohydrate_g": 2.0,
+        "energy_kcal": 67.0,
+        "fat_g": 3.0,
+        "protein_g": 7.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "2 oz"
+      },
+      "station": "other"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1381281",
+      "name": "Spanish Rice",
+      "nutrients": {
+        "carbohydrate_g": 9.0,
+        "energy_kcal": 47.0,
+        "fat_g": 0.7,
+        "protein_g": 1.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "4 oz"
+      },
+      "station": "side"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1303509",
+      "name": "Vegan Chorizo Crumbles",
+      "nutrients": {
+        "carbohydrate_g": 6.0,
+        "energy_kcal": 106.0,
+        "fat_g": 8.0,
+        "protein_g": 9.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "2 oz"
+      },
+      "station": "other"
+    },
+    {
+      "complete_for_planning": false,
+      "id": "3373",
+      "name": "Build Your Own Que Rico",
+      "nutrients": {
+        "carbohydrate_g": null,
+        "energy_kcal": null,
+        "fat_g": null,
+        "protein_g": null
+      },
+      "serving_size": {
+        "amount": null,
+        "unit": null
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1303382",
+      "name": "Seasoned Curly Fries",
+      "nutrients": {
+        "carbohydrate_g": 21.0,
+        "energy_kcal": 189.0,
+        "fat_g": 11.0,
+        "protein_g": 1.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "3 oz"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "2353652",
+      "name": "King's Hawaiian Sand Blended Burger",
+      "nutrients": {
+        "carbohydrate_g": 63.0,
+        "energy_kcal": 308.0,
+        "fat_g": 15.0,
+        "protein_g": 15.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "5 oz"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1303387",
+      "name": "Black Bean Burger (VN)",
+      "nutrients": {
+        "carbohydrate_g": 50.0,
+        "energy_kcal": 431.0,
+        "fat_g": 22.0,
+        "protein_g": 15.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "7.5 oz"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1309647",
+      "name": "Garbanzo Beans",
+      "nutrients": {
+        "carbohydrate_g": 6.0,
+        "energy_kcal": 35.0,
+        "fat_g": 0.7,
+        "protein_g": 2.0
+      },
+      "serving_size": {
+        "amount": "2",
+        "unit": "oz"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1340440",
+      "name": "Blueberries",
+      "nutrients": {
+        "carbohydrate_g": 15.0,
+        "energy_kcal": 65.0,
+        "fat_g": 0.0,
+        "protein_g": 0.0
+      },
+      "serving_size": {
+        "amount": "0.5",
+        "unit": "cups"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1309645",
+      "name": "Tempeh",
+      "nutrients": {
+        "carbohydrate_g": 12.0,
+        "energy_kcal": 160.0,
+        "fat_g": 4.5,
+        "protein_g": 18.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "3 oz"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "2296008",
+      "name": "Baby Carrots",
+      "nutrients": {
+        "carbohydrate_g": 1.0,
+        "energy_kcal": 2.0,
+        "fat_g": 0.0,
+        "protein_g": 0.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "carrot"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1473984",
+      "name": "Celery Sticks",
+      "nutrients": {
+        "carbohydrate_g": 13.0,
+        "energy_kcal": 64.0,
+        "fat_g": 0.8,
+        "protein_g": 3.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "lbs"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1311133",
+      "name": "Diced Chicken",
+      "nutrients": {
+        "carbohydrate_g": 0.0,
+        "energy_kcal": 30.0,
+        "fat_g": 0.5,
+        "protein_g": 6.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "oz"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1927133",
+      "name": "Fruit Grapes Whole",
+      "nutrients": {
+        "carbohydrate_g": 10.0,
+        "energy_kcal": 40.0,
+        "fat_g": 0.3,
+        "protein_g": 0.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "2 oz"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1903169",
+      "name": "Honeydew Melon Slices",
+      "nutrients": {
+        "carbohydrate_g": 4.0,
+        "energy_kcal": 14.0,
+        "fat_g": 0.1,
+        "protein_g": 0.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "slice"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "2346999",
+      "name": "Mango Chunks",
+      "nutrients": {
+        "carbohydrate_g": 4.0,
+        "energy_kcal": 18.0,
+        "fat_g": 0.1,
+        "protein_g": 0.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "oz"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1340101",
+      "name": "Chicken Chili",
+      "nutrients": {
+        "carbohydrate_g": 27.0,
+        "energy_kcal": 277.0,
+        "fat_g": 10.0,
+        "protein_g": 19.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "cup  12 oz"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1309649",
+      "name": "Garden Vegetable Soup",
+      "nutrients": {
+        "carbohydrate_g": 15.0,
+        "energy_kcal": 111.0,
+        "fat_g": 5.0,
+        "protein_g": 3.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "cup  12 oz"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "2128865",
+      "name": "Strawberry Greek Yogurt",
+      "nutrients": {
+        "carbohydrate_g": 18.0,
+        "energy_kcal": 160.0,
+        "fat_g": 3.0,
+        "protein_g": 11.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "6 oz"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": false,
+      "id": "13195",
+      "name": "Build Your Own Salad Bar",
+      "nutrients": {
+        "carbohydrate_g": null,
+        "energy_kcal": null,
+        "fat_g": null,
+        "protein_g": null
+      },
+      "serving_size": {
+        "amount": null,
+        "unit": null
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": false,
+      "id": "3371",
+      "name": "Build Your Own Yogurt Bar",
+      "nutrients": {
+        "carbohydrate_g": null,
+        "energy_kcal": null,
+        "fat_g": null,
+        "protein_g": null
+      },
+      "serving_size": {
+        "amount": null,
+        "unit": null
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1311109",
+      "name": "Hummus",
+      "nutrients": {
+        "carbohydrate_g": 1.0,
+        "energy_kcal": 26.0,
+        "fat_g": 2.1,
+        "protein_g": 1.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "Tbsp"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1392539",
+      "name": "Quinoa - Grain",
+      "nutrients": {
+        "carbohydrate_g": 11.0,
+        "energy_kcal": 66.0,
+        "fat_g": 1.0,
+        "protein_g": 2.0
+      },
+      "serving_size": {
+        "amount": "2",
+        "unit": "oz"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": false,
+      "id": "2483536",
+      "name": "-0366579",
+      "nutrients": {
+        "carbohydrate_g": null,
+        "energy_kcal": null,
+        "fat_g": null,
+        "protein_g": null
+      },
+      "serving_size": {
+        "amount": "0.5",
+        "unit": "sheet cake"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "2366335",
+      "name": "Bar Cranberry Apple Crumble - gcp",
+      "nutrients": {
+        "carbohydrate_g": 28.0,
+        "energy_kcal": 171.0,
+        "fat_g": 6.0,
+        "protein_g": 2.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "each"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "2366339",
+      "name": "Chocolate Zucchini Bread - gcp",
+      "nutrients": {
+        "carbohydrate_g": 25.0,
+        "energy_kcal": 182.0,
+        "fat_g": 9.0,
+        "protein_g": 3.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "serving"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1309671",
+      "name": "Double Chocolate Chip Cookie",
+      "nutrients": {
+        "carbohydrate_g": 25.0,
+        "energy_kcal": 188.0,
+        "fat_g": 10.0,
+        "protein_g": 2.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "each"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1868527",
+      "name": "-Banana Cake w/ Brown Sugar Frost",
+      "nutrients": {
+        "carbohydrate_g": 31.0,
+        "energy_kcal": 210.0,
+        "fat_g": 9.0,
+        "protein_g": 1.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "each"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1428806",
+      "name": "Chocolate Ice Cream (Soft Serve)",
+      "nutrients": {
+        "carbohydrate_g": 27.0,
+        "energy_kcal": 168.0,
+        "fat_g": 6.0,
+        "protein_g": 4.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "serving"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1428807",
+      "name": "Vanilla Ice Cream (Soft Serve)",
+      "nutrients": {
+        "carbohydrate_g": 25.0,
+        "energy_kcal": 168.0,
+        "fat_g": 6.0,
+        "protein_g": 4.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "serving"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1328160",
+      "name": "Assorted Donuts",
+      "nutrients": {
+        "carbohydrate_g": 0.0,
+        "energy_kcal": 0.0,
+        "fat_g": 0.0,
+        "protein_g": 0.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "each"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1305937",
+      "name": "Pizza Slice BBQ Chicken & Bacon",
+      "nutrients": {
+        "carbohydrate_g": 42.0,
+        "energy_kcal": 383.0,
+        "fat_g": 15.0,
+        "protein_g": 21.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "slice"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1303319",
+      "name": "Cheese Pizza Slice (Veg)",
+      "nutrients": {
+        "carbohydrate_g": 36.0,
+        "energy_kcal": 298.0,
+        "fat_g": 11.0,
+        "protein_g": 15.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "slice"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1303323",
+      "name": "Pepperoni Pizza Slice",
+      "nutrients": {
+        "carbohydrate_g": 43.0,
+        "energy_kcal": 400.0,
+        "fat_g": 17.0,
+        "protein_g": 19.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "slice"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": false,
+      "id": "1322337",
+      "name": "C - Steamed Broccoli",
+      "nutrients": {
+        "carbohydrate_g": null,
+        "energy_kcal": null,
+        "fat_g": 1.0,
+        "protein_g": 6.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "cups"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1303161",
+      "name": "Beef & Chicken Meatballs",
+      "nutrients": {
+        "carbohydrate_g": 3.0,
+        "energy_kcal": 128.0,
+        "fat_g": 9.0,
+        "protein_g": 9.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "2 oz"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1392679",
+      "name": "Italian Chicken",
+      "nutrients": {
+        "carbohydrate_g": 1.0,
+        "energy_kcal": 113.0,
+        "fat_g": 4.6,
+        "protein_g": 17.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "3 oz"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "2032375",
+      "name": "Jackfruit Meatballs",
+      "nutrients": {
+        "carbohydrate_g": 6.0,
+        "energy_kcal": 118.0,
+        "fat_g": 8.0,
+        "protein_g": 6.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "2"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1375717",
+      "name": "Pasta (VN)",
+      "nutrients": {
+        "carbohydrate_g": 90.0,
+        "energy_kcal": 422.0,
+        "fat_g": 3.6,
+        "protein_g": 8.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "5 oz"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1303434",
+      "name": "Whole Grain Pasta (VN)",
+      "nutrients": {
+        "carbohydrate_g": 62.0,
+        "energy_kcal": 305.0,
+        "fat_g": 4.6,
+        "protein_g": 6.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "5 oz"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1303436",
+      "name": "Gluten Free Rotini (VN)",
+      "nutrients": {
+        "carbohydrate_g": 51.0,
+        "energy_kcal": 222.0,
+        "fat_g": 1.2,
+        "protein_g": 5.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "aycte"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1303414",
+      "name": "Homemade Alfredo Sauce",
+      "nutrients": {
+        "carbohydrate_g": 5.0,
+        "energy_kcal": 146.0,
+        "fat_g": 12.0,
+        "protein_g": 4.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "3 oz"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1303587",
+      "name": "Homestyle Marinara Sauce",
+      "nutrients": {
+        "carbohydrate_g": 7.0,
+        "energy_kcal": 41.0,
+        "fat_g": 1.2,
+        "protein_g": 1.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "3 oz"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1769957",
+      "name": "Tomato Cream Sauce",
+      "nutrients": {
+        "carbohydrate_g": 8.0,
+        "energy_kcal": 153.0,
+        "fat_g": 13.0,
+        "protein_g": 1.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "3 oz"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1303435",
+      "name": "Zucchini Noodles",
+      "nutrients": {
+        "carbohydrate_g": 5.0,
+        "energy_kcal": 26.0,
+        "fat_g": 0.0,
+        "protein_g": 2.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "6 oz"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": true,
+      "id": "1506603",
+      "name": "Egg Salad Filling",
+      "nutrients": {
+        "carbohydrate_g": 2.0,
+        "energy_kcal": 124.0,
+        "fat_g": 9.0,
+        "protein_g": 10.0
+      },
+      "serving_size": {
+        "amount": "1",
+        "unit": "serving"
+      },
+      "station": "Build Your Own"
+    },
+    {
+      "complete_for_planning": false,
+      "id": "3658",
+      "name": "Build Your Own Sandwich & Breakfast Sandwich",
+      "nutrients": {
+        "carbohydrate_g": null,
+        "energy_kcal": null,
+        "fat_g": null,
+        "protein_g": null
+      },
+      "serving_size": {
+        "amount": null,
+        "unit": null
+      },
+      "station": "Build Your Own"
+    }
+  ],
+  "meal": "dinner",
+  "source_url": "https://wisc-housingdining.api.nutrislice.com/menu/api/weeks/school/gordon-avenue-market/menu-type/dinner/2026/12/06/",
+  "timezone": "America/Chicago"
+}

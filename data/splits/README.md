@@ -8,6 +8,8 @@ Which dishes are used for training, development and the final test. Everyone on 
 | `dev.csv` | 538 | 182 | Check progress and choose settings (for example, when to stop training). |
 | `test.csv` | 506 | 204 | Final results only, used once at the end. Do not tune on these. |
 
+**December 8 final evaluation:** [Experiment 027](../../experiments/027-heldout-test/README.md) now evaluates this unchanged test file using previously selected B11/B18 checkpoints and fixed preprocessing/planner settings. This is separate from the 538-dish development replay in experiment 026. A historical A audit records prior viewing of one test photo, not A training/tuning; the predeclared sensitivity excluding its whole group reports 505 dishes / 203 groups alongside the primary all-506 result. Exact reproduction is allowed, but choosing further settings using these outcomes would require a new independent evaluation. No split IDs, groups, or labels were changed.
+
 ## How the files are built
 
 ```mermaid

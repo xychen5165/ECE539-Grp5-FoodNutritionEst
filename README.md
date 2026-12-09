@@ -43,10 +43,10 @@ Part 3 uses **B18 seed 0**, with predefined additions for the bundled photo or i
 
 ## Evaluation and evidence
 
-Nutrition5k is split by inferred physical plate group into **2,135 training, 538 development, and 506 held-out test dishes**. The table below and the integrated Colab notebook's batch evaluation report development results. Checkpoints were selected on the development split and kept fixed for the held-out evaluation.
+Nutrition5k is split by inferred physical plate group into **2,135 training, 538 development, and 506 held-out test dishes**. The table below retains historical development results, with checkpoints selected on development data. The separate fixed-model final test evaluation, completed December 8, reports B11 0.2799 and B18 + simulated additions 0.2627 normalized nutrient MAE. The paired interval includes zero, and downstream recommendations did not improve. The integrated notebook still evaluates development data.
 
-- [Experiment 026 — Downstream development evaluation](https://github.com/xychen5165/ECE539-Grp5-FoodNutritionEst/blob/7e43cb2a1ca4362a0613f10a9275f277fd262d41/experiments/026-b18-system-evaluation/README.md) replays 538 development dishes through intake tracking and Gordon meal planning. It includes planning metrics, diagnostic cases, and reproduction commands.
-- [Experiment 027 — Held-out final evaluation](https://github.com/xychen5165/ECE539-Grp5-FoodNutritionEst/blob/c97aa0be997fd73c25469c506f766b291f155445/experiments/027-heldout-test/README.md) evaluates the fixed models on 506 test dishes and replays their downstream planning outcomes. It includes the protocol, saved results, GPU reproduction commands, and CPU-only verification of stored results.
+- [Experiment 026 — Downstream development evaluation](experiments/026-b18-system-evaluation/README.md) replays 538 development dishes through intake tracking and Gordon meal planning. It includes planning metrics, diagnostic cases, and reproduction commands.
+- [Experiment 027 — Held-out final evaluation](experiments/027-heldout-test/README.md) evaluates the fixed models on 506 test dishes and replays their downstream planning outcomes. It includes the protocol, saved predictions, access caveats, GPU reproduction commands, and CPU-only verification of stored results.
 
 | Model / food-list condition | Historical normalized nutrient MAE, mean ± SD over 3 seeds |
 |---|---|

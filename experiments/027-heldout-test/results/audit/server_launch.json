@@ -1,0 +1,33 @@
+{
+  "launched_utc": "2026-12-08T22:31:36.012857+00:00",
+  "source_commit": "2f0cc9247dce235d6a92f53b8a959dbe9ab5b5eb",
+  "tmux_session": "cs539-heldout-20261208",
+  "command": [
+    "env",
+    "CUDA_VISIBLE_DEVICES=0",
+    "PYTHONPATH=/home/yuyf/cs539/sam_prompt_free_20261120/python_deps",
+    "PYTHONDONTWRITEBYTECODE=1",
+    "HF_HUB_OFFLINE=1",
+    "TRANSFORMERS_OFFLINE=1",
+    "OMP_NUM_THREADS=4",
+    "/home/yuyf/cs539/b6-env/bin/python",
+    "-u",
+    "/home/yuyf/cs539/heldout-test-20261208/source/experiments/027-heldout-test/code/run_evaluation.py",
+    "--run-root",
+    "/home/yuyf/cs539/heldout-test-20261208/evaluation",
+    "--sam",
+    "/home/yuyf/cs539/sam_prompt_free_20261120/checkpoints/sam_vit_b_01ec64.pth",
+    "--decoder",
+    "/home/yuyf/cs539/sam_prompt_free_20261120/A_food_segmentation/debug_validation/outputs/prompt_free_sam_v1/best_decoder.pt",
+    "--metadata",
+    "/home/yuyf/cs539/b13-composition-20261130/incoming/dish_metadata_cafe1.csv",
+    "--b11-dir",
+    "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/results/B11/checkpoints",
+    "--b18-dir",
+    "/home/yuyf/cs539/b18-tapped-20261205/run/results/B18/checkpoints",
+    "--clip-cache",
+    "/home/yuyf/cs539/b11-clip-vitb16-20261129/clip-cache"
+  ],
+  "main_merged": false,
+  "model_training": false
+}

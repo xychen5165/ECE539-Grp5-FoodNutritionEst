@@ -1,0 +1,130 @@
+{
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 158,
+      "sha256": "6ee72960de2d0ee1ac5aa209ee71c9e0b569e656eeef5697fdd8f2f5518d180b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 11878,
+      "sha256": "5550e4372c008f5e025d3c04914b101c85ce0d9a2587ad3582d5df65d669e5cd"
+    },
+    {
+      "path": "REPORT_ADDITIONS.md",
+      "bytes": 5705,
+      "sha256": "f186260264c132be840c1496f961680886123962aa7637e5cb694c27009e4b38"
+    },
+    {
+      "path": "code/evaluate_system.py",
+      "bytes": 21423,
+      "sha256": "8dd275bce5f72a82a4a14babdd53d225c7b1ad5c098de5f973cc6df1632a72a6"
+    },
+    {
+      "path": "code/plot_results.py",
+      "bytes": 3331,
+      "sha256": "e44bb59a0f47a3ad10e6d62e161834491b3d5691858e0afa8d2b767d19cf447f"
+    },
+    {
+      "path": "code/test_evaluate_system.py",
+      "bytes": 4782,
+      "sha256": "26ae349c4ef82909c97f793071b0f45a708d00e6fbadd4544023e43e5dd21bca"
+    },
+    {
+      "path": "code/verify_saved_results.py",
+      "bytes": 3806,
+      "sha256": "6564dbb12df6ecad5955386ec2d0d6f5305cae0486bb3c1da5c539804e1233f9"
+    },
+    {
+      "path": "inputs/gordon_2026-12-06_dinner.json",
+      "bytes": 20607,
+      "sha256": "5b31c5c2cf275fca21e11e127913dc297c7d51f8605ecc2912c5728330365072"
+    },
+    {
+      "path": "protocol.json",
+      "bytes": 3808,
+      "sha256": "068111deabac39a9c7b7e6a17fe012f770aef726e0fb94f8d8c3cd72479948d8"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 32,
+      "sha256": "66099f2ce19ef46b823a186202fb915a040d028f3fa73c5b1196ce51d0eb87aa"
+    },
+    {
+      "path": "results/case_comparison.png",
+      "bytes": 118809,
+      "sha256": "b9c7a69de16cd40803657fef21a3f4e95d0b26155b873760446067add5725ac9"
+    },
+    {
+      "path": "results/case_metadata.json",
+      "bytes": 587,
+      "sha256": "2d97ff5e42223632c6bc74c6d3b57598928103b4605a779549df4773a5a32a19"
+    },
+    {
+      "path": "results/case_ranking.csv",
+      "bytes": 69079,
+      "sha256": "fc810777c6e25c4818c49886781cc320477c8798652ca52972a9d8fe429cf563"
+    },
+    {
+      "path": "results/case_studies.md",
+      "bytes": 4954,
+      "sha256": "45b048b8d47251812327799d98da6ed7fac1c745e92a456ae3b14c0e18ee6dca"
+    },
+    {
+      "path": "results/cases.json",
+      "bytes": 38300,
+      "sha256": "40f54539a9d41a7979d9d0e1de308f83b3842a6a95dd8f216966f0faf64d0f6a"
+    },
+    {
+      "path": "results/image_review.json",
+      "bytes": 1918,
+      "sha256": "dc90a45f7fb64023a0b2f1eacbf9275f3e2f6e31ac0f5e5f8dce41228f6b4a89"
+    },
+    {
+      "path": "results/independent_verification.json",
+      "bytes": 177,
+      "sha256": "2270795ac313c0712bfed587d9b721de9d2753031378355b9e2ef35cd0224be1"
+    },
+    {
+      "path": "results/metrics.json",
+      "bytes": 23102,
+      "sha256": "23e95f55cfc34e2b0a8c8805dc6fc5b3843fc5c9857e65943fda7be7a9446c26"
+    },
+    {
+      "path": "results/run_record.json",
+      "bytes": 3356,
+      "sha256": "294cb078af4a2612b3f585c026ebb1922802fb3fc9d47d9fe7a65cfcb96868fc"
+    },
+    {
+      "path": "results/summary_table.md",
+      "bytes": 596,
+      "sha256": "82872ba4a711ce0d373c145dfd155d4c2539d3064aacba91c1aa37bc3602a1fe"
+    },
+    {
+      "path": "results/system_comparison.png",
+      "bytes": 112413,
+      "sha256": "0737cf108379ec89884d455a7be5c1ca22cf47ea49667288bdc98fa5b868ac10"
+    },
+    {
+      "path": "results/system_outcomes.csv",
+      "bytes": 2258618,
+      "sha256": "5a8850b910e59b05e42015033e3f9fc212eaa7f104cc3d6fda85ad3f04ed7c60"
+    },
+    {
+      "path": "results/test_summary.json",
+      "bytes": 573,
+      "sha256": "0be69ab4c60144539948e702168352f53f0818159b075c506ac263252f0a468e"
+    },
+    {
+      "path": "results/verification.json",
+      "bytes": 761,
+      "sha256": "839a7e94855fb003a495df0e2c5f73cde929bc9f97ff25ca7a7d99f00df9d964"
+    },
+    {
+      "path": "run-records/system-replay.md",
+      "bytes": 5492,
+      "sha256": "7e25356c5eae6f58d395b738da2e9d9f158199bf48f66597fdc388ba107c3f65"
+    }
+  ],
+  "scope": "New experiment artifacts only; source inputs and product-code hashes are in results/run_record.json. Raw source photos remain external."
+}

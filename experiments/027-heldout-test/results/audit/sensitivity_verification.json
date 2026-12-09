@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "excluded_plate_group": "group_00775",
+  "remaining_dishes": 505,
+  "remaining_plate_groups": 203,
+  "neural_and_system_sensitivity_metrics_independently_reconstructed": true
+}

@@ -1,0 +1,20 @@
+{
+  "new_evaluator_tests": {
+    "count": 4,
+    "passed": true,
+    "command": "python -m unittest discover -s experiments/026-b18-system-evaluation/code -p 'test_*.py' -v"
+  },
+  "existing_cd_integration_tests": {
+    "count": 2,
+    "passed": true
+  },
+  "existing_daily_tracking_tests": {
+    "count": 8,
+    "passed": true
+  },
+  "saved_result_reconstruction_rows": 7532,
+  "score_reconstruction_max_error": 0.0,
+  "per_seed_and_aggregate_means_and_sample_sd_recomputed": true,
+  "executed_sources_and_inputs_hashes_unchanged": true,
+  "raw_rgb_files_in_git": false
+}

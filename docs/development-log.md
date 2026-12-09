@@ -220,3 +220,21 @@ Use the following format for each entry:
 - Outcome: Tapped 0.2365 (B18, vs B11 0.2778) and 0.2309 (B19, vs B15 0.2705), lower in all 3 seeds. Suggest + user adds: 0.2555 / 0.2532, lower in every seed but the intervals touch zero. Guess only: about 0.52. The guess keeps a median of 1 food and finds 25% of the visible foods; half of its suggestions are wrong. B19 vs B18: within noise.
 - Lesson and next action: Knowing the foods is worth about 0.04. The automatic suggestion is the weak part. The app should let the user add missing foods and remove wrong ones. B18 is the app candidate, with B11 as the fallback.
 - Evidence: [experiments/024-tapped-foods-gpu](../experiments/024-tapped-foods-gpu/README.md).
+
+### 2026-12-07 — Downstream B18 system replay and concrete cases
+
+- Scope: development replay and case analysis on `experiment/b18-system-evaluation`.
+- Attempt: Replay all 538 dev dishes and three seeds through C/D with the fixed historical Gordon dinner menu; score final outcomes using true labels. Compare B11/B18 simulated add-only intake and joint/protein-only ranking.
+- Outcome: Joint target deviation 0.01035 (B11) vs 0.01020 (B18); paired 95% interval includes zero. Both show 2.04% true ceiling violations despite satisfying perceived constraints. All 7,532 decisions independently reconstructed with zero score discrepancy.
+- Diagnostic: Rule-selected worst B18 case underestimates energy/fat; seed-0 planning produces 2,433.24 true daily kcal. Separate regression/success contrasts and limitations are retained.
+- Lesson and next action: Nutrient-error improvements do not automatically establish better final recommendations. Review scenario assumptions and evidence before merging; retain development and simulated-user labels. No retraining or final-test evaluation.
+- Evidence: [experiment 026](../experiments/026-b18-system-evaluation/README.md), [run record](../experiments/026-b18-system-evaluation/run-records/system-replay.md).
+
+### 2026-12-08 — Fixed-model reserved test and downstream audit
+
+- Contributor: YifeiDorthy (protocol, server evaluation, independent verification, and write-up).
+- Purpose: distinguish development selection/replay from independent final testing. Freeze the protocol at `1b9e298` and evaluator/preflight at `2f0cc92`, then run all 506 formal test dishes / 204 groups with existing development-selected SAM/B11/B18 weights. No training or test-based selection.
+- Outcome: B11 normalized nutrient MAE 0.2799; B18 + simulated additions 0.2627. Paired delta −0.01717 [−0.03575, 0.00095]: a 6.1% lower point estimate with uncertainty including zero. B18 calorie MAE is higher despite lower macro errors.
+- System finding: unchanged joint planner gives true final deviation 0.00992 vs 0.01015, with paired interval including zero. True energy-ceiling violations increase from 1.58% to 2.90%; all involve underestimated intake. Lower average nutrient error does not establish better recommendations.
+- Audit: 9,108 neural rows and 7,084 decisions independently reconstructed with zero metric discrepancy; all protected weights unchanged. The prior-access 505-dish sensitivity preserves the conclusions. Six dishes with unsupported ingredients retained; zero crop fallbacks. GPU run completed in about 9 min 15 sec including input preparation.
+- Evidence: [experiment 027](../experiments/027-heldout-test/README.md), [run record](../experiments/027-heldout-test/run-records/heldout-test.md), [report additions](../experiments/027-heldout-test/REPORT_ADDITIONS.md). Developed on `experiment/b18-system-evaluation`; merged into main on 2026-12-09 together with experiment 026.

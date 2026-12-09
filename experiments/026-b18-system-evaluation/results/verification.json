@@ -1,0 +1,37 @@
+{
+  "c_fraction_once_and_duplicate_upsert_verified_every_summary": true,
+  "candidate_bank_size": 540375,
+  "eligible_menu_items": 50,
+  "n_dishes": 538,
+  "n_groups": 182,
+  "outcome_rows": 7532,
+  "prediction_dev_ids_order_groups_and_labels_verified": true,
+  "production_planner_parity": {
+    "fixed_current_totals": {
+      "carbohydrate_g": 235.0,
+      "energy_kcal": 1900.0,
+      "fat_g": 60.0,
+      "protein_g": 95.0
+    },
+    "full_menu_feasible_candidates": 158106,
+    "status": "passed",
+    "top_actions": {
+      "joint": [
+        [
+          "1309645",
+          0.5
+        ],
+        [
+          "1927133",
+          0.5
+        ]
+      ],
+      "protein_only": [
+        [
+          "1303319",
+          0.5
+        ]
+      ]
+    }
+  }
+}

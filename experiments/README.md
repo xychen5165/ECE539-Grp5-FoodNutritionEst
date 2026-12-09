@@ -2,9 +2,9 @@
 
 All Part B experiments in one place: what each one tested, who ran it, and what it found. Each folder holds the full record; this page is the overview.
 
-**How to read the numbers.** Nutrition scores below are normalized nutrient MAE on the development split (538 dishes, 182 plate groups): average the energy, protein, carbohydrate, and fat MAEs after dividing each by its training mean. Lower is better; mass MAE is separate. This is not per-dish percentage error or accuracy. Where reported, "±" is the standard deviation across three training seeds. Single-run and diagnostic results are labelled separately. No held-out final-test score is reported in these records.
+**How to read the numbers.** Unless explicitly labelled final test in experiment 027, nutrition scores below are normalized nutrient MAE on the development split (538 dishes, 182 plate groups): average the energy, protein, carbohydrate, and fat MAEs after dividing each by its training mean. Lower is better; mass MAE is separate. This is not per-dish percentage error or accuracy. Where reported, "±" is the standard deviation across three training seeds. Single-run and diagnostic results are labelled separately. Experiment 027 evaluates the 506-dish reserved test split with fixed development-selected weights.
 
-**Folders vs. "B" labels.** Experiment folders currently run from 001 through 025; numbered model variants include B0–B19, and some folders contain pilots or diagnostics without a B label. For example, folder 005 contains B0–B3, and 024 contains B18/B19.
+**Folders vs. "B" labels.** Experiment folders currently run from 001 through 027; numbered model variants include B0–B19, and some folders contain pilots or diagnostics without a B label. For example, folder 005 contains B0–B3, and 024 contains B18/B19. Folder 027 is a final evaluation record, not a new B27 model.
 
 ## All experiments, by person
 
@@ -59,6 +59,12 @@ CLIP adaptation, loss and encoder variants B6–B12, error analysis (server), an
 | [Part A](../A_food_segmentation/method_comparison/README.md) | — | Four SAM segmentation variants on 103 annotated development photos | — | Selected no-prompt fine-tuned decoder: mean IoU 0.9717 |
 
 "Clearly better" means the paired plate-group bootstrap 95% interval of the score difference excludes zero for that seed.
+
+## Downstream system replay
+
+[026 — B18 system evaluation](026-b18-system-evaluation/README.md) replays all 538 development dishes through C/D using stored three-seed B11/B18 predictions and a fixed Gordon menu. Its final target-deviation metric is different from neural normalized nutrient MAE. Joint-policy means are 0.01035 (B11) and 0.01020 (B18 + simulated additions); the paired 95% interval includes zero. Both yield 2.04% true ceiling violations. The experiment also retains rule-selected failure/regression/success cases and report-ready analysis; no retraining, fresh image inference, or final-test evaluation is involved.
+
+[027 — Reserved test evaluation](027-heldout-test/README.md) performs fresh fixed-SAM and B11/B18 inference on all 506 formal test dishes, followed by the unchanged C/D replay. Primary normalized nutrient MAE is 0.2799 (B11) versus 0.2627 (B18 + simulated additions), an uncertain 6.1% lower point estimate. True joint-planning deviation is 0.00992 versus 0.01015, with an interval containing zero; true ceiling violations are 1.58% versus 2.90%. No downstream improvement is established. The frozen protocol, prior-access sensitivity, per-dish predictions, audit checks, and reproduction instructions are retained; no retraining or main merge.
 
 ## Final model and comparison conditions
 
@@ -131,4 +137,4 @@ Large source inputs and model checkpoints generally stay outside Git. Some retai
 
 ## Adding an experiment
 
-Use the next folder number (`026-<short-name>`) and copy [run-template.md](run-template.md) as its record. Keep settings, small results and the record together; reusable code belongs in `src/` or the part's folder. Give exact commands and settings for every reported result, store large files outside Git with access instructions, and add a row to the table above. The final design and evaluation conditions are in [docs/architecture.md](../docs/architecture.md).
+Use the next folder number (`028-<short-name>`) and copy [run-template.md](run-template.md) as its record. Keep settings, small results and the record together; reusable code belongs in `src/` or the part's folder. Give exact commands and settings for every reported result, store large files outside Git with access instructions, and add a row to the table above. The final design and evaluation conditions are in [docs/architecture.md](../docs/architecture.md).

@@ -1,0 +1,82 @@
+{
+  "experiment": "027-heldout-test",
+  "registered_date": "2026-12-08 America/Chicago",
+  "status": "frozen_before_first_test_prediction",
+  "base_commit": "7e43cb2a1ca4362a0613f10a9275f277fd262d41",
+  "branch": "experiment/b18-system-evaluation",
+  "question": "Do the previously selected RGB models and the unchanged downstream planner retain their development performance on the reserved official test split?",
+  "relationship_to_026": "026 replays stored predictions on 538 development dishes. 027 performs new fixed-checkpoint image inference on 506 test dishes, then replays the same C/D scenario. Neither experiment trains models.",
+  "split": {
+    "file": "data/splits/test.csv",
+    "sha256": "2fc67f6693e91c285ad23220c5d3469bbf957529633800f385aab44216a13c66",
+    "n_dishes": 506,
+    "n_plate_groups": 204,
+    "policy": "All formal test rows in file order. No outcome-based exclusions or checkpoint selection. Train/dev/test IDs and inferred groups must be disjoint."
+  },
+  "prior_access": {
+    "source": "A_food_segmentation/method_comparison/protocol/assignment.csv",
+    "known_viewed_dish": "dish_1556575327",
+    "known_viewed_group": "group_00775",
+    "disclosure": "The historical A audit records one test photo previously viewed; it was not assigned to A training/tuning. Teammate viewing is not exhaustively known. No prior quantitative final-test result has been reported.",
+    "sensitivity": "Also report primary neural and downstream metrics excluding every formal test row in the known-viewed plate group; retain all rows in primary results."
+  },
+  "training": false,
+  "checkpoint_selection": "Reuse the exact development-selected B11 and B18 checkpoints; never choose a seed or epoch from test results.",
+  "seeds": [0, 1, 2],
+  "selected_epochs": {"B11": [21, 26, 29], "B18": [19, 23, 23]},
+  "checkpoint_sha256": {
+    "B11/seed0": "6146065b65ebcc68de35c036fef92d0669ba7f7b283cac3641300d8f28ed61d4",
+    "B11/seed1": "45e28a9aa0814d95cd32db8abef2f86ec12a193858a8e5913cd1c66633f9cc09",
+    "B11/seed2": "af48aa0714ad3df7af2e08fdb082e6bfbbbaab9cdbb8fc8647b6fd276d2d5d7c",
+    "B18/seed0": "55e85f16a046977512659a28225853ffe79244aeb5a488deeefbef1982de76c7",
+    "B18/seed1": "7725999b815774cbf8cd3c639c82a8ce8fd981bc80ea91982e0380ba3b64d83b",
+    "B18/seed2": "6a52b2809386d4f759ad2066ca787c5b8771f52e1ed45733d235f86b91024f18"
+  },
+  "images": {
+    "source": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/{dish_id}/rgb.png",
+    "sam": "ViT-B; previously selected no-prompt food decoder; no human test masks or prompt tuning",
+    "official_sam_sha256": "ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912",
+    "decoder_sha256": "456c7afdc12dcb8e6ec009526178f5bc542f35493492904f09bc3a1d6af2c4ba",
+    "crop": "Predicted foreground bbox, exclusive max edge, ceil(10% bbox width/height) padding with minimum 1 pixel, clamp to RGB bounds; same historical natural-crop rule.",
+    "degenerate_mask_policy": "If the fixed SAM produces an empty or full mask, retain the dish with full-frame RGB as the crop and report the fallback. This is declared before testing; never exclude a difficult dish.",
+    "clip": "Official OpenAI ViT-B/16; pad both RGB views to square with (122,116,104), use the historical OpenCLIP resize/normalization",
+    "clip_base_sha256": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f"
+  },
+  "inference": {"device": "cuda", "batch_size": 16, "cuda_autocast_float16": true, "eval_mode": true, "gradient_updates": false},
+  "training_only_statistics": "Vocabulary (191 entries), target scales, feature normalizers and nutrient table remain checkpoint values. Candidate-distractor frequencies use formal training dishes only. Unseen test ingredients are counted and disclosed, never added to the trained vocabulary.",
+  "metadata_sha256": "881df31f27c2343d0ce219964527e0796f6ddadd60701ce6840fa801e8c2a960",
+  "primary_neural_comparison": "B18-auto-adds minus B11 under the historical simulated 65-item candidate condition",
+  "list_conditions": {
+    "B18-auto": "Historical menu65 automatic proposals: visible probabilities >=0.3, at least top1, plus all fixed hidden-type candidates.",
+    "B18-auto-adds": "Same proposals plus missed known visible ingredients supplied by annotations; wrong proposals remain. This is simulated user assistance.",
+    "B18-tapped": "Known true visible list plus fixed hidden types; annotation-assisted reference, not automatic performance.",
+    "B18-full-auto": "Secondary deployment-aligned diagnostic: propose over all 191 ingredients without a simulated menu.",
+    "B18-full-adds": "Secondary diagnostic: full-vocabulary proposals plus annotation-derived missed known visible foods."
+  },
+  "simulated_menu": {"size": 65, "rng_seed": 0, "construction": "Known ingredients of each test dish plus training-frequency-sampled distractors; independent test-list RNG in formal row order. Ground-truth membership is an explicitly disclosed information assumption, not fitted test statistics."},
+  "auto_threshold": 0.3,
+  "hidden_words": ["oil", "salt", "pepper", "vinegar", "water", "sugar", "spice", "seasoning", "butter", "garlic"],
+  "primary_neural_metric": "Mean of energy/protein/carbohydrate/fat absolute errors divided by respective training means; mass MAE reported separately. Average individual-seed metrics, not predictions.",
+  "uncertainty": {"bootstrap_resamples": 1000, "rng_seed": 539, "unit": "paired inferred plate group", "seed_aggregation": "Average seed-specific paired errors/outcomes per dish before group resampling; report per-seed metrics and sample SD separately."},
+  "downstream": {
+    "source_experiment": "026-b18-system-evaluation",
+    "date": "2026-12-06",
+    "timezone": "America/Chicago",
+    "menu_path": "experiments/026-b18-system-evaluation/inputs/gordon_2026-12-06_dinner.json",
+    "menu_sha256": "5b31c5c2cf275fca21e11e127913dc297c7d51f8605ecc2912c5728330365072",
+    "original_cache_sha256": "23b98b89b708dcd81d9cf84aba0763f2564357b14fa046ba8d23159ff3447bab",
+    "prior_intake": {"energy_kcal": 500.0, "protein_g": 25.0, "carbohydrate_g": 60.0, "fat_g": 15.0},
+    "consumed_fraction": 0.75,
+    "targets": {"energy_kcal": 2000.0, "protein_g": 100.0, "carbohydrate_range_g": [225.0,325.0], "fat_range_g": [44.0,78.0]},
+    "energy_ceiling_kcal": 2200.0,
+    "exclusions": [],
+    "models": ["B11", "B18-auto-adds"],
+    "ranking_policies": ["joint", "protein_only"],
+    "true_outcome_definition": "Add recommended menu nutrients to the same synthetic prior plus true consumed test-dish labels. Keep non-ok cases with zero recommended nutrients; report statuses and true ceiling violations.",
+    "primary_metric": "True-label final joint target deviation, distinct from neural normalized MAE; report energy gap and individual nutrient gaps as well.",
+    "interpretation": "Joint ranking is designed for the joint objective; this is target alignment, not clinical usefulness or user preference. One historical menu and synthetic profile do not establish general meal-planning utility."
+  },
+  "preflight": "Use only existing dev images/predictions to validate the fixed SAM/crop and checkpoint loaders. No test-prefix smoke or outcome-based debugging choices.",
+  "failure_policy": "Keep logs and failed attempts. Engineering repairs must be recorded and preserve frozen models, thresholds, lists and metrics. Never silently drop samples or retune from test results.",
+  "publication": "Continue on experiment/b18-system-evaluation; preserve experiment 026; do not merge main. Save per-dish predictions, aggregate and paired metrics, input/checkpoint hashes, source/version records, and report-ready explanation. Raw photos and large weights remain external."
+}

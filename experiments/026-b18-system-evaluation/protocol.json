@@ -1,0 +1,81 @@
+{
+  "additional_outcomes": [
+    "absolute true energy target gap (kcal)",
+    "true protein shortfall (g)",
+    "true carbohydrate/fat range distance (g)",
+    "conditional feasible regret vs true-intake joint planner"
+  ],
+  "base_commit": "d9a40eac8ff6b0aa3d80785c367e6799ac3e6d58",
+  "candidate_policy": "Unchanged D: 1-3 distinct eligible items, 0.5/1/1.5 servings, exact stable tie-break. All complete menu items, deduplicated by id in original order.",
+  "case_selection": {
+    "caveat": "Post-hoc extremes for explanation, not representative accuracy estimates; do not infer missing/suggested foods or mask defects from nutrient CSVs.",
+    "primary_failure": "Maximum three-seed mean B18-auto-adds normalized four-nutrient absolute error; break ties by dish_id.",
+    "regression": "Maximum B18-auto-adds minus B11 three-seed mean normalized error; break ties by dish_id.",
+    "success_contrast": "Maximum B11 minus B18-auto-adds three-seed mean normalized error; break ties by dish_id."
+  },
+  "conditional_regret_definition": "Only when reference joint and evaluated decisions are ok and evaluated actual energy is within ceiling; compare actual target score with true-intake joint reference. Other cases reported separately.",
+  "consumed_fraction": 0.75,
+  "date": "2026-12-06",
+  "energy_ceiling_kcal": 2200.0,
+  "exclusions": [],
+  "frozen_before_evaluation": true,
+  "image_source": "Nutrition5k overhead RGB; reuse stored predictions on original and fixed predicted-mask natural crops, no fresh A/B inference.",
+  "list_condition": "B18 simulated add-only review with annotation-containing 65-item menus; not unrestricted demo or real-user performance.",
+  "menu_original_sha256": "23b98b89b708dcd81d9cf84aba0763f2564357b14fa046ba8d23159ff3447bab",
+  "menu_path": "inputs/gordon_2026-12-06_dinner.json",
+  "menu_source": "Existing normalized live Gordon dinner cache, fetched 2026-12-06T17:01:23.389329-06:00; reused unchanged nutrition values, no new menu request.",
+  "models": {
+    "B11": "experiments/013-b-clip-vitb16/results/B11",
+    "B18-auto-adds": "experiments/024-tapped-foods-gpu/results/B18-auto-adds"
+  },
+  "primary_outcomes": [
+    "mean true-label final joint target deviation across all dishes",
+    "true-label energy ceiling violation rate",
+    "planner infeasible rate",
+    "top recommendation item-and-portion agreement with true-intake reference"
+  ],
+  "prior_intake": {
+    "carbohydrate_g": 60.0,
+    "energy_kcal": 500.0,
+    "fat_g": 15.0,
+    "protein_g": 25.0
+  },
+  "protocol_version": 1,
+  "ranking_policies": [
+    "joint",
+    "protein_only"
+  ],
+  "sample_selection": "All 538 formal development dishes, no outcome-based exclusions; 182 inferred plate groups.",
+  "scope_limits": [
+    "development-only; no final-test evaluation or fitting",
+    "one synthetic intake context and one historical menu",
+    "recommended portions assumed consumed exactly; menu values treated as given",
+    "not Gordon-photo accuracy or human-user/clinical utility",
+    "C/D replay on cached neural predictions; not new full A-to-D image inference"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "targets": {
+    "carbohydrate_range_g": [
+      225.0,
+      325.0
+    ],
+    "energy_kcal": 2000.0,
+    "fat_range_g": [
+      44.0,
+      78.0
+    ],
+    "protein_g": 100.0
+  },
+  "timezone": "America/Chicago",
+  "true_outcome_definition": "Menu nutrient totals are added to C totals formed from true Nutrition5k labels and the same prior/fraction. A non-ok plan adds zero menu nutrients. Report statuses, do not drop non-ok cases.",
+  "uncertainty": {
+    "bootstrap_resamples": 1000,
+    "contrast": "B18-auto-adds minus B11; average seed-specific outcomes per dish before resampling plate groups",
+    "rng_seed": 539,
+    "unit": "paired inferred plate group"
+  }
+}

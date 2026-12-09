@@ -1,0 +1,26 @@
+{
+  "review": "Visual inspection of source RGBs; descriptive observations, not ground-truth masks or ingredient annotation. Raw photos remain external to Git.",
+  "images": [
+    {
+      "role": "largest_regression",
+      "dish_id": "dish_1560370804",
+      "url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1560370804/rgb.png",
+      "sha256": "498a501a1bbbed2420bae23d6029ee2bb80ef61464509d266d035f97a27c91b7",
+      "observation": "A small waffle-textured item sits on a large otherwise empty plate. The 6 g source label and approximately 34 g B18 estimate demonstrate portion overestimation. No stored proposal list or fresh mask was inspected."
+    },
+    {
+      "role": "primary_failure",
+      "dish_id": "dish_1568401090",
+      "url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1568401090/rgb.png",
+      "sha256": "649c8fc5f715f1cf3dd8b2525d298888aaab3d6a118202dcf1372dc34d79cfa6",
+      "observation": "The original image shows a mixed salad-like plate with cubed pale food, leaves, and green slices; a neighbouring dish is partly visible at the left edge. The original photo alone cannot identify the cause of nutrient error, segmentation/crop quality, hidden ingredients, or the actual review list."
+    },
+    {
+      "role": "success_contrast",
+      "dish_id": "dish_1563476463",
+      "url": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1563476463/rgb.png",
+      "sha256": "1e73187e097455d4ffd09a51a328ea81d06a48e34a5a061d5d5cbd9fcb339bd7",
+      "observation": "A mixed plate contains several visibly different food regions; another dish is partly visible at the left. The improved nutrient values are measured from saved predictions, not a visual confirmation of the model's proposed ingredient names."
+    }
+  ]
+}

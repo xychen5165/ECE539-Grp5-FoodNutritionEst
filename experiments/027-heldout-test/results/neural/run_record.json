@@ -1,0 +1,50 @@
+{
+  "autocast": "float16",
+  "batch_size": 16,
+  "command": [
+    "/home/yuyf/cs539/heldout-test-20261208/source/experiments/027-heldout-test/code/evaluate_heldout.py",
+    "--mode",
+    "test",
+    "--manifest",
+    "/home/yuyf/cs539/heldout-test-20261208/evaluation/inputs/test_manifest.json",
+    "--b11-dir",
+    "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/results/B11/checkpoints",
+    "--b18-dir",
+    "/home/yuyf/cs539/b18-tapped-20261205/run/results/B18/checkpoints",
+    "--clip-cache",
+    "/home/yuyf/cs539/b11-clip-vitb16-20261129/clip-cache",
+    "--output",
+    "/home/yuyf/cs539/heldout-test-20261208/evaluation/neural"
+  ],
+  "device": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "elapsed_seconds": 159.6812017010525,
+  "end_utc": "2026-12-08T22:39:49.292529+00:00",
+  "fresh_image_inference": true,
+  "numpy": "2.0.2",
+  "open_clip_torch": "2.24.0",
+  "platform": "Linux-5.14.0-687.15.1.el9_8.x86_64-x86_64-with-glibc2.34",
+  "python": "3.9.25 (main, Apr 17 2026, 00:00:00) \n[GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "source_sha256": {
+    "checkpoint_runtime.py": "499d3763641e1b30ea4a931a9a1886b45299256e6fcd677e15229d6d34e63f28",
+    "common.py": "f66c15045b5d20aeb2ef9cdb0cc8658d5cfe32abdf36303f4e25375126281da8",
+    "evaluate_heldout.py": "9471c00699eac5827bced0730824dee88e3e57c040a979cbc15980fe89646680",
+    "evaluate_system_test.py": "3d1d5ca48e0c39fd80ccf85d532686b66570b01b0111aa89e53416237ec21a91",
+    "plot_results.py": "0e251bd4f78528e39caf049234cb5ab41cd73ebc8d52c23321015ae051964312",
+    "prepare_inputs.py": "ea86dc2ce6529f09eaef3dbc749dfccb75ff0bd9855bca928f6800e981456f57",
+    "run_evaluation.py": "269357ccf8645e608e723b5e09e97a279caa549e3b3636d05083c41ba952e2c6",
+    "test_heldout.py": "9565ec643227042aa5290294a6c46f55fe9c86dfd9d32d44aaebfcff7ee0a783",
+    "verify_results.py": "4085ecb200fedccc934f14b6e83c481adf74a29da89305fa24646048c9abfb7f"
+  },
+  "start_utc": "2026-12-08T22:37:09.611256+00:00",
+  "test_checkpoint_selection": false,
+  "timings_seconds": {
+    "B11/seed0": 37.94082163600251,
+    "B11/seed1": 22.67381148505956,
+    "B11/seed2": 6.884032984031364,
+    "B18/seed0": 61.19486236991361,
+    "B18/seed1": 7.288863881025463,
+    "B18/seed2": 6.9044873979873955
+  },
+  "torch": "2.8.0+cu128",
+  "training": false
+}

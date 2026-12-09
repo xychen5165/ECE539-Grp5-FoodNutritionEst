@@ -1,0 +1,39 @@
+{
+  "base_commit": "d9a40eac8ff6b0aa3d80785c367e6799ac3e6d58",
+  "command": [
+    "experiments/026-b18-system-evaluation/code/evaluate_system.py",
+    "--output",
+    "experiments/026-b18-system-evaluation/results"
+  ],
+  "elapsed_seconds": 97.1918032921385,
+  "end_utc": "2026-12-07T21:41:29.613208+00:00",
+  "fresh_neural_inference": false,
+  "input_and_source_sha256": {
+    "C_daily_tracking/targets.py": "bf95a908387436ec785216b84aaae1bd671864c56eb492f3182ba7c999300271",
+    "C_daily_tracking/tracker.py": "768998212a3558fcea51f7b88d79c9ea034e6d37296991b4276a02cb141dfb28",
+    "D_meal_planning/meal_planner.py": "f69165fbe8b00f9e0b40c875b3e9b5caec2fb1d4154305430ce555a592010235",
+    "data/splits/dev.csv": "c6462b3444676502915de5606891b4fbe162e248e186c3df7d7bd4d7ee179a31",
+    "experiments/013-b-clip-vitb16/results/B11/dev_predictions_seed0.csv": "b69d244486710921c8062d868a46e39b7b4da3ba4b5ddfcc62c2e5a6b23e8270",
+    "experiments/013-b-clip-vitb16/results/B11/dev_predictions_seed1.csv": "6f797933b03f084a9583d345653c7c1047b8726d6b93be427fa2e54e7b080f26",
+    "experiments/013-b-clip-vitb16/results/B11/dev_predictions_seed2.csv": "348d6d7dfa3632c5f7fa6108714d37069c766c2ce3416fd00a11d828ed52eb2c",
+    "experiments/024-tapped-foods-gpu/results/B18-auto-adds/dev_predictions_seed0.csv": "0f9fde8f58c57efc7736bc6e6625001859508c4c0736cae96f8aed28c24956b1",
+    "experiments/024-tapped-foods-gpu/results/B18-auto-adds/dev_predictions_seed1.csv": "606f98add047192e56412b598704c14882fc00a5bb3d131b3e3c1d3946cfaa40",
+    "experiments/024-tapped-foods-gpu/results/B18-auto-adds/dev_predictions_seed2.csv": "77618666e506a0b8277411d5f6baa2313a96a54739b315f6b270efbe128e7e7d",
+    "experiments/024-tapped-foods-gpu/results/B18-auto/dev_predictions_seed0.csv": "cb31b4cb6b319dc51bc109314de520d68315b4cab96720f236b831405ac9a818",
+    "experiments/024-tapped-foods-gpu/results/B18-auto/dev_predictions_seed1.csv": "aa4f2818f431ea00e4536a1a9ea085097c823dd1d0a49c43ce31ec376ce726a7",
+    "experiments/024-tapped-foods-gpu/results/B18-auto/dev_predictions_seed2.csv": "4f7d0744f3343121eed9af86c59f81947e86196c74f69ed93cab286f6e950ae5",
+    "experiments/024-tapped-foods-gpu/results/B18/dev_predictions_seed0.csv": "865414e45c951115370102dd78e079cb0b28f13c35da4398cb86ac2aee779731",
+    "experiments/024-tapped-foods-gpu/results/B18/dev_predictions_seed1.csv": "36cd0a805f36128148fc69b55e6c0c6a27e60de6aa21afac061c54d54074631c",
+    "experiments/024-tapped-foods-gpu/results/B18/dev_predictions_seed2.csv": "2dd54ac9634fcd095db50018f2895e54d1a4ed2ef07e9ae2090ab98281962395",
+    "experiments/024-tapped-foods-gpu/results/B18/metrics.json": "f055bbfc7065c6c2957cba0e58306ef33f7528f0c2ac2d05cddf26d27685a790",
+    "experiments/026-b18-system-evaluation/code/evaluate_system.py": "8dd275bce5f72a82a4a14babdd53d225c7b1ad5c098de5f973cc6df1632a72a6",
+    "experiments/026-b18-system-evaluation/inputs/gordon_2026-12-06_dinner.json": "5b31c5c2cf275fca21e11e127913dc297c7d51f8605ecc2912c5728330365072",
+    "experiments/026-b18-system-evaluation/protocol.json": "068111deabac39a9c7b7e6a17fe012f770aef726e0fb94f8d8c3cd72479948d8"
+  },
+  "numpy": "1.26.4",
+  "platform": "macOS-14.5-arm64-arm-64bit",
+  "python": "3.10.12 (main, Jul  5 2023, 15:02:25) [Clang 14.0.6 ]",
+  "start_utc": "2026-12-07T21:39:52.423703+00:00",
+  "test_split_read": false,
+  "training": false
+}
