@@ -10,19 +10,22 @@ Start with [Final results and pipeline demo](final/Final_results_with_Pipeline_d
 
 The Colab link opens the notebook directly from this GitHub repository. If the link does not load, [download the backup notebook from Google Drive](https://drive.google.com/file/d/1ivw8bR8PQGvEf3Otj5Og4Mhdnrrmkgte/view) and use **File > Upload notebook** in Colab.
 
-1. To view the saved charts and demo outputs, open the notebook without running it. To reproduce them, save a copy to your Drive, connect to a GPU runtime (T4 recommended), and choose **Run all**. Confirm **Run anyway** if prompted. If Colab disables automatic execution of multiple cells, run each code cell in order with its play button or **Shift+Enter**. CPU inference is supported and takes longer.
+1. To view the saved charts and demo outputs, open the notebook without running it. To reproduce them, save a copy to your Drive, connect to a GPU runtime (T4 recommended), and choose **Run all**. Confirm **Run anyway** if prompted. If Colab disables automatic execution of multiple cells, run each code cell in order with its play button or **Shift+Enter**. Parts 1–3 can run on CPU more slowly; Part 4 requires a CUDA GPU.
 2. **Setup & Auto-Fetch** downloads the model checkpoints and demo assets from the shared Drive folder, installs inference dependencies, and fetches the notebook's pinned source revision. Internet access and access to the shared folder are required.
 3. The default demo uses the bundled photo and predefined food additions so it can run without input during execution. Alternatively, run the code cells in order, starting with **Setup & Auto-Fetch**. The notebook uses pretrained checkpoints for inference.
 
-The notebook contains three parts:
+The notebook contains four parts:
 
 | Part | What it does |
 |---|---|
 | 1 — Training curves | Displays saved training logs and development-error curves. |
-| 2 — Development evaluation | Runs three B18 checkpoints when the development evaluation bundle is available; otherwise explicitly displays historical reference metrics. |
+| 2 — Development evaluation | Runs three B18 checkpoints on 538 development dishes when the development bundle is available; otherwise displays labeled historical references. B11 and paper values are stored references. |
 | 3 — Pipeline demo | Runs SAM segmentation, B18 food proposals and additions (or explicit B11 fallback), daily intake tracking, and Gordon menu recommendations. |
+| 4 — Independent-test evaluation | Computes fresh B11/B18 predictions on 506 test dishes from prepared RGB images and fixed SAM crops, then replays C/D with the frozen menu and targets. Reports the mean of three separate seed metrics, paired intervals, tables, and a comparison chart. |
 
 **Current evaluation status.** The shared Drive folder includes `dev_eval_bundle.zip`, which contains the development manifest and its original and cropped images. A fresh Colab T4 run evaluated 538 development images across three B18 checkpoints and produced a normalized nutrient MAE of 0.2556 with simulated additions. Part 2 displays labeled historical reference metrics if the bundle is unavailable.
+
+**Independent-test reproduction (Part 4).** Run Setup, then Part 4 on a CUDA GPU. The [test_eval_bundle.zip](https://drive.google.com/file/d/1xiXUv--9zMdyo1dDm45v-yPfjJhVO0uK/view) is kept with `dev_eval_bundle.zip` and the weights in the [shared asset folder](https://drive.google.com/drive/folders/1hLvzQw2h0uXg5mgshqAopj_o76ACAHY5). It contains the 506 test RGBs, precomputed fixed-SAM crops, labels, and simulated food-list inputs, with no saved predictions or report metrics. Part 4 checks inputs and fixed checkpoints, recomputes predictions for B11 and B18 seeds 0, 1, and 2, and runs the frozen C/D replay. It does not retrain models or rerun SAM. The first run downloads/extracts the ZIP if needed; later runs reuse `ASSETS_DIR/heldout_test/test_inputs/`. If runtime access to Drive is restricted, upload the ZIP to `/content/test_eval_bundle.zip`. Progress bars lead to this run's result tables, paired intervals, and chart. Logs and results are saved under `ASSETS_DIR/heldout_test/cached_input_runs/`. The notebook also includes completed test tables and a chart, visible without execution; rerunning Part 4 replaces that saved display.
 
 To test your own photo, upload it to Colab, set `CUSTOM_IMAGE_PATH` in Setup, and rerun Setup and Part 3. This enables interactive review and clears the bundled demo additions. Enter missing food names or IDs, press Enter to confirm the list, or enter `/skip` to use B11. Check the demo daily targets, breakfast, and consumed fraction before interpreting the logged totals.
 
@@ -43,7 +46,7 @@ Part 3 uses **B18 seed 0**, with predefined additions for the bundled photo or i
 
 ## Evaluation and evidence
 
-Nutrition5k is split by inferred physical plate group into **2,135 training, 538 development, and 506 held-out test dishes**. The table below retains historical development results, with checkpoints selected on development data. The separate fixed-model final test evaluation, completed December 8, reports B11 0.2799 and B18 + simulated additions 0.2627 normalized nutrient MAE. The paired interval includes zero, and downstream recommendations did not improve. The integrated notebook still evaluates development data.
+Nutrition5k is split by inferred physical plate group into **2,135 training, 538 development, and 506 held-out test dishes**. The table below retains historical development results, with checkpoints selected on development data. The separate fixed-model final test evaluation, completed December 8, reports B11 0.2799 and B18 + simulated additions 0.2627 normalized nutrient MAE. The paired interval includes zero, and improved downstream recommendations were not established. Part 2 covers development evaluation; Part 4 now reproduces the independent-test inference and downstream replay using prepared RGB images and fixed SAM crops. Its saved December 9 run reports the same headline test values.
 
 - [Experiment 026 — Downstream development evaluation](experiments/026-b18-system-evaluation/README.md) replays 538 development dishes through intake tracking and Gordon meal planning. It includes planning metrics, diagnostic cases, and reproduction commands.
 - [Experiment 027 — Held-out final evaluation](experiments/027-heldout-test/README.md) evaluates the fixed models on 506 test dishes and replays their downstream planning outcomes. It includes the protocol, saved predictions, access caveats, GPU reproduction commands, and CPU-only verification of stored results.
