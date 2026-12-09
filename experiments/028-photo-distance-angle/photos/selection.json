@@ -1,0 +1,31 @@
+{
+  "selected_before_model_inference": true,
+  "selected_count": 4,
+  "selection": [
+    {
+      "file": "IMG_3884.HEIC",
+      "condition": "far_framing_near_overhead",
+      "comparison": "distance",
+      "reason": "Entire plate visible with substantially more table background."
+    },
+    {
+      "file": "IMG_3885.HEIC",
+      "condition": "close_framing_near_overhead",
+      "comparison": "distance",
+      "reason": "Same apparent plate orientation, with food occupying more of the frame; plate rim partly outside frame."
+    },
+    {
+      "file": "IMG_3888.HEIC",
+      "condition": "near_overhead_landscape",
+      "comparison": "viewpoint",
+      "reason": "Landscape view with the food groups clearly visible from above."
+    },
+    {
+      "file": "IMG_3887.HEIC",
+      "condition": "low_oblique_landscape",
+      "comparison": "viewpoint",
+      "reason": "Landscape view from a lower angle; perspective and overlap differ visibly."
+    }
+  ],
+  "interpretation": "Descriptive multi-view predictions. Same-meal consistency interpretation is conditional on unchanged portions; not an accuracy benchmark or isolated causal effect. Distance and angle are qualitative; framing, lighting and perspective also vary."
+}

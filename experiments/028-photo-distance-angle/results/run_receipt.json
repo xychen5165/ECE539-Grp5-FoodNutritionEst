@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "start_utc": "2026-12-09T20:37:53.344406+00:00",
+  "end_utc": "2026-12-09T20:38:30.773243+00:00",
+  "elapsed_seconds": 37.42880418500863,
+  "model_training": false,
+  "checkpoint_selection": false,
+  "ground_truth_nutrition_available": false,
+  "n_photos": 4,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "prediction_rows": 36,
+  "weight_sha256_before_and_after": {
+    "/home/yuyf/cs539/sam_prompt_free_20261120/checkpoints/sam_vit_b_01ec64.pth": "ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912",
+    "/home/yuyf/cs539/sam_prompt_free_20261120/A_food_segmentation/debug_validation/outputs/prompt_free_sam_v1/best_decoder.pt": "456c7afdc12dcb8e6ec009526178f5bc542f35493492904f09bc3a1d6af2c4ba",
+    "/home/yuyf/cs539/b11-clip-vitb16-20261129/clip-cache/ViT-B-16.pt": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+    "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/results/B11/checkpoints/seed0.pt": "6146065b65ebcc68de35c036fef92d0669ba7f7b283cac3641300d8f28ed61d4",
+    "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/results/B11/checkpoints/seed1.pt": "45e28a9aa0814d95cd32db8abef2f86ec12a193858a8e5913cd1c66633f9cc09",
+    "/home/yuyf/cs539/b11-clip-vitb16-20261129/run/results/B11/checkpoints/seed2.pt": "af48aa0714ad3df7af2e08fdb082e6bfbbbaab9cdbb8fc8647b6fd276d2d5d7c",
+    "/home/yuyf/cs539/b18-tapped-20261205/run/results/B18/checkpoints/seed0.pt": "55e85f16a046977512659a28225853ffe79244aeb5a488deeefbef1982de76c7",
+    "/home/yuyf/cs539/b18-tapped-20261205/run/results/B18/checkpoints/seed1.pt": "7725999b815774cbf8cd3c639c82a8ce8fd981bc80ea91982e0380ba3b64d83b",
+    "/home/yuyf/cs539/b18-tapped-20261205/run/results/B18/checkpoints/seed2.pt": "6a52b2809386d4f759ad2066ca787c5b8771f52e1ed45733d235f86b91024f18"
+  },
+  "protocol_sha256": "b9cab710f6a54b96c3be144ca0260663092bc90efe85c1ecd7c482f1cbffe8ec",
+  "source_sha256": {
+    "experiments/028-photo-distance-angle/code/run_experiment.py": "335f3c200cac967e0953c049798916df0727baf242dbcf4854e13058b988a603",
+    "experiments/028-photo-distance-angle/code/render_results.py": "3e7cd5d55f3dd6105c33c71f98271e336171784c61b3a34695886231343060ec",
+    "experiments/028-photo-distance-angle/code/verify_results.py": "4abb4d653eedbb279d8f3656f19e50e302147f68a600cfe7b76257423b686066"
+  },
+  "environment": {
+    "python": "3.9.25 (main, Apr 17 2026, 00:00:00) \n[GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+    "torch": "2.8.0+cu128",
+    "numpy": "2.0.2",
+    "open_clip_torch": "2.24.0",
+    "platform": "Linux-5.14.0-687.15.1.el9_8.x86_64-x86_64-with-glibc2.34",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+    "autocast": "float16",
+    "batch_size": 4
+  },
+  "checks": {
+    "photo_hashes_verified": true,
+    "runtime_source_hashes_verified": true,
+    "weights_unchanged": true,
+    "all_predictions_finite_and_nonnegative": true,
+    "add_only_mass_unchanged": true,
+    "ingredient_grams_sum_to_predicted_mass": true
+  }
+}
