@@ -134,7 +134,7 @@ Pipeline, in order (run from the repository folder with `.venv/Scripts/python`):
 | Split files | `src/build_splits.py` | `data/splits/` ([README](data/splits/README.md)) |
 | Photos | `src/download_photos.py` | 3,262 overhead photos, 1.3 GB, outside Git |
 | Median baseline | `B_nutrition_estimation/baseline_median.py` | [experiments/001-median-baseline](experiments/001-median-baseline/README.md) |
-| CLIP features | `B_nutrition_estimation/extract_clip_features.py` | 512 numbers per photo, outside Git ([details](B_nutrition_estimation/README.md#clip-features)) |
+| CLIP features | `B_nutrition_estimation/extract_clip_features.py` | 512 numbers per photo, outside Git ([historical source and restoration](experiments/legacy-b/README.md)) |
 | Regression head | `B_nutrition_estimation/train_head.py --model mlp --loss l1` | [experiments/002-clip-head-original](experiments/002-clip-head-original/README.md) |
 | Ingredient-composition head | `B_nutrition_estimation/train_ingredient_head.py --mode composition --ingredient-weight 0.1` | [experiments/016-ingredient-composition](experiments/016-ingredient-composition/README.md) |
 

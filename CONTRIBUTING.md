@@ -17,10 +17,10 @@ Keep PRs focused. Describe the purpose, changes, verification, and related issue
 
 ## Code organization
 
-- Put reusable data, model, training, evaluation, and inference logic in `src/`.
-- Component B's feature extraction, regression training and median baseline live in `B_nutrition_estimation/` at the project owner's request; shared data preparation and evaluation remain in `src/`.
+- Put shared data preparation and evaluation in `src/`, and reusable component logic in the corresponding A/B/C/D package.
+- `B_nutrition_estimation/` contains the current B18 inference and explicit B11 fallback. Earlier feature extraction, training, and baseline scripts are preserved in [legacy-b](experiments/legacy-b/README.md); follow its workspace restoration guide before running historical commands.
 - Keep experiment-specific configuration, optional notebooks, and small results together under `experiments/<id>-<name>/`.
-- Have experiments import reusable pipeline code from `src/`.
+- Have new experiments import shared or component runtime code. Preserve executed historical source snapshots and their recorded environments.
 - Add `app/` and `tests/` when needed. Product code should call shared inference logic.
 - Add dependency versions and exact commands alongside the first runnable implementation.
 
