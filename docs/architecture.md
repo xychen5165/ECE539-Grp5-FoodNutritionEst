@@ -24,7 +24,7 @@ The runtime returns a binary food mask. Part 3 takes its bounding box, expands e
 
 This retains the whole-plate context while giving the nutrition model a closer food view. Segmentation errors can still change the crop or retain neighbouring food. Crop coverage and ingredient-level mask accuracy are distinct: a correct bounding box does not establish a perfect mask.
 
-Training uses 454 annotated training dishes and 103 development dishes, excluding test and test-linked plates. The decoder is trained with BCE plus soft Dice, AdamW learning rate 1e-4, weight decay 0.01, accumulation 4, gradient clipping 1, seed 539, up to 12 epochs, and early-stopping patience 4. Development IoU selects the checkpoint; the selected no-prompt run chose epoch 12. The recorded mean development IoU is 0.9717. This is segmentation evidence, not a measured downstream nutrition improvement.
+Training uses 454 annotated training dishes and 103 development dishes, excluding test and test-linked plates. The decoder is trained with BCE plus soft Dice, AdamW learning rate 1e-4, weight decay 0.01, accumulation 4, gradient clipping 1.0, seed 539, up to 12 epochs, and early-stopping patience 4. Development IoU selects the checkpoint; the selected no-prompt run chose epoch 12. The recorded mean development IoU is 0.9717. This is segmentation evidence, not a measured downstream nutrition improvement.
 
 Evidence: [A implementation and setup](../A_food_segmentation/README.md), [four-method comparison and training records](../A_food_segmentation/method_comparison/COMPARISON.md), [annotation source](https://doi.org/10.3389/fnut.2026.1927530).
 
@@ -39,7 +39,7 @@ The B18 head predicts a positive total mass and logits for ingredient shares. A 
 - ingredient grams = predicted mass × allowed ingredient share;
 - energy, protein, carbohydrate, and fat = ingredient grams multiplied by the training-derived per-gram nutrient table.
 
-The vocabulary contains 191 training ingredients. Hidden-type ingredients are offered through the checkpoint-compatible keyword rule. A presence classifier proposes visible foods using probability threshold 0.3, retaining at least one visible proposal. User additions expand the allowed list. Total mass is independent of list membership; changing the list changes composition.
+The vocabulary contains 191 training ingredients. Ingredients treated as hidden, such as oils and seasonings, follow the keyword rule saved with the checkpoint. A presence classifier proposes visible foods using probability threshold 0.3, retaining at least one visible proposal. User additions expand the allowed list. Total mass is independent of list membership; changing the list changes composition.
 
 The Part 3 demo generates proposals over the vocabulary without a simulated menu restriction, uses seed 0, and performs its model forward passes in FP32. It accepts configured additions for the bundled photo and interactive additions for a custom photo. It does not use depth, measured mass, or nutrient labels as photo-inference inputs.
 
@@ -59,7 +59,7 @@ The [archived B18 training script](../experiments/024-tapped-foods-gpu/code/trai
 | Frozen / unused parameters | Remaining CLIP parameters stay frozen; B11's original final layer is unused by B18 |
 | Loss | Training-mean-normalized total-target L1 + 0.1 × ingredient-share cross-entropy + presence BCE |
 | Presence gradient | Receives detached fused features, so its loss does not update the shared representation |
-| Seeds / selection | 0, 1, 2; best checkpoint per seed by tapped development score, epochs 19 / 23 / 23 |
+| Seeds / selection | 0, 1, 2; best checkpoint per seed by correct-visible-food-list (tapped) development score, epochs 19 / 23 / 23 |
 
 Vocabulary, nutrient table, and target scales are fitted on training dishes. The recorded B18 script also reads/verifies the shared depth artifact for its common experiment setup, but B18's neural model has no depth input. B19 is a separate depth experiment and is not the final deployed choice.
 
@@ -110,10 +110,14 @@ Each Part 3 run writes a unique directory under `ASSETS_DIR/runs/` with original
 
 The [formal split guide](../data/splits/README.md) records 2,135 train / 538 dev / 506 held-out test dishes, grouped into 746 / 182 / 204 inferred physical plates. Test-linked training candidates are excluded. Grouping is inferred and can miss repeat plates. A uses the annotated subset within the approved train/dev partitions.
 
-Recorded model selection and reported results use development data. No held-out final test score is reported in these materials. Repeated development comparisons can make scores optimistic. A final test evaluation requires freezing the model and protocol first. A quantitative reference-intake-versus-predicted-intake recommendation study is also not reported here.
+Development data supported model selection and the historical comparisons above. [Experiment 026](../experiments/026-b18-system-evaluation/README.md) replays the saved predictions on all 538 development dishes through C/D. [Experiment 027](../experiments/027-heldout-test/README.md) then evaluates all 506 formal test dishes with development-selected weights and the protocol fixed before test prediction. Test normalized nutrient MAE is 0.2799 for B11 and 0.2627 for B18 with simulated additions; the paired interval includes zero. Under the same fixed menu and synthetic intake context, true final joint deviation is 0.00992 versus 0.01015, and true calorie-ceiling violations are 1.58% versus 2.90%. Improved downstream planning was not established.
+
+The [four-photo Gordon case](../experiments/028-photo-distance-angle/README.md), also included in main, examines capture consistency for one unchanged plate. It exposes framing-sensitive mass estimates and retained false proposals. No measured nutrient ground truth was collected, so these are prediction-consistency observations rather than accuracy results.
 
 For inference, follow the [root setup instructions](../README.md#setup--run). Setup downloads shared Drive assets, SAM/CLIP base weights, and source pinned to `3ed9ad1fc448d85e4e648ea4ee8066c42955892e`. It checks the configured B18 and base-model hashes. The notebook pins OpenCLIP 2.24.0, timm 1.0.27, and SAM source; the Colab PyTorch environment is not fully pinned. Internet access and shared-asset access are required. Saved outputs can be viewed without rerunning.
 
-For training reproduction, use the archived command/environment records linked above rather than the earlier frozen-feature commands. Keep original experimental records intact and identify the repository version, checkpoint, list condition, and execution environment used for any reported result.
+Part 2 reruns the B18 development conditions and shows B11 as a stored reference. Part 4 recomputes B11/B18 test predictions from prepared RGB images and fixed SAM crops, then repeats C/D replay; it does not rerun SAM. Experiment 027 also provides full SAM preprocessing commands and a CPU-only verifier for saved results.
 
-The evidence supports a runnable B18-assisted nutrition-and-planning demonstration and conditional development improvements with user ingredient information. It does not establish fully automatic food recognition, final-test generalization, actual Gordon-photo accuracy, clinical benefit, or a quantified improvement in final recommendations.
+Current reusable B18/B11 inference is in [b18_runtime.py](../B_nutrition_estimation/b18_runtime.py). For earlier feature extraction and training commands, restore the pre-cleanup workspace using [legacy-b](../experiments/legacy-b/README.md), then follow the selected experiment's recorded environment and run guide. Experiments 026–028 run directly from the current repository root. Preserve original experimental records and identify the repository version, checkpoint, list condition, and execution environment used for any reported result.
+
+The evidence supports an executed B18-assisted nutrition-and-planning pipeline, conditional development gains with correct food information, and a completed fixed-model test evaluation. The primary assisted B18 comparison remains uncertain on development and test. Fully automatic recognition, weighed Gordon-photo accuracy, real-user benefit, and an improvement in final recommendations remain unestablished. Repeated development selection, inferred plate groups, simulated review, and one synthetic planning context limit generalization. Further changes chosen using the test outcomes require a new independent evaluation.
