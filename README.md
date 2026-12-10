@@ -8,6 +8,9 @@ Start with [Final results and pipeline demo](final/Final_results_with_Pipeline_d
 
 **[Open the notebook in Google Colab](https://colab.research.google.com/github/xychen5165/ECE539-Grp5-FoodNutritionEst/blob/main/final/Final_results_with_Pipeline_demo.ipynb)**
 
+**Photo distance and viewpoint experiment:** See [Experiment 028](experiments/028-photo-distance-angle/) for a four-photo comparison of the same unchanged Gordon meal.
+The folder contains the photos, SAM masks/crops, comparison plots, saved predictions, and reproduction instructions.
+
 The Colab link opens the notebook directly from this GitHub repository. If the link does not load, [download the backup notebook from Google Drive](https://drive.google.com/file/d/1ivw8bR8PQGvEf3Otj5Og4Mhdnrrmkgte/view) and use **File > Upload notebook** in Colab.
 
 1. To view the saved charts and demo outputs, open the notebook without running it. To reproduce them, save a copy to your Drive, connect to a GPU runtime (T4 recommended), and choose **Run all**. Confirm **Run anyway** if prompted. If Colab disables automatic execution of multiple cells, run each code cell in order with its play button or **Shift+Enter**. Parts 1–3 can run on CPU more slowly; Part 4 requires a CUDA GPU.
