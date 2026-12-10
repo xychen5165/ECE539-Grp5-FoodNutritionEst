@@ -1,11 +1,19 @@
-# Python 3.13. Install with:
-#   python -m venv .venv
-#   .venv/Scripts/python -m pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
-# (CPU build of PyTorch; on a GPU machine install the matching CUDA build instead)
-torch==2.15.0+cpu
-torchvision==0.29.2+cpu
-open_clip_torch==4.2.2
-numpy==2.5.4
-pandas==3.1.1
-pyarrow==26.0.1
-pillow==13.0.0
+# Current B18 inference/evaluation environment; Python 3.11 recommended.
+# Install a matching torch/torchvision pair for your CPU or CUDA runtime FIRST.
+# Recorded GPU evaluation used torch 2.8.0 + CUDA 12.8; Colab retains its pair.
+# This is a direct-dependency specification, not a full transitive lock.
+numpy>=1.26,<3
+pillow>=10
+open_clip_torch==2.24.0
+timm==1.0.27
+ftfy==6.3.1
+regex
+huggingface_hub==1.8.0
+safetensors
+PyYAML
+tqdm
+packaging
+matplotlib
+ipython
+gdown
+segment-anything @ git+https://github.com/facebookresearch/segment-anything.git@dca509fe793f601edb92606367a655c15ac00fdf

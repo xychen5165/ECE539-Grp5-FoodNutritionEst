@@ -1,5 +1,10 @@
 # 022 - Gordon menu matching
 
+> Historical source layout: root B training/utility scripts have moved to
+> [legacy-b](../legacy-b/README.md). Restore that workspace before using the
+> historical commands or source-preparation helpers below. Frozen sources and
+> recorded results are unchanged.
+
 Status: **Prototype.** Recognition tested on Nutrition5k photos; not yet tested on Gordon photos.
 
 ## Question
@@ -114,7 +119,7 @@ Linking Part B to Gordon recipes changes the current design ("Generic meal-photo
 ## Setup
 
 - Contributor: xychen5165; 2026-12-04 (America/Chicago)
-- Code: [B_nutrition_estimation/gordon_menu_match.py](../../B_nutrition_estimation/gordon_menu_match.py), [code/name_matching_test.py](code/name_matching_test.py); output [name_matching.json](name_matching.json)
+- Code: [B_nutrition_estimation/gordon_menu_match.py](../legacy-b/snapshot/B_nutrition_estimation/gordon_menu_match.py), [code/name_matching_test.py](code/name_matching_test.py); output [name_matching.json](name_matching.json)
 - Environment: repository `.venv` (open_clip, ViT-B/32 openai weights), laptop processor, about 2 minutes
 - Data: `dev.csv` photos; ingredient names from `train.csv` dishes. The test split is not used.
 

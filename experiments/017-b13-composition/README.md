@@ -1,5 +1,10 @@
 # 017 - B13: B11 with the ingredient-composition head
 
+> Historical source layout: root B training/utility scripts have moved to
+> [legacy-b](../legacy-b/README.md). Restore that workspace before using the
+> historical commands or source-preparation helpers below. Frozen sources and
+> recorded results are unchanged.
+
 Status: **Completed** (development set, 3 seeds; run by YifeiDorthy in the B11 environment).
 
 **Result:** the ingredient-composition head does **not** improve B11. B13 scores **0.2819 ± 0.0023** against B11's **0.2778 ± 0.0002**; all three paired intervals include zero, so it is neither clearly better nor clearly worse. B11 remains the best single model.

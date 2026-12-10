@@ -1,5 +1,10 @@
 # 025 - Photo-only food list (pilot)
 
+> Historical source layout: root B training/utility scripts have moved to
+> [legacy-b](../legacy-b/README.md). Restore that workspace before using the
+> historical commands or source-preparation helpers below. Frozen sources and
+> recorded results are unchanged.
+
 Status: **Completed pilot** on frozen CLIP ViT-B/32 features (development set). No gain.
 
 **Result:** using the model's own food guess, without any user input, does not lower the error. The best version (a soft list) scores **0.335** against 0.338 for the same features without a list (023's C1), within noise; the others are worse. A guess made from the same photo adds no new information. The gain in [023](../023-menu-aware-composition/README.md) (0.290) comes from the user's knowledge of what is on the plate.

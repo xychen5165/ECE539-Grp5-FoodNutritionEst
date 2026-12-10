@@ -2,8 +2,8 @@
 
 This directory contains shared data preparation (`build_splits.py`,
 `download_photos.py`, `html_plate_review.py`), nutrition evaluation (`evaluate.py`),
-and historical A/B integration checks (`audit_ab_integration.py`,
-`smoke_ab_pipeline.py`).
+while historical A/B integration checks now live in
+[legacy-b](../experiments/legacy-b/README.md).
 
 ## Final integrated entry point
 
@@ -18,13 +18,15 @@ the [architecture](../docs/architecture.md) describes current interfaces.
 | Location | Role |
 |---|---|
 | [A_food_segmentation](../A_food_segmentation/README.md) | SAM runtime, decoder adaptation, and standalone segmentation |
-| [B_nutrition_estimation](../B_nutrition_estimation/README.md) | Early feature extraction/regression/baseline scripts and navigation to final B18 |
+| [B_nutrition_estimation](../B_nutrition_estimation/README.md) | Current B18 inference and explicit B11 skip-review fallback |
 | [experiments/024](../experiments/024-tapped-foods-gpu/README.md) | Archived B18/B19 training source, settings, and results |
 | [C_daily_tracking](../C_daily_tracking/README.md) | Reference targets, SQLite intake tracking, and dated menu access |
 | [D_meal_planning](../D_meal_planning/README.md) | Menu-combination ranking and the C→D adapter |
 | [tests](../tests/) | Existing component and interface checks |
 
-Final B18 model/loading code is embedded in the notebook. Its recorded training
+Current reusable B18 model/loading code is in
+[B_nutrition_estimation/b18_runtime.py](../B_nutrition_estimation/b18_runtime.py).
+The pinned final notebook retains its self-contained model definitions for report reproduction. Its recorded training
 source uses the historical B11 workspace setup described in
 [024's run notes](../experiments/024-tapped-foods-gpu/results/RUN_NOTES.md).
 Archived experiment code can depend on its restored source environment; it is

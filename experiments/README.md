@@ -66,6 +66,38 @@ CLIP adaptation, loss and encoder variants B6–B12, error analysis (server), an
 
 [027 — Reserved test evaluation](027-heldout-test/README.md) performs fresh fixed-SAM and B11/B18 inference on all 506 formal test dishes, followed by the unchanged C/D replay. Primary normalized nutrient MAE is 0.2799 (B11) versus 0.2627 (B18 + simulated additions), an uncertain 6.1% lower point estimate. True joint-planning deviation is 0.00992 versus 0.01015, with an interval containing zero; true ceiling violations are 1.58% versus 2.90%. No downstream improvement is established. The frozen protocol, prior-access sensitivity, per-dish predictions, audit checks, and reproduction instructions are retained; no retraining or main merge.
 
+## Capture sensitivity
+
+[028 — Photo distance and viewpoint](028-photo-distance-angle/README.md) compares
+four photographs of one unchanged plate using fixed B11/B18 weights and three
+seeds (36 prediction rows). Framing changes predicted mass; adding food names
+cannot correct it. This is consistency evidence without nutrient ground truth,
+not a new accuracy benchmark. Photos, masks, predictions, figures and verification
+are included in main.
+
+## Historical B source migration
+
+The old root B scripts and their integration tests now live in
+[legacy-b](legacy-b/README.md). Restore its pre-cleanup workspace before running
+historical commands or 008/013 preparation helpers. This preserves original
+imports, paths and fingerprinted common files, including the old requirements.
+The live B package contains B18 and its B11 skip-review fallback only.
+
+## Running current code versus frozen experiment code
+
+Current component code lives in A/B/C/D, with the final notebook as the integrated
+entry point. A frozen experiment snapshot preserves the exact files used for a
+reported run, including their original imports and relative paths. For example,
+`008/.../code/B_nutrition_estimation/` mirrors the old component layout; it is not
+a nested copy of the whole repository.
+
+Do not assume every archived `.py` can run in place. Experiments 008 and 013 provide
+`code/prepare_workspace.py` and `RUN.md` to restore their original layout into a
+new external directory. Experiment 024's `results/RUN_NOTES.md` specifies a
+historical B11 checkout plus an unchanged copied training script. Experiments
+026–028 provide commands executed directly from the repository root. Follow the
+specific run guide and environment; preserve frozen source files and manifests.
+
 ## Final model and comparison conditions
 
 **B18 with food review is the final integrated choice.** [Part 3 of the notebook](../final/Final_results_with_Pipeline_demo.ipynb) uses seed 0; B11 seed 0 is the explicit fallback when review is skipped. The reported three-seed means average separately evaluated models' scores and are not the demo's single-seed score or an ensemble.
@@ -137,4 +169,4 @@ Large source inputs and model checkpoints generally stay outside Git. Some retai
 
 ## Adding an experiment
 
-Use the next folder number (`028-<short-name>`) and copy [run-template.md](run-template.md) as its record. Keep settings, small results and the record together; reusable code belongs in `src/` or the part's folder. Give exact commands and settings for every reported result, store large files outside Git with access instructions, and add a row to the table above. The final design and evaluation conditions are in [docs/architecture.md](../docs/architecture.md).
+Use the next folder number (`029-<short-name>`) and copy [run-template.md](run-template.md) as its record. Keep settings, small results and the record together; reusable code belongs in `src/` or the part's folder. Give exact commands and settings for every reported result, store large files outside Git with access instructions, and add a row to the table above. The final design and evaluation conditions are in [docs/architecture.md](../docs/architecture.md).

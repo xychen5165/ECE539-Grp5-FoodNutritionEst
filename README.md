@@ -46,6 +46,8 @@ Part 3 uses **B18 seed 0**, with predefined additions for the bundled photo or i
 
 ## Evaluation and evidence
 
+- [Experiment 028 — Same-meal capture sensitivity](experiments/028-photo-distance-angle/README.md) records four-photo distance/viewpoint results, masks, figures, and reproduction instructions.
+
 Nutrition5k is split by inferred physical plate group into **2,135 training, 538 development, and 506 held-out test dishes**. The table below retains historical development results, with checkpoints selected on development data. The separate fixed-model final test evaluation, completed December 8, reports B11 0.2799 and B18 + simulated additions 0.2627 normalized nutrient MAE. The paired interval includes zero, and improved downstream recommendations were not established. Part 2 covers development evaluation; Part 4 now reproduces the independent-test inference and downstream replay using prepared RGB images and fixed SAM crops. Its saved December 9 run reports the same headline test values.
 
 - [Experiment 026 — Downstream development evaluation](experiments/026-b18-system-evaluation/README.md) replays 538 development dishes through intake tracking and Gordon meal planning. It includes planning metrics, diagnostic cases, and reproduction commands.
@@ -78,7 +80,7 @@ See the [final architecture](docs/architecture.md) for training settings, interf
 
 ```text
 A_food_segmentation/       Component A: food segmentation and data preparation
-B_nutrition_estimation/    Component B: nutrition estimation
+B_nutrition_estimation/    Current B18 inference and B11 skip-review fallback
 C_daily_tracking/         Component C: daily nutrition tracking
 D_meal_planning/           Component D: meal planning
 final/                    Integrated team deliverable
@@ -92,15 +94,37 @@ tests/                    Component and interface checks
 
 The notebook is the integrated demonstration entry point. Historical proposal plans and individual experiment records describe earlier stages of development.
 
+## Current inference environment
+
+The root `requirements.txt` now targets B18 inference and evaluation, not the early
+frozen-feature training environment. Use a separate Python 3.11 environment.
+Install a matching PyTorch/torchvision pair for your machine first (the recorded
+GPU evaluation used PyTorch 2.8.0 with CUDA 12.8), then run
+`python -m pip install -r requirements.txt`. In Colab, the final notebook Setup
+retains the runtime's PyTorch/torchvision pair and installs its own dependencies.
+These are direct requirements, not a fully locked reproduction environment;
+each historical experiment retains its executed environment record.
+
+Current B18 inference is also available through
+[B_nutrition_estimation/b18_runtime.py](B_nutrition_estimation/b18_runtime.py).
+See [component B](B_nutrition_estimation/README.md) for the API and
+[tests/README.md](tests/README.md) for component versus experiment checks.
+
 ## Earlier training and data preparation scripts
+
+Run the following historical commands only inside the
+[restored pre-cleanup workspace](experiments/legacy-b/README.md). The old scripts
+have moved out of the current B package.
 
 These commands document the initial frozen-feature experiments. For the final B18 recipe, use the [recorded training commands and environment](experiments/024-tapped-foods-gpu/results/RUN_NOTES_B18.md); for inference, use the notebook setup above.
 
-Python 3.13. Data stays outside the repository, in `data/` next to the repository folder (`c:\Projects\data\nutrition5k`); scripts look there by default or take `--data-root`.
+The following is historical setup documentation, not the current B18 install path.
+Use the dependency versions captured in the relevant experiment rather than the
+current root requirements when reproducing these early runs. Data stays outside the repository, in `data/` next to the repository folder (`c:\Projects\data\nutrition5k`); scripts look there by default or take `--data-root`.
 
 ```
 python -m venv .venv
-.venv/Scripts/python -m pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+# Install the recorded dependencies for the selected historical experiment.
 ```
 
 Pipeline, in order (run from the repository folder with `.venv/Scripts/python`):

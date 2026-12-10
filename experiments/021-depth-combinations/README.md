@@ -1,5 +1,10 @@
 # 021 - Depth on B11, alone and combined with earlier ideas
 
+> Historical source layout: root B training/utility scripts have moved to
+> [legacy-b](../legacy-b/README.md). Restore that workspace before using the
+> historical commands or source-preparation helpers below. Frozen sources and
+> recorded results are unchanged.
+
 Status: **Completed** (development set). GPU runs by YifeiDorthy; lookups on a laptop.
 
 **Result:** depth helps B11 a little. B15 (B11 + depth) scores **0.2705** vs 0.2778, lower in all 3 seeds (about 0.007 each; each interval includes zero). Adding the ingredient answer (B16) gives **0.2686**, the lowest three-seed mean so far, but only 0.000–0.003 below B15. Adding before → after pairs (B17) makes it worse (0.2838, clearly in all 3 seeds). Depth does **not** fix full plates: they are still underestimated by the same amount. Lookups on the trained features (019 lookup; ingredients + lookup) do not help.

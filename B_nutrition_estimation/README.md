@@ -1,66 +1,68 @@
-# B — Nutrition estimation
+# B — Current B18 nutrition inference with B11 fallback
 
-**B18 is the final nutrition model**, integrated in the [final notebook](../final/Final_results_with_Pipeline_demo.ipynb). B11 is the matched experimental baseline and the explicit fallback when food review is skipped. Earlier frozen-feature scripts remain available for their recorded experiments.
+This package implements the nutrition stage of the
+[final demonstration notebook](../final/Final_results_with_Pipeline_demo.ipynb).
+It contains only the current B18 runtime and the B11 fallback. Earlier training,
+feature, depth, and ablation scripts are preserved under
+[experiments/legacy-b](../experiments/legacy-b/README.md); recorded experiment
+results and training sources remain in their numbered experiment directories.
 
-## Final B18 interface
+## Behavior
 
-| Input or output | Implemented behavior |
-|---|---|
-| Image inputs | Original RGB and a natural crop around A's predicted food mask, with a 10% margin |
-| Visual representation | CLIP ViT-B/16; separate 512→64 linear/ReLU branches for the two views, concatenated into 128 dimensions |
-| Food review | Visible-food suggestions plus confirmed user additions; hidden-type candidates follow the checkpoint-compatible keyword rule |
-| Prediction | Positive total mass and ingredient shares; ingredient grams = mass × share; nutrients come from grams × the training-derived per-gram table |
-| Output to C | Whole-plate mass (g), energy (kcal), protein (g), carbohydrate (g), and fat (g), with the selected prediction mode |
+1. A supplies the original RGB image and its natural food crop (mask bounding box
+   plus 10% margin). Both views use CLIP ViT-B/16.
+2. B18 proposes visible foods at probability 0.3, retaining the highest-ranked
+   visible food if none reaches the threshold. Hidden-type ingredients remain
+   available according to the checkpoint's keyword rule.
+3. Confirm the suggestions, optionally adding food names or 1-based IDs. Existing
+   suggestions remain. B18 redistributes the same predicted total mass and
+   recomputes nutrients from ingredient grams.
+4. Explicitly skip review (`/skip` or `None`) to use B11 direct regression.
+   **Confirming an empty additions list is still B18**, matching Enter in the
+   notebook. Missing B11 weights cause an error, not unreviewed B18 fallback.
+5. Pass the selected whole-plate prediction to C only after confirmation. C
+   applies the consumed fraction and performs daily bookkeeping; D plans meals.
 
-The vocabulary contains 191 training ingredients. The mass prediction is independent of food-list membership. Omitting a food prevents the composition output from assigning grams to it, which can affect nutrient estimates even when total mass is unchanged.
+## Use
 
-Part 3 uses **B18 seed 0** in FP32 and suggests foods over the vocabulary without a simulated menu. It accepts predefined additions for the bundled photo or interactive additions for a custom photo. Enter confirms the list; `/skip` uses B11 seed 0. The current review adds missing foods but does not remove incorrect suggestions. Neither B18 nor its B11 fallback uses depth as an image-inference input.
+Install the [current inference environment](../README.md#current-inference-environment).
+Obtain B18 `seed0.pt` and `B11_original/` from the
+[shared assets](https://drive.google.com/drive/folders/1hLvzQw2h0uXg5mgshqAopj_o76ACAHY5).
+Use seed 0 for the notebook's single-photo demonstration; it is not an ensemble.
 
-For inference setup, checkpoint access, and custom-photo instructions, use the [root README](../README.md#setup--run) and [final deliverable guide](../final/README.md).
+```python
+from PIL import Image
+from B_nutrition_estimation import load_b18, load_b11, predict_meal
+from B_nutrition_estimation.b18_runtime import predict_reviewed
 
-## Team training
+b18 = load_b18(
+    "/path/to/B18_weights/seed0.pt", "/path/to/clip", device="cpu",
+    expected_sha256="55e85f16a046977512659a28225853ffe79244aeb5a488deeefbef1982de76c7",
+)
+b11 = load_b11("/path/to/B11_original", "/path/to/clip", device="cpu")
+photo, crop = Image.open("meal.jpg"), Image.open("crop.png")
+preview = predict_reviewed(b18[0], b18[1], photo, crop, b18[2]["ingredients"])
+print(preview["auto_proposals"])
+review = input("Add foods or IDs; Enter confirms; /skip uses B11: ")
+result = predict_meal(photo, crop, review=review, b18=b18, b11=b11)
+print(result["prediction"])  # mass_g, energy_kcal, protein_g, carbohydrate_g, fat_g
+```
 
-The final B18 recipe builds on B11's original/crop encoder and branches:
+The loader uses the same model definitions, CLIP presets, preprocessing and FP32
+prediction arithmetic as notebook Part 3. `predict_meal` accepts a review decision
+from its caller; it does not itself display UI, run SAM, log consumption or fetch
+menus. Use the notebook for those integrated stages. The notebook remains the
+self-contained pinned report reproduction entry point; it is not silently
+redirected to newly edited main code.
 
-- AdamW, head learning rate 0.001, selected-CLIP learning rate 0.00001, weight decay 0.001, dropout 0.5.
-- Batch size 8 with four accumulation steps, 30 epochs, seeds 0/1/2, and three head-only warmup epochs.
-- After warmup, CLIP blocks 10/11, post-LN, and projection are trainable; remaining visual parameters stay frozen. B18's branches and new heads are trained; B11's original final layer is unused.
-- Loss = normalized five-target L1 + 0.1 × ingredient-share cross-entropy + food-presence BCE. The presence classifier receives detached fused features.
-- Vocabulary, per-gram nutrient table, feature normalization, and target scales are fitted on training data. Checkpoints are selected by tapped development score.
+B18 returns full ingredient grams and before/after nutrients. Both paths return
+`prediction`, `used_b11_fallback`, `food_review_skipped`, and `mode`. With B11,
+`ingredient_grams` is `None`. No ground-truth labels are inference inputs.
 
-See the [archived B18 script](../experiments/024-tapped-foods-gpu/code/train_b18_tapped.py), [combined source setup and exact commands](../experiments/024-tapped-foods-gpu/results/RUN_NOTES.md), and [B18 training record](../experiments/024-tapped-foods-gpu/results/RUN_NOTES_B18.md). GPU training used a restored historical B11 source workspace with the B18 script copied into its component package. Follow that recorded source setup; the archived script's imports are not all available directly in the current root package. The common experiment script also reads/verifies a depth artifact, although B18's model does not use depth.
+## Training and evidence
 
-## Development evaluation
-
-The [formal split](../data/splits/README.md) has 2,135 training, 538 development, and 506 held-out test dishes. The following historical results are development-only:
-
-| Model / list condition | Normalized nutrient MAE, 3-seed mean ± SD |
-|---|---|
-| B11 — no food-list input | 0.2778 ± 0.0002 |
-| B18 auto — model proposals within a simulated menu | 0.5153 ± 0.0138 |
-| B18 auto-adds — proposals plus simulated user additions | 0.2555 ± 0.0013 |
-| B18 tapped — correct visible-food list | 0.2365 ± 0.0043 |
-
-The score averages energy, protein, carbohydrate, and fat MAEs divided by their respective training means. Mass MAE is separate. This is not per-dish percentage error or accuracy. Three-seed summaries average model scores; the demo uses one seed and does not ensemble predictions.
-
-The batch 65-item menus are simulated and contain the dish ingredients. Additions/tapped lists use annotations to simulate user information. The unrestricted single-photo proposal path is a different condition. Auto-adds has a lower point estimate than B11, but all three paired 95% intervals include zero. Tapped improvement depends on a correct list; automatic proposals alone perform worse than B11. No final-test or Gordon-photo accuracy is established.
-
-## Earlier methods and retained scripts
-
-These scripts document earlier experiments and are not the complete final B18 implementation:
-
-| Script / record | Purpose |
-|---|---|
-| [baseline_median.py](baseline_median.py), [001](../experiments/001-median-baseline/README.md) | Training-median constant baseline |
-| [extract_clip_features.py](extract_clip_features.py) | Frozen ViT-B/32 feature extraction for early original/masked-image experiments |
-| [train_head.py](train_head.py), [002](../experiments/002-clip-head-original/README.md), [003](../experiments/003-regularization/README.md) | Early regression heads and regularization |
-| [train_ingredient_head.py](train_ingredient_head.py), [016](../experiments/016-ingredient-composition/README.md) | Frozen-feature composition pilot |
-| [017](../experiments/017-b13-composition/README.md) | Completed B13 composition-on-B11 experiment |
-| [013](../experiments/013-b-clip-vitb16/README.md) | Adapted ViT-B/16 B11 baseline |
-| [024](../experiments/024-tapped-foods-gpu/README.md) | B18/B19 food-list experiments and retained results |
-
-### CLIP features
-
-For the early feature extractor, the original photo path is `<nutrition5k>/imagery/realsense_overhead/<dish_id>/rgb.png`. It pads to a square, resizes to 224×224, and writes 512-dimensional frozen ViT-B/32 features outside Git. Run `python B_nutrition_estimation/extract_clip_features.py`; the `--image-dir` and `--name` options support the corresponding historical input comparisons.
-
-Shared preparation/evaluation code lives in [src](../src/README.md); frozen experimental source snapshots and run records live in [experiments](../experiments/README.md). Keep shared split manifests consistent and large datasets/checkpoints outside Git.
+- [024 training source and original run setup](../experiments/024-tapped-foods-gpu/results/RUN_NOTES.md): B18/B19, three seeds, development-selected weights. Training requires the recorded historical workspace; it is not part of the live inference package.
+- [026 development replay](../experiments/026-b18-system-evaluation/README.md).
+- [027 fixed-model test](../experiments/027-heldout-test/README.md): normalized MAE 0.2799 for B11 and 0.2627 for simulated-additions B18; paired interval includes zero and no downstream improvement was established.
+- [028 photo consistency case](../experiments/028-photo-distance-angle/README.md).
+- [Runtime tests](../tests/test_b18_runtime.py): CPU model parity and review/fallback behavior without downloads. These are not a fresh GPU checkpoint evaluation.

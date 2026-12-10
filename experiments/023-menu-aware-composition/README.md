@@ -1,5 +1,10 @@
 # 023 - Menu-aware composition (pilot)
 
+> Historical source layout: root B training/utility scripts have moved to
+> [legacy-b](../legacy-b/README.md). Restore that workspace before using the
+> historical commands or source-preparation helpers below. Frozen sources and
+> recorded results are unchanged.
+
 Status: **Completed pilot** on frozen CLIP ViT-B/32 features (development set). Not yet run on B11.
 
 **Result:** if the model knows **which foods are on the plate** (the user taps them, without amounts), the error falls from **0.338 to 0.290**, clearly in all 3 seeds, with oil, salt and other hidden ingredients still judged by the model. Restricting the choice to a 65-item menu alone does not help (0.337), and guessing the items automatically with these features makes it much worse (0.458). Knowing the items is worth a lot; recognizing them automatically is the missing part.
@@ -76,7 +81,7 @@ Checks:
 ## Setup
 
 - Contributor: xychen5165; 2026-12-05 (America/Chicago)
-- Code: [code/train_menu_head.py](code/train_menu_head.py), reusing [B_nutrition_estimation/train_ingredient_head.py](../../B_nutrition_estimation/train_ingredient_head.py) (ingredient table, paired comparison)
+- Code: [code/train_menu_head.py](code/train_menu_head.py), reusing [B_nutrition_estimation/train_ingredient_head.py](../legacy-b/snapshot/B_nutrition_estimation/train_ingredient_head.py) (ingredient table, paired comparison)
 - Features: `clip_vitb32_original.npz` (experiment 002); item names through CLIP ViT-B/32 text (cached as `ingredient_names_clip_vitb32_text.npz`, outside the repository)
 - Environment: repository `.venv` (torch, open_clip), laptop processor, about 15 minutes
 - Command: `.venv/Scripts/python.exe experiments/023-menu-aware-composition/code/train_menu_head.py`

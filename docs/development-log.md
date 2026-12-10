@@ -238,3 +238,33 @@ Use the following format for each entry:
 - System finding: unchanged joint planner gives true final deviation 0.00992 vs 0.01015, with paired interval including zero. True energy-ceiling violations increase from 1.58% to 2.90%; all involve underestimated intake. Lower average nutrient error does not establish better recommendations.
 - Audit: 9,108 neural rows and 7,084 decisions independently reconstructed with zero metric discrepancy; all protected weights unchanged. The prior-access 505-dish sensitivity preserves the conclusions. Six dishes with unsupported ingredients retained; zero crop fallbacks. GPU run completed in about 9 min 15 sec including input preparation.
 - Evidence: [experiment 027](../experiments/027-heldout-test/README.md), [run record](../experiments/027-heldout-test/run-records/heldout-test.md), [report additions](../experiments/027-heldout-test/REPORT_ADDITIONS.md). Developed on `experiment/b18-system-evaluation`; merged into main on 2026-12-09 together with experiment 026.
+
+
+## Repository organization: current B18 and frozen experiments
+
+- Added `B_nutrition_estimation/b18_runtime.py` as a reusable current inference
+  API, extracted from the final notebook's model definitions. Kept the report
+  notebook and frozen experiment inference/training sources unchanged.
+- CPU checks compare model output exactly against the notebook definitions and
+  check add-only mass/ingredient conservation and unsupported-name rejection.
+  The 3 B18 checks and 10 C/C-D checks pass; no neural dataset evaluation or
+  retraining was performed.
+- Root requirements now describe current inference dependencies; historical
+  experiments retain their recorded environments. A fresh dependency install
+  and GPU inference have not been validated in this cleanup.
+- Added experiment 028 setup/evidence/outcome fields and index navigation;
+  clarified historical workspace restoration and retained fingerprinted tests.
+- Retained the two SAM decoder files pending verified external storage and
+  consumer migration; B11/B18 shared weights do not establish decoder backup.
+
+
+### Current B package cleanup
+
+Moved the old B scripts and historical A/B checks byte-for-byte into
+`experiments/legacy-b/snapshot/`. Its manifest records hashes and the pre-cleanup
+main commit; its restoration helper recreates the complete historical tree
+outside the checkout. Updated experiment entry guides and source links.
+The current B API now selects reviewed B18 or explicit B11 fallback. Empty
+confirmed additions remain B18; `/skip` or `None` uses B11, and unavailable B11
+raises rather than substituting unreviewed B18. The report notebook remains
+unchanged. CPU parity/branch checks do not constitute new dataset inference.

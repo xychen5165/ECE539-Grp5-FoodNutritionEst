@@ -1,5 +1,10 @@
 # 019 - Predicting from the most similar training photos (lookup)
 
+> Historical source layout: root B training/utility scripts have moved to
+> [legacy-b](../legacy-b/README.md). Restore that workspace before using the
+> historical commands or source-preparation helpers below. Frozen sources and
+> recorded results are unchanged.
+
 Status: Completed (development set), no gain. The lookup with B11's and B15's trained features was run in [021](../021-depth-combinations/README.md#lookups-on-the-trained-features-laptop-no-training), also no gain.
 
 **Result:** looking up the most similar training photos and averaging their labels scores **0.419** on its own, much better than the median guess (0.737) but worse than a trained network on the same features (0.355). Blending it into 013 (B11) does **not** lower the error: 25% lookup gives 0.2847 against 0.2778 (worse in two of three seeds).
@@ -69,7 +74,7 @@ Caution: B11 was trained on the training photos, so similarity among them may lo
 ## Setup
 
 - Contributor: xychen5165; 2026-12-02 (America/Chicago)
-- Code: [B_nutrition_estimation/lookup_similar_dishes.py](../../B_nutrition_estimation/lookup_similar_dishes.py); 013's saved predictions [013-b-clip-vitb16/results/B11](../013-b-clip-vitb16/results/B11/); scored with [src/evaluate.py](../../src/evaluate.py)
+- Code: [B_nutrition_estimation/lookup_similar_dishes.py](../legacy-b/snapshot/B_nutrition_estimation/lookup_similar_dishes.py); 013's saved predictions [013-b-clip-vitb16/results/B11](../013-b-clip-vitb16/results/B11/); scored with [src/evaluate.py](../../src/evaluate.py)
 - Features: `clip_vitb32_original.npz` (fingerprint `49225c72281ef059`, from experiment 002)
 - Data: `train.csv` (2,135) and `dev.csv` (538, 182 plate groups). The test split is not used.
 - Environment: laptop processor, [requirements.txt](../../requirements.txt), a few seconds

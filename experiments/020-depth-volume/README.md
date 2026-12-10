@@ -1,5 +1,10 @@
 # 020 - Adding simple height and volume numbers from the depth images (pilot)
 
+> Historical source layout: root B training/utility scripts have moved to
+> [legacy-b](../legacy-b/README.md). Restore that workspace before using the
+> historical commands or source-preparation helpers below. Frozen sources and
+> recorded results are unchanged.
+
 Status: Completed pilot on frozen CLIP ViT-B/32 features (development set).
 
 **Result:** 16 simple numbers measured from Nutrition5k's overhead depth images (heights and volume above the plate's base) lower the error from **0.3550 to 0.3468** when added to the same network's CLIP features: better in all three seeds, clearly in one. Mass improves most (49.2 → 46.9 g). On their own the depth numbers score 0.576. They do **not** fix the underestimation of big plates.
@@ -10,7 +15,7 @@ Experiment 018's analysis showed that B11's largest errors are on full or crowde
 
 ## Data
 
-- `depth_raw.png` for every training and development dish (2,673 files, about 0.5 GB), downloaded next to the photos by [download_depth.py](../../B_nutrition_estimation/download_depth.py). Test depth images were not downloaded.
+- `depth_raw.png` for every training and development dish (2,673 files, about 0.5 GB), downloaded next to the photos by [download_depth.py](../legacy-b/snapshot/B_nutrition_estimation/download_depth.py). Test depth images were not downloaded.
 - 16-bit distance from the camera in units of 0.1 mm (checked on one dish: table about 419 mm, paper on the scale about 373 mm, food up to about 9 cm above the paper).
 - The plate stands on a raised scale covered with paper, so heights are measured from the paper, found as the largest peak of depth values in the central part of the image.
 - One training dish (`dish_1564159636`) has an empty depth file in the dataset; it gets the training median of each depth number so every condition uses the same 2,135 training dishes.
@@ -51,7 +56,7 @@ Big plates (photos of 400 g or more, 64): mean signed mass error −43% (D0) vs 
 ## Setup
 
 - Contributor: xychen5165; 2026-12-02 (America/Chicago)
-- Code: [B_nutrition_estimation/train_depth_features.py](../../B_nutrition_estimation/train_depth_features.py) (uses `train_one_seed` from `train_sequence_pairs.py` with no pair training), [B_nutrition_estimation/download_depth.py](../../B_nutrition_estimation/download_depth.py); scored with [src/evaluate.py](../../src/evaluate.py)
+- Code: [B_nutrition_estimation/train_depth_features.py](../legacy-b/snapshot/B_nutrition_estimation/train_depth_features.py) (uses `train_one_seed` from `train_sequence_pairs.py` with no pair training), [B_nutrition_estimation/download_depth.py](../legacy-b/snapshot/B_nutrition_estimation/download_depth.py); scored with [src/evaluate.py](../../src/evaluate.py)
 - Features: `clip_vitb32_original.npz` (fingerprint `49225c72281ef059`, from 002); depth numbers cached locally in `depth_features_train_dev.npz` (not in Git)
 - Data: `train.csv` (2,135) and `dev.csv` (538, 182 plate groups). The test split is not used.
 - Environment: laptop processor, [requirements.txt](../../requirements.txt); depth numbers about a minute, each condition about a minute

@@ -1,5 +1,10 @@
 # 003 - Weight decay and dropout
 
+> Historical source layout: root B training/utility scripts have moved to
+> [legacy-b](../legacy-b/README.md). Restore that workspace before using the
+> historical commands or source-preparation helpers below. Frozen sources and
+> recorded results are unchanged.
+
 Status: Completed
 
 **Result:** stronger regularization barely changes the error. The best setting, **weight decay 0.001 + dropout 0.5**, scores **0.354** (energy error 72.9 kcal) against 0.360 for the plan's settings, a difference well inside the uncertainty. Dropout mainly makes results steadier across seeds.

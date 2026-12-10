@@ -1,5 +1,10 @@
 # 002 - CLIP features + regression head (original photos)
 
+> Historical source layout: root B training/utility scripts have moved to
+> [legacy-b](../legacy-b/README.md). Restore that workspace before using the
+> historical commands or source-preparation helpers below. Frozen sources and
+> recorded results are unchanged.
+
 Status: Completed
 
 **Result:** the planned network (512 → 128 → 5, absolute loss) has normalized nutrient error **0.360** on the development split, about **36% of a typical dish's amount**, against **0.737** (74%) for the median baseline. Energy error falls from 172 kcal to 75 kcal per dish.
@@ -31,7 +36,7 @@ Can a regression head on frozen CLIP features beat the median baseline, and does
 
 ## Setup
 - Contributor: xychen5165; 2026-11-21 (America/Chicago)
-- Code: [B_nutrition_estimation/train_head.py](../../B_nutrition_estimation/train_head.py), scored with [src/evaluate.py](../../src/evaluate.py); repository at `aec9a6c` plus the training script (committed with this record)
+- Code: [B_nutrition_estimation/train_head.py](../legacy-b/snapshot/B_nutrition_estimation/train_head.py), scored with [src/evaluate.py](../../src/evaluate.py); repository at `aec9a6c` plus the training script (committed with this record)
 - Features: frozen CLIP ViT-B/32 (OpenAI weights), original photos padded to square ([B_nutrition_estimation/README.md](../../B_nutrition_estimation/README.md#clip-features)); file fingerprint `49225c72281ef059`
 - Data: `train.csv` (2,135 dishes, `b4713f8b5125b1f7`), `dev.csv` (538 dishes, `e3025e1a9f47e963`). Test not used.
 - Settings (plan): inputs standardized and targets divided by training averages; AdamW, learning rate 0.001, weight decay 0.0001, batch size 32, 30 epochs, best development epoch kept; seeds 0, 1, 2. Linear predictions clipped at 0; the network uses Softplus.

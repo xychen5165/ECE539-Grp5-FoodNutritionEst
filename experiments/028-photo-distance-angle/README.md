@@ -1,8 +1,22 @@
-# Photo distance and viewing-angle case study
+# 028 — Photo distance and viewing-angle case study
+
+Status: **Completed; integrated into main.**
 
 Four photos show the same plate of Redstone potatoes, scrambled eggs, and steamed broccoli. The photographer confirmed that no food was eaten or added between photos. The four views were selected before running the models.
 
-This branch tests how the deployed image pipeline responds to a change in framing or viewpoint. It uses the existing SAM decoder and B11/B18 checkpoints, with no training or model selection. Main is unchanged.
+This experiment tests how the deployed image pipeline responds to a change in framing or viewpoint. It uses the existing SAM decoder and B11/B18 checkpoints, with no training or model selection. The current model implementation is unchanged.
+
+## Question and setup
+
+- Contributor: YifeiDorthy; photographs and unchanged-plate confirmation supplied by the project owner.
+- Execution: December 9, 2026, 20:37:53–20:38:30 UTC (14:37:53–14:38:30 America/Chicago); 37.43 seconds.
+- Question: how much do fixed-model predictions change with framing and viewpoint on one unchanged plate?
+- Source: base `c7c5ce6cc6fa85547d3d3c1e7aed2825ffc5affe`; result commit `31b0ab551a20439b18598c6a6f5cca9e23c45bd0`. Executed script hashes are in [run_receipt.json](results/run_receipt.json).
+- Environment: Linux, Python 3.9.25, PyTorch 2.8.0+cu128, NumPy 2.0.2, OpenCLIP 2.24.0; NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition; batch 4, FP16 autocast.
+- Data: four original photographs selected before inference, outside Nutrition5k's train/dev/test splits; no nutrition or segmentation ground truth. IDs, sizes and hashes are in [selection.json](photos/selection.json) and [protocol.json](protocol.json).
+- Seeds: fixed checkpoints 0/1/2, separately evaluated; 36 photo/model-condition/seed rows.
+- Training/loss: not applicable; all weights and training-derived vocabulary/statistics remain frozen. No new fitting or checkpoint selection.
+- Exact reproduction commands: see **Run** below. The receipt records runtime and input/weight fingerprints; commands use caller-supplied external weight paths.
 
 ## Comparisons
 
@@ -28,6 +42,24 @@ These are qualitative capture conditions. Camera distance and tilt were not meas
 For each matched seed and target, the paired change is comparison minus reference. Its symmetric percentage change is `100 * abs(comparison - reference) / mean(comparison, reference)`. The reported percentage is the mean of these three per-seed changes. It is not a percentage prediction error or MAE, because the plate's true mass and nutrient values were not measured.
 
 The segmentation grid shows the exact original → predicted mask → natural crop handoff. The prediction figure shows the resulting mass and nutrition estimates. A smaller pairwise change indicates greater consistency for that pair, but cannot establish greater accuracy. Four views of one plate do not establish general robustness or an isolated effect of distance or angle.
+
+## Evidence
+
+- Predictions: [predictions.csv](results/predictions.csv), with photo IDs and seeds; no true nutrient labels exist for these photos.
+- Metrics: [comparison.json](results/comparison.json); units are grams, kcal, and symmetric percentage changes, not accuracy or MAE.
+- Intermediate outputs: [segmentation.json](results/segmentation.json), [masks](results/masks/), and [ingredient predictions](results/ingredient_predictions.json).
+- Execution/environment and protected weight hashes: [run receipt](results/run_receipt.json); arithmetic checks: [verification.json](results/verification.json).
+- External weights: B11/B18 assets use the [final notebook shared folder](https://drive.google.com/drive/folders/1hLvzQw2h0uXg5mgshqAopj_o76ACAHY5). SAM setup and selected decoder access are documented in [component A](../../A_food_segmentation/README.md). The runner verifies all weight hashes; no weights are fitted here.
+- Training logs/curves: not applicable (inference only).
+
+## Outcome and interpretation
+
+[RESULTS.md](RESULTS.md) reports framing-sensitive mass estimates and a ruler
+incorrectly included in the distant-view mask. Common food additions reduce some
+viewpoint-related nutrient variation but cannot change predicted mass or remove
+false proposals. Capture guidance and editable proposal removal are possible
+follow-ups, not evaluated improvements. This four-photo case does not establish
+accuracy or an isolated causal effect of camera distance/angle.
 
 ## Saved results
 

@@ -25,3 +25,13 @@ Alternatively, use `--decoder-checkpoint A_food_segmentation/model_weights/food_
 for the primary no-prompt method. The prompted checkpoint must be used with
 method 4's automatic-prompt pipeline. See the [method comparison](../method_comparison/COMPARISON.md)
 and [artifact provenance](../method_comparison/ARTIFACTS.md).
+
+## External-storage migration status
+
+B11/B18 checkpoints and evaluation bundles are distributed through the
+[shared asset folder](https://drive.google.com/drive/folders/1hLvzQw2h0uXg5mgshqAopj_o76ACAHY5).
+Those checkpoints are not these SAM decoders. An inspection of that folder's
+root did not establish external copies of both decoder files. Keep the tracked
+decoders until their external download locations and hashes are verified and
+all consumers have a working replacement path. Removing files from a new commit
+would not remove their historical Git objects.

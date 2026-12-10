@@ -1,5 +1,10 @@
 # 024 - Food list on B11 and on B11 + depth (B18, B19)
 
+> Historical source layout: root B training/utility scripts have moved to
+> [legacy-b](../legacy-b/README.md). Restore that workspace before using the
+> historical commands or source-preparation helpers below. Frozen sources and
+> recorded results are unchanged.
+
 Status: **Completed** (development set; runs by YifeiDorthy, 3 seeds each).
 
 **Result:** when the user taps the visible foods, the error drops to **0.2365** (B18, B11 0.2778) and **0.2309** (B19, B15 0.2705), lower in all 3 seeds. When the model suggests foods and the user only adds the missing ones, the error is 0.2555 / 0.2532. That is lower in every seed, but the confidence intervals touch zero. Without a list from the user, the model is much worse (about 0.52). The model's own food guess keeps a median of 1 food and finds only 25% of the visible foods, so the user would still add most of them.

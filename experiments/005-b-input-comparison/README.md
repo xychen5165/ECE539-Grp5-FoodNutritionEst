@@ -1,5 +1,10 @@
 # 005 - Original, masked, fused and geometry-aware nutrition regression
 
+> Historical source layout: root B training/utility scripts have moved to
+> [legacy-b](../legacy-b/README.md). Restore that workspace before using the
+> historical commands or source-preparation helpers below. Frozen sources and
+> recorded results are unchanged.
+
 Status: Completed on November 22, 2026 (America/Chicago); final test remained sealed.
 
 ## Question

@@ -1,5 +1,10 @@
 # 016 - Predicting nutrients through ingredients (pilot)
 
+> Historical source layout: root B training/utility scripts have moved to
+> [legacy-b](../legacy-b/README.md). Restore that workspace before using the
+> historical commands or source-preparation helpers below. Frozen sources and
+> recorded results are unchanged.
+
 Status: Completed pilot on frozen CLIP ViT-B/32 features (development set). Applied to B11 in [017](../017-b13-composition/README.md): no gain there (0.2819 vs 0.2778).
 
 **Result:** predicting **how much food** and **which ingredients** separately, then calculating the nutrients from Nutrition5k's per-gram table, lowers the normalized nutrient error from **0.355 to 0.338** compared with the same network predicting the five totals directly. Protein error falls by 6% and carbohydrate error by 8%. Two of three seeds show a clear improvement.
@@ -91,7 +96,7 @@ Port the composition head (weight 0.1) onto B11's pipeline as **B13**, with the 
 ## Setup
 
 - Contributor: xychen5165; 2026-11-30 (America/Chicago)
-- Code: [B_nutrition_estimation/train_ingredient_head.py](../../B_nutrition_estimation/train_ingredient_head.py), scored with [src/evaluate.py](../../src/evaluate.py); branch `xin-workspace` (merged with `main` at `1ee30b0`)
+- Code: [B_nutrition_estimation/train_ingredient_head.py](../legacy-b/snapshot/B_nutrition_estimation/train_ingredient_head.py), scored with [src/evaluate.py](../../src/evaluate.py); branch `xin-workspace` (merged with `main` at `1ee30b0`)
 - Features: `clip_vitb32_original.npz` (fingerprint `49225c72281ef059`, from experiment 002). Ingredient grams: Nutrition5k `dish_metadata_cafe1.csv`
 - Data: `train.csv` (2,135 dishes) and `dev.csv` (538 dishes, 182 plate groups). The test split is not used.
 - Environment: [requirements.txt](../../requirements.txt), laptop processor, about 20 seconds per condition (3 seeds)

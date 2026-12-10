@@ -1,0 +1,113 @@
+{
+  "base_commit": "03eb6114f812ee2cc416ad5325f08ea6d527474b",
+  "files": {
+    "B_nutrition_estimation/package_colab_results.py": {
+      "path": "experiments/legacy-b/snapshot/B_nutrition_estimation/package_colab_results.py",
+      "sha256": "91b974ed265cf96dece9ad6391a248d9b8486e8484e99931ae3415c37feee5a5"
+    },
+    "B_nutrition_estimation/train_crop_comparison.py": {
+      "path": "experiments/legacy-b/snapshot/B_nutrition_estimation/train_crop_comparison.py",
+      "sha256": "dc7982ccf9a2a38cb3e28e0792b9d17c70552a3dd5248c7789e33149577c3c26"
+    },
+    "B_nutrition_estimation/capture_crop_environment.py": {
+      "path": "experiments/legacy-b/snapshot/B_nutrition_estimation/capture_crop_environment.py",
+      "sha256": "11db2d73698392a649177a9ba821c54c1e072c8b6cf2c1b69517e7b1cafe3bf0"
+    },
+    "B_nutrition_estimation/capture_finetune_environment.py": {
+      "path": "experiments/legacy-b/snapshot/B_nutrition_estimation/capture_finetune_environment.py",
+      "sha256": "8d90b51842ed2bb9537a55fd760244c2bdb5d1cf56dc11dfeb99a07dc2d71ae3"
+    },
+    "B_nutrition_estimation/plate_sequences.py": {
+      "path": "experiments/legacy-b/snapshot/B_nutrition_estimation/plate_sequences.py",
+      "sha256": "520f731ddb0ee09672ae21165a378372735f4dedd7c978e4ed8b8c502f6be315"
+    },
+    "B_nutrition_estimation/capture_colab_environment.py": {
+      "path": "experiments/legacy-b/snapshot/B_nutrition_estimation/capture_colab_environment.py",
+      "sha256": "d97a5272611cf62622c3e02696130a46ccf7050d61134dd0d83afd045fe3ba30"
+    },
+    "B_nutrition_estimation/train_sequence_pairs.py": {
+      "path": "experiments/legacy-b/snapshot/B_nutrition_estimation/train_sequence_pairs.py",
+      "sha256": "c32855d0fe99b59c00725fb1bf91a7f4ee2e92661fdd9b76b34c6cc08f993512"
+    },
+    "B_nutrition_estimation/train_depth_features.py": {
+      "path": "experiments/legacy-b/snapshot/B_nutrition_estimation/train_depth_features.py",
+      "sha256": "b815a91bfe6234bdc454c870bdcd142bf4a9e622701535fd63d0f14ef81474dc"
+    },
+    "B_nutrition_estimation/train_head.py": {
+      "path": "experiments/legacy-b/snapshot/B_nutrition_estimation/train_head.py",
+      "sha256": "6ff71f75ab159253804607985a1a1b6cab508547cfe0f21b5a724842454bf45e"
+    },
+    "B_nutrition_estimation/train_clip_finetune.py": {
+      "path": "experiments/legacy-b/snapshot/B_nutrition_estimation/train_clip_finetune.py",
+      "sha256": "85608963a0440f61e4f6e5e1e982d735d352a1d7a9dfc7adfb7eea4e27367a43"
+    },
+    "B_nutrition_estimation/package_crop_results.py": {
+      "path": "experiments/legacy-b/snapshot/B_nutrition_estimation/package_crop_results.py",
+      "sha256": "c45e2447adccf68e4d1b1743b3b0269e2a5d128211ecc97ad54ad9f157543b9e"
+    },
+    "B_nutrition_estimation/lookup_similar_dishes.py": {
+      "path": "experiments/legacy-b/snapshot/B_nutrition_estimation/lookup_similar_dishes.py",
+      "sha256": "b63e5e85714f41f63bfec84429c313329046809fe1d99945542aa1fb77d54913"
+    },
+    "B_nutrition_estimation/train_input_comparison.py": {
+      "path": "experiments/legacy-b/snapshot/B_nutrition_estimation/train_input_comparison.py",
+      "sha256": "b23b046edf2a7c1c0308a5c5745f14815f51f8ad17ddc0dda655e49f22272d75"
+    },
+    "B_nutrition_estimation/compare_finetune_condition.py": {
+      "path": "experiments/legacy-b/snapshot/B_nutrition_estimation/compare_finetune_condition.py",
+      "sha256": "e3908d5d7086501cb8abab0f35b44d39f91c70466db0f4be8449a96502bfa778"
+    },
+    "B_nutrition_estimation/download_depth.py": {
+      "path": "experiments/legacy-b/snapshot/B_nutrition_estimation/download_depth.py",
+      "sha256": "0ddcd206c94c03bfed23a9654c198c416f82982cdaa45af51b910196fb1e62af"
+    },
+    "B_nutrition_estimation/prepare_crop_comparison.py": {
+      "path": "experiments/legacy-b/snapshot/B_nutrition_estimation/prepare_crop_comparison.py",
+      "sha256": "913fc1532a7f07377342c17c018518fa05dcbef8ebfb63353132a0bff1fe4d29"
+    },
+    "B_nutrition_estimation/train_ingredient_head.py": {
+      "path": "experiments/legacy-b/snapshot/B_nutrition_estimation/train_ingredient_head.py",
+      "sha256": "102e5ea3393b792e410982dfdd740dedbbc56b02172c2ac97102ebfb11b3ae0c"
+    },
+    "B_nutrition_estimation/package_finetune_results.py": {
+      "path": "experiments/legacy-b/snapshot/B_nutrition_estimation/package_finetune_results.py",
+      "sha256": "99926487271a9daefa8ee383a7405226a00dbfeace364577063b9d1455d49b83"
+    },
+    "B_nutrition_estimation/compare_crop_condition.py": {
+      "path": "experiments/legacy-b/snapshot/B_nutrition_estimation/compare_crop_condition.py",
+      "sha256": "d8d488e74ee255d303cc15ea2de81df08ca8f65ca5ab1f82ead532cb454f678e"
+    },
+    "B_nutrition_estimation/prepare_input_comparison.py": {
+      "path": "experiments/legacy-b/snapshot/B_nutrition_estimation/prepare_input_comparison.py",
+      "sha256": "d479058e8de0661c929316cef18d9c32f4cb0322ffea2c7183327dfd1574c150"
+    },
+    "B_nutrition_estimation/compare_input_conditions.py": {
+      "path": "experiments/legacy-b/snapshot/B_nutrition_estimation/compare_input_conditions.py",
+      "sha256": "4a3218579eb85ce1a128dd7716a7096a7374286b132d865b198d27a8d1ad13a5"
+    },
+    "B_nutrition_estimation/baseline_median.py": {
+      "path": "experiments/legacy-b/snapshot/B_nutrition_estimation/baseline_median.py",
+      "sha256": "988d4f9ac0d5c0d0096fe14eb2f67d3cbb94d2814fbf8325905697436d8eef96"
+    },
+    "B_nutrition_estimation/extract_clip_features.py": {
+      "path": "experiments/legacy-b/snapshot/B_nutrition_estimation/extract_clip_features.py",
+      "sha256": "2bbe0fcd0535a4951df5ed7ccf39beb4467e272f752cda04b5f5f39f59405cdb"
+    },
+    "B_nutrition_estimation/gordon_menu_match.py": {
+      "path": "experiments/legacy-b/snapshot/B_nutrition_estimation/gordon_menu_match.py",
+      "sha256": "19616a0108ce5a152219d4fc07c47cf9c74db827a95ead9cdc3c4438b5cdbd42"
+    },
+    "tests/test_b_input_comparison.py": {
+      "path": "experiments/legacy-b/snapshot/tests/test_b_input_comparison.py",
+      "sha256": "ab13b1bb2e4d8c719e44ecddca6a2fec565630887d06bf450f5604d5aeda64f8"
+    },
+    "src/smoke_ab_pipeline.py": {
+      "path": "experiments/legacy-b/snapshot/src/smoke_ab_pipeline.py",
+      "sha256": "af9a3bea917b81c4258f85e330c23542bd928e1796fc5a770714b5fb8c8b0028"
+    },
+    "src/audit_ab_integration.py": {
+      "path": "experiments/legacy-b/snapshot/src/audit_ab_integration.py",
+      "sha256": "28e0f5b258122c7c6d5010ce8a5b6be2e8630d9260c64d8f9aad560de451713e"
+    }
+  }
+}

@@ -1,5 +1,10 @@
 # 001 - Median baseline
 
+> Historical source layout: root B training/utility scripts have moved to
+> [legacy-b](../legacy-b/README.md). Restore that workspace before using the
+> historical commands or source-preparation helpers below. Frozen sources and
+> recorded results are unchanged.
+
 Status: Completed
 
 **Result:** normalized nutrient error **0.737** on the development split (95% interval 0.672–0.812): guessing the median is off by about **74% of a typical dish's amount**, averaged over energy, protein, carbohydrate and fat. In real units, energy is off by 172 kcal per dish on average. A photo model is useful only if it scores clearly below this.

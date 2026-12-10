@@ -1,5 +1,10 @@
 # 018 - Learning from before-and-after photos (pilot)
 
+> Historical source layout: root B training/utility scripts have moved to
+> [legacy-b](../legacy-b/README.md). Restore that workspace before using the
+> historical commands or source-preparation helpers below. Frozen sources and
+> recorded results are unchanged.
+
 Status: Completed. Frozen-feature pilot (S0–S8) and adaptive-CLIP run (B14, run by YifeiDorthy in the B11 environment).
 
 **Result:** using before-and-after photos of the same plate as an extra training signal does **not** lower the error. On frozen features all conditions are within noise of the matched direct head (best 0.3534 vs 0.3550). On B11's adaptive CLIP, B14 is **worse: 0.2905 ± 0.0010 vs 0.2778**, clearly worse in two of three seeds, and it is not more consistent on before → after pairs than B11 already is.
@@ -43,7 +48,7 @@ About 5% of neighbouring pairs are not clean additions. A pair is kept only if t
 
 ### Pairs from calorie-lens's method (S8)
 
-S8 uses the same settings as S7, but the pairs come from calorie-lens's own rule instead of ours ([B_nutrition_estimation/plate_sequences.py](../../B_nutrition_estimation/plate_sequences.py)). For each photo, look back 30 minutes for the photo it was built from: fewer ingredients, every ingredient carried over within 1 g, the most complete match wins. It runs on both cafeterias after calorie-lens's label fixes, and its groups are **identical to calorie-lens's published `group` column** (5,005 dishes, 2,346 groups); no link crosses our train/dev/test splits. Pairs are every earlier → later photo along a chain within the training split; identical re-scans are not used as pairs. The list is stored in `data/splits/train_sequence_pairs.csv`.
+S8 uses the same settings as S7, but the pairs come from calorie-lens's own rule instead of ours ([B_nutrition_estimation/plate_sequences.py](../legacy-b/snapshot/B_nutrition_estimation/plate_sequences.py)). For each photo, look back 30 minutes for the photo it was built from: fewer ingredients, every ingredient carried over within 1 g, the most complete match wins. It runs on both cafeterias after calorie-lens's label fixes, and its groups are **identical to calorie-lens's published `group` column** (5,005 dishes, 2,346 groups); no link crosses our train/dev/test splits. Pairs are every earlier → later photo along a chain within the training split; identical re-scans are not used as pairs. The list is stored in `data/splits/train_sequence_pairs.csv`.
 
 | | Our checked rule (S7) | calorie-lens rule (S8) |
 |---|---|---|
@@ -161,7 +166,7 @@ Checks done before the GPU run: the self-test passes with the calorie-lens pair 
 
 - Contributor: xychen5165; 2026-12-01 (America/Chicago)
 - Adaptive-CLIP script: [code/train_b14_sequence_pairs.py](code/train_b14_sequence_pairs.py) (self-contained apart from B11's training module); run by YifeiDorthy on 2026-12-02, merged from branch `018-b14-sequence-pairs-results`
-- Pilot code: [B_nutrition_estimation/train_sequence_pairs.py](../../B_nutrition_estimation/train_sequence_pairs.py) (imports the ingredient table and paired comparison from `train_ingredient_head.py`), scored with [src/evaluate.py](../../src/evaluate.py)
+- Pilot code: [B_nutrition_estimation/train_sequence_pairs.py](../legacy-b/snapshot/B_nutrition_estimation/train_sequence_pairs.py) (imports the ingredient table and paired comparison from `train_ingredient_head.py`), scored with [src/evaluate.py](../../src/evaluate.py)
 - Features: `clip_vitb32_original.npz` (fingerprint `49225c72281ef059`, from experiment 002). Ingredient grams: Nutrition5k `dish_metadata_cafe1.csv`
 - Data: `train.csv` (2,135 dishes, 1,389 pairs) and `dev.csv` (538 dishes, 182 plate groups, 356 pairs). The test split is not used.
 - Environment: laptop processor, [requirements.txt](../../requirements.txt), about one minute per condition (3 seeds)
