@@ -14,11 +14,11 @@ B18's vocabulary, per-gram nutrient table, feature normalization, and target sca
 |---|---:|---:|---|
 | [train.csv](splits/train.csv) | 2,135 | 746 | Fit model parameters and training-derived statistics |
 | [dev.csv](splits/dev.csv) | 538 | 182 | Choose settings/checkpoints and conduct development comparisons |
-| [test.csv](splits/test.csv) | 506 | 204 | Reserved for held-out final evaluation |
+| [test.csv](splits/test.csv) | 506 | 204 | Fixed-model final evaluation; kept separate from model selection |
 
 The [split guide](splits/README.md) documents eligibility, exclusions, grouping rules, CSV fields, and rebuild commands. [summary.json](splits/summary.json) records counts and fingerprints. Related incremental photos are grouped to reduce leakage; test-linked training candidates are excluded. Grouping is inferred and can miss repeat plates.
 
-The initial proposal's approximate 640/160/200 subset was superseded by these manifests. Recorded B18 comparisons and the final notebook's batch results use development data. No held-out final-test score is reported in the current deliverable. Freeze the final configuration before any final evaluation, and keep its results separate from development selection.
+The initial proposal's approximate 640/160/200 subset was superseded by these manifests. Development data supported method and checkpoint selection. The completed [experiment 027](../experiments/027-heldout-test/README.md) then evaluated all 506 formal test dishes with those weights and the evaluation protocol fixed. It reports normalized nutrient MAE of 0.2799 for B11 and 0.2627 for B18 with simulated additions; the paired interval includes zero. These test measurements remain separate from the historical development scores. The notebook's Part 2 covers development evaluation, while Part 4 reruns the independent test from prepared inputs.
 
 ## Segmentation subset
 
@@ -30,12 +30,14 @@ For the integrated inference demo, [notebook Setup](../final/Final_results_with_
 
 Part 2 expects the configured `dev_eval_bundle.zip` to provide `dev_manifest.json` plus the referenced original/cropped images. If the expected development manifest is unavailable, the current notebook explicitly displays historical references instead of running batch evaluation.
 
+Part 4 locates or downloads `test_eval_bundle.zip`: 506 original RGB images, fixed SAM crops, labels, and simulated food-list inputs. It contains no saved predictions or report metrics. Part 4 computes new B11/B18 predictions with the three development-selected checkpoints, then repeats the frozen C/D replay. For fresh SAM preprocessing, follow experiment 027 instead. The [final notebook guide](../final/README.md#independent-test-reproduction-part-4) gives both paths.
+
 For dataset preparation or training reproduction:
 
 1. Follow Nutrition5k's official download instructions and source terms. Keep metadata/images in a configurable external data root.
 2. Use the [formal split rebuild instructions](splits/README.md#rebuild) for the metadata and calorie-lens grouping input.
 3. [src/download_photos.py](../src/download_photos.py) supports the project's overhead-image preparation; use the repository's recorded commands and the intended data root.
-4. For B18, use the [recorded training source setup, input hashes, and commands](../experiments/024-tapped-foods-gpu/results/RUN_NOTES.md). Original/crop inputs were reused from the matched B11 run. Historical server paths identify the executed run and need mapping to available local assets.
+4. For B18, use the [recorded training source setup, input hashes, and commands](../experiments/024-tapped-foods-gpu/results/RUN_NOTES.md). Original/crop inputs were reused from the matched B11 run. Historical server paths identify the executed run and need mapping to available local assets. Earlier B scripts have moved to [legacy-b](../experiments/legacy-b/README.md); restore its recorded workspace before running their historical commands.
 
 ## Storage and provenance
 
