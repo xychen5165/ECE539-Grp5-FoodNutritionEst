@@ -1,6 +1,8 @@
-# Work plan
+# Historical work plan
 
-The team will assign owners using GitHub handles or member shorthand. Keep the full Canvas identity mapping in the private proposal.
+This document preserves the team's original proposal-stage milestones and responsibility assignments. For the current final deliverable and reproduction instructions, use the [root README](../README.md#setup--run). The [architecture](architecture.md) describes the implemented system, and the [development log](development-log.md) records completed work.
+
+The original plan assigned owners using GitHub handles or member shorthand. Keep the full Canvas identity mapping in the private proposal.
 
 ## Course deadlines
 
@@ -20,15 +22,15 @@ Prepare the runnable repository, results, analysis, and presentation slides. Own
 
 ### December 7 or 9, 2026 - Demo
 
-Deliver the assigned three-minute presentation. The team's slot is pending. Owners: all members.
+Deliver the assigned three-minute presentation. Owners: all members.
 
 ### December 9, 2026, 11:59 p.m. - Final
 
 Submit the report and identify the repository version, reproducible results, and artifact access instructions. Owners: all members.
 
-## Team checkpoints to schedule
+## Planned team checkpoints
 
-Assign a primary owner and date to each checkpoint, accounting for its dependencies:
+The original plan called for a primary owner and date for each checkpoint, accounting for its dependencies:
 
 - **Data access and splits:** verify the subset, check image-label matching, and save split manifests.
 - **First baseline:** produce a reproducible run record and metrics.
@@ -37,7 +39,7 @@ Assign a primary owner and date to each checkpoint, accounting for its dependenc
 
 Together, these assignments should cover data/evaluation, neural stages, integration, and experiments.
 
-## Decisions before proposal submission
+## Proposal-stage decisions
 
 - Define the substantive components and training plan.
 - Choose a justified baseline, controlled comparison, metrics, and partitions.
