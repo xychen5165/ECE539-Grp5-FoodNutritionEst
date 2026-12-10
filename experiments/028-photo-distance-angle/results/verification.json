@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "all_36_predictions_complete": true,
+  "all_12_aggregates_reconstructed": true,
+  "all_30_pair_metric_records_reconstructed": true,
+  "add_only_mass_unchanged": true,
+  "ground_truth_accuracy_claimed": false
+}

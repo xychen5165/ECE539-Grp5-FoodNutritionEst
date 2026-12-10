@@ -1,0 +1,2184 @@
+[
+  {
+    "photo": "IMG_3884",
+    "seed": 0,
+    "model_suggestions": [
+      {
+        "name": "broccoli",
+        "probability": 0.16102305054664612
+      }
+    ],
+    "review_foods": [
+      "roasted potatoes",
+      "scrambled eggs",
+      "broccoli"
+    ],
+    "ingredient_predictions": {
+      "B18-auto": [
+        {
+          "name": "broccoli",
+          "grams": 131.11314392089844,
+          "source": "model suggestion"
+        },
+        {
+          "name": "vinegar",
+          "grams": 1.4439400434494019,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "watermelon",
+          "grams": 1.2300459146499634,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "olive oil",
+          "grams": 1.0559890270233154,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "bell peppers",
+          "grams": 0.9044113755226135,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni pizza",
+          "grams": 0.42874324321746826,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepper",
+          "grams": 0.3601195216178894,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni",
+          "grams": 0.2991082966327667,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "salt",
+          "grams": 0.26839974522590637,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "sugar",
+          "grams": 0.245143324136734,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "buttermilk",
+          "grams": 0.2381855845451355,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "brown sugar",
+          "grams": 0.14630067348480225,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "garlic",
+          "grams": 0.09664348512887955,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vegetable oil",
+          "grams": 0.04896331578493118,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "butter",
+          "grams": 0.041718799620866776,
+          "source": "hidden-type candidate"
+        }
+      ],
+      "B18-reviewed-adds": [
+        {
+          "name": "scrambled eggs",
+          "grams": 58.263282775878906,
+          "source": "manual addition"
+        },
+        {
+          "name": "roasted potatoes",
+          "grams": 53.75998306274414,
+          "source": "manual addition"
+        },
+        {
+          "name": "broccoli",
+          "grams": 24.619277954101562,
+          "source": "model suggestion"
+        },
+        {
+          "name": "vinegar",
+          "grams": 0.27113035321235657,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "watermelon",
+          "grams": 0.23096726834774017,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "olive oil",
+          "grams": 0.1982843279838562,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "bell peppers",
+          "grams": 0.16982249915599823,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni pizza",
+          "grams": 0.08050563931465149,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepper",
+          "grams": 0.06762010604143143,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni",
+          "grams": 0.05616395175457001,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "salt",
+          "grams": 0.05039773881435394,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "sugar",
+          "grams": 0.04603085666894913,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "buttermilk",
+          "grams": 0.044724415987730026,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "brown sugar",
+          "grams": 0.027471056208014488,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "garlic",
+          "grams": 0.018146872520446777,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vegetable oil",
+          "grams": 0.00919390469789505,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "butter",
+          "grams": 0.007833588868379593,
+          "source": "hidden-type candidate"
+        }
+      ]
+    }
+  },
+  {
+    "photo": "IMG_3885",
+    "seed": 0,
+    "model_suggestions": [
+      {
+        "name": "scrambled eggs",
+        "probability": 0.3966920077800751
+      }
+    ],
+    "review_foods": [
+      "roasted potatoes",
+      "scrambled eggs",
+      "broccoli"
+    ],
+    "ingredient_predictions": {
+      "B18-auto": [
+        {
+          "name": "scrambled eggs",
+          "grams": 231.7518310546875,
+          "source": "model suggestion"
+        },
+        {
+          "name": "watermelon",
+          "grams": 6.013509273529053,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni",
+          "grams": 3.51505970954895,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vinegar",
+          "grams": 2.3546605110168457,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "olive oil",
+          "grams": 2.0206754207611084,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni pizza",
+          "grams": 1.7799149751663208,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepper",
+          "grams": 1.4328161478042603,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "bell peppers",
+          "grams": 1.182549238204956,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "salt",
+          "grams": 1.0300227403640747,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "brown sugar",
+          "grams": 0.7732618451118469,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "garlic",
+          "grams": 0.5889464020729065,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "buttermilk",
+          "grams": 0.5408905744552612,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "sugar",
+          "grams": 0.4816538989543915,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vegetable oil",
+          "grams": 0.3124042749404907,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "butter",
+          "grams": 0.2727545201778412,
+          "source": "hidden-type candidate"
+        }
+      ],
+      "B18-reviewed-adds": [
+        {
+          "name": "roasted potatoes",
+          "grams": 109.25511932373047,
+          "source": "manual addition"
+        },
+        {
+          "name": "scrambled eggs",
+          "grams": 77.14105224609375,
+          "source": "model suggestion"
+        },
+        {
+          "name": "broccoli",
+          "grams": 60.23228073120117,
+          "source": "manual addition"
+        },
+        {
+          "name": "watermelon",
+          "grams": 2.0016605854034424,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni",
+          "grams": 1.1700248718261719,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vinegar",
+          "grams": 0.7837736010551453,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "olive oil",
+          "grams": 0.6726033091545105,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni pizza",
+          "grams": 0.5924636125564575,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepper",
+          "grams": 0.47692805528640747,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "bell peppers",
+          "grams": 0.39362403750419617,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "salt",
+          "grams": 0.34285402297973633,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "brown sugar",
+          "grams": 0.2573884129524231,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "garlic",
+          "grams": 0.19603706896305084,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "buttermilk",
+          "grams": 0.1800411492586136,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "sugar",
+          "grams": 0.1603236049413681,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vegetable oil",
+          "grams": 0.10398708283901215,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "butter",
+          "grams": 0.09078923612833023,
+          "source": "hidden-type candidate"
+        }
+      ]
+    }
+  },
+  {
+    "photo": "IMG_3888",
+    "seed": 0,
+    "model_suggestions": [
+      {
+        "name": "scrambled eggs",
+        "probability": 0.3275935649871826
+      }
+    ],
+    "review_foods": [
+      "roasted potatoes",
+      "scrambled eggs",
+      "broccoli"
+    ],
+    "ingredient_predictions": {
+      "B18-auto": [
+        {
+          "name": "scrambled eggs",
+          "grams": 234.5108642578125,
+          "source": "model suggestion"
+        },
+        {
+          "name": "watermelon",
+          "grams": 4.859921455383301,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vinegar",
+          "grams": 1.3868412971496582,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni",
+          "grams": 1.278591513633728,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "olive oil",
+          "grams": 1.2021396160125732,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni pizza",
+          "grams": 1.001389503479004,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "bell peppers",
+          "grams": 0.8733953833580017,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepper",
+          "grams": 0.8133715391159058,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "salt",
+          "grams": 0.5739409923553467,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "brown sugar",
+          "grams": 0.5250450372695923,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "sugar",
+          "grams": 0.35995814204216003,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "buttermilk",
+          "grams": 0.34254246950149536,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "garlic",
+          "grams": 0.3171680271625519,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vegetable oil",
+          "grams": 0.13954755663871765,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "butter",
+          "grams": 0.10612624883651733,
+          "source": "hidden-type candidate"
+        }
+      ],
+      "B18-reviewed-adds": [
+        {
+          "name": "roasted potatoes",
+          "grams": 117.58670043945312,
+          "source": "manual addition"
+        },
+        {
+          "name": "scrambled eggs",
+          "grams": 74.03858947753906,
+          "source": "model suggestion"
+        },
+        {
+          "name": "broccoli",
+          "grams": 52.31496810913086,
+          "source": "manual addition"
+        },
+        {
+          "name": "watermelon",
+          "grams": 1.5343495607376099,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vinegar",
+          "grams": 0.43784666061401367,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni",
+          "grams": 0.40367037057876587,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "olive oil",
+          "grams": 0.3795333802700043,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni pizza",
+          "grams": 0.31615355610847473,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "bell peppers",
+          "grams": 0.2757440507411957,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepper",
+          "grams": 0.2567936182022095,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "salt",
+          "grams": 0.1812017858028412,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "brown sugar",
+          "grams": 0.16576452553272247,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "sugar",
+          "grams": 0.11364413797855377,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "buttermilk",
+          "grams": 0.10814575850963593,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "garlic",
+          "grams": 0.10013473033905029,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vegetable oil",
+          "grams": 0.04405723884701729,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "butter",
+          "grams": 0.0335056334733963,
+          "source": "hidden-type candidate"
+        }
+      ]
+    }
+  },
+  {
+    "photo": "IMG_3887",
+    "seed": 0,
+    "model_suggestions": [
+      {
+        "name": "scrambled eggs",
+        "probability": 0.2553388774394989
+      }
+    ],
+    "review_foods": [
+      "roasted potatoes",
+      "scrambled eggs",
+      "broccoli"
+    ],
+    "ingredient_predictions": {
+      "B18-auto": [
+        {
+          "name": "scrambled eggs",
+          "grams": 231.48049926757812,
+          "source": "model suggestion"
+        },
+        {
+          "name": "watermelon",
+          "grams": 3.90808367729187,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vinegar",
+          "grams": 1.0776983499526978,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "olive oil",
+          "grams": 1.0507054328918457,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni",
+          "grams": 0.9639497399330139,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "bell peppers",
+          "grams": 0.9536139369010925,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni pizza",
+          "grams": 0.8557854294776917,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepper",
+          "grams": 0.7147894501686096,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "salt",
+          "grams": 0.4858990013599396,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "brown sugar",
+          "grams": 0.414768785238266,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "sugar",
+          "grams": 0.2970364987850189,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "garlic",
+          "grams": 0.28238552808761597,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "buttermilk",
+          "grams": 0.28207826614379883,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vegetable oil",
+          "grams": 0.11395003646612167,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "butter",
+          "grams": 0.08470345288515091,
+          "source": "hidden-type candidate"
+        }
+      ],
+      "B18-reviewed-adds": [
+        {
+          "name": "roasted potatoes",
+          "grams": 119.60367584228516,
+          "source": "manual addition"
+        },
+        {
+          "name": "scrambled eggs",
+          "grams": 70.75082397460938,
+          "source": "model suggestion"
+        },
+        {
+          "name": "broccoli",
+          "grams": 49.1009521484375,
+          "source": "manual addition"
+        },
+        {
+          "name": "watermelon",
+          "grams": 1.1944854259490967,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vinegar",
+          "grams": 0.32939285039901733,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "olive oil",
+          "grams": 0.3211427628993988,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni",
+          "grams": 0.29462623596191406,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "bell peppers",
+          "grams": 0.29146724939346313,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni pizza",
+          "grams": 0.26156648993492126,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepper",
+          "grams": 0.21847166121006012,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "salt",
+          "grams": 0.14851246774196625,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "brown sugar",
+          "grams": 0.12677191197872162,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "sugar",
+          "grams": 0.09078767150640488,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "garlic",
+          "grams": 0.08630965650081635,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "buttermilk",
+          "grams": 0.0862157940864563,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vegetable oil",
+          "grams": 0.03482825309038162,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "butter",
+          "grams": 0.025889169424772263,
+          "source": "hidden-type candidate"
+        }
+      ]
+    }
+  },
+  {
+    "photo": "IMG_3884",
+    "seed": 1,
+    "model_suggestions": [
+      {
+        "name": "cheese pizza",
+        "probability": 0.20669779181480408
+      }
+    ],
+    "review_foods": [
+      "roasted potatoes",
+      "scrambled eggs",
+      "broccoli"
+    ],
+    "ingredient_predictions": {
+      "B18-auto": [
+        {
+          "name": "cheese pizza",
+          "grams": 140.23402404785156,
+          "source": "model suggestion"
+        },
+        {
+          "name": "vinegar",
+          "grams": 1.8402658700942993,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "olive oil",
+          "grams": 1.7947744131088257,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni pizza",
+          "grams": 1.710005521774292,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "salt",
+          "grams": 1.0032601356506348,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "watermelon",
+          "grams": 0.9726759791374207,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "bell peppers",
+          "grams": 0.8907553553581238,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepper",
+          "grams": 0.7644139528274536,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "garlic",
+          "grams": 0.4945986866950989,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni",
+          "grams": 0.33824869990348816,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "buttermilk",
+          "grams": 0.15497899055480957,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "brown sugar",
+          "grams": 0.11764492094516754,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "sugar",
+          "grams": 0.11481944471597672,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vegetable oil",
+          "grams": 0.07025093585252762,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "butter",
+          "grams": 0.02806267887353897,
+          "source": "hidden-type candidate"
+        }
+      ],
+      "B18-reviewed-adds": [
+        {
+          "name": "cheese pizza",
+          "grams": 49.97975158691406,
+          "source": "model suggestion"
+        },
+        {
+          "name": "roasted potatoes",
+          "grams": 35.74219512939453,
+          "source": "manual addition"
+        },
+        {
+          "name": "scrambled eggs",
+          "grams": 35.72294616699219,
+          "source": "manual addition"
+        },
+        {
+          "name": "broccoli",
+          "grams": 25.41481590270996,
+          "source": "manual addition"
+        },
+        {
+          "name": "vinegar",
+          "grams": 0.6558752655982971,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "olive oil",
+          "grams": 0.6396620273590088,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni pizza",
+          "grams": 0.6094502210617065,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "salt",
+          "grams": 0.35756438970565796,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "watermelon",
+          "grams": 0.34666410088539124,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "bell peppers",
+          "grams": 0.3174673914909363,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepper",
+          "grams": 0.27243903279304504,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "garlic",
+          "grams": 0.17627617716789246,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni",
+          "grams": 0.1205526739358902,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "buttermilk",
+          "grams": 0.055234894156455994,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "brown sugar",
+          "grams": 0.041928939521312714,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "sugar",
+          "grams": 0.04092193767428398,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vegetable oil",
+          "grams": 0.025037607178092003,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "butter",
+          "grams": 0.010001608170568943,
+          "source": "hidden-type candidate"
+        }
+      ]
+    }
+  },
+  {
+    "photo": "IMG_3885",
+    "seed": 1,
+    "model_suggestions": [
+      {
+        "name": "broccoli",
+        "probability": 0.18380914628505707
+      }
+    ],
+    "review_foods": [
+      "roasted potatoes",
+      "scrambled eggs",
+      "broccoli"
+    ],
+    "ingredient_predictions": {
+      "B18-auto": [
+        {
+          "name": "broccoli",
+          "grams": 218.08685302734375,
+          "source": "model suggestion"
+        },
+        {
+          "name": "olive oil",
+          "grams": 5.174208164215088,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "watermelon",
+          "grams": 4.940243244171143,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni",
+          "grams": 4.869490623474121,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepper",
+          "grams": 3.4373955726623535,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni pizza",
+          "grams": 3.1025655269622803,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vinegar",
+          "grams": 2.313594341278076,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "salt",
+          "grams": 2.2734577655792236,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "garlic",
+          "grams": 1.6881616115570068,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "bell peppers",
+          "grams": 1.490108609199524,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "sugar",
+          "grams": 0.53373122215271,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vegetable oil",
+          "grams": 0.44587430357933044,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "buttermilk",
+          "grams": 0.37228265404701233,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "brown sugar",
+          "grams": 0.26533764600753784,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "butter",
+          "grams": 0.13718029856681824,
+          "source": "hidden-type candidate"
+        }
+      ],
+      "B18-reviewed-adds": [
+        {
+          "name": "roasted potatoes",
+          "grams": 103.3419418334961,
+          "source": "manual addition"
+        },
+        {
+          "name": "scrambled eggs",
+          "grams": 82.51795959472656,
+          "source": "manual addition"
+        },
+        {
+          "name": "broccoli",
+          "grams": 55.38658142089844,
+          "source": "model suggestion"
+        },
+        {
+          "name": "olive oil",
+          "grams": 1.3140714168548584,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "watermelon",
+          "grams": 1.2546522617340088,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni",
+          "grams": 1.2366836071014404,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepper",
+          "grams": 0.8729802370071411,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni pizza",
+          "grams": 0.7879448533058167,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vinegar",
+          "grams": 0.5875736474990845,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "salt",
+          "grams": 0.577380359172821,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "garlic",
+          "grams": 0.4287349581718445,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "bell peppers",
+          "grams": 0.37843629717826843,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "sugar",
+          "grams": 0.1355494260787964,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vegetable oil",
+          "grams": 0.11323678493499756,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "buttermilk",
+          "grams": 0.09454702585935593,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "brown sugar",
+          "grams": 0.06738666445016861,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "butter",
+          "grams": 0.03483908995985985,
+          "source": "hidden-type candidate"
+        }
+      ]
+    }
+  },
+  {
+    "photo": "IMG_3888",
+    "seed": 1,
+    "model_suggestions": [
+      {
+        "name": "broccoli",
+        "probability": 0.22391512989997864
+      }
+    ],
+    "review_foods": [
+      "roasted potatoes",
+      "scrambled eggs",
+      "broccoli"
+    ],
+    "ingredient_predictions": {
+      "B18-auto": [
+        {
+          "name": "broccoli",
+          "grams": 216.67030334472656,
+          "source": "model suggestion"
+        },
+        {
+          "name": "watermelon",
+          "grams": 4.550863742828369,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "olive oil",
+          "grams": 4.039706707000732,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni",
+          "grams": 3.680067777633667,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni pizza",
+          "grams": 2.6555862426757812,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepper",
+          "grams": 2.508164644241333,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vinegar",
+          "grams": 2.3972043991088867,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "salt",
+          "grams": 1.9141649007797241,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "bell peppers",
+          "grams": 1.3586697578430176,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "garlic",
+          "grams": 1.2312155961990356,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "sugar",
+          "grams": 0.4982573390007019,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "buttermilk",
+          "grams": 0.3575376868247986,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vegetable oil",
+          "grams": 0.3290189206600189,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "brown sugar",
+          "grams": 0.24551880359649658,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "butter",
+          "grams": 0.1272927224636078,
+          "source": "hidden-type candidate"
+        }
+      ],
+      "B18-reviewed-adds": [
+        {
+          "name": "roasted potatoes",
+          "grams": 109.17484283447266,
+          "source": "manual addition"
+        },
+        {
+          "name": "scrambled eggs",
+          "grams": 74.13200378417969,
+          "source": "manual addition"
+        },
+        {
+          "name": "broccoli",
+          "grams": 52.931175231933594,
+          "source": "model suggestion"
+        },
+        {
+          "name": "watermelon",
+          "grams": 1.1117470264434814,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "olive oil",
+          "grams": 0.9868742227554321,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni",
+          "grams": 0.899017333984375,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni pizza",
+          "grams": 0.6487428545951843,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepper",
+          "grams": 0.6127285361289978,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vinegar",
+          "grams": 0.5856215953826904,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "salt",
+          "grams": 0.46761834621429443,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "bell peppers",
+          "grams": 0.33191442489624023,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "garlic",
+          "grams": 0.30077818036079407,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "sugar",
+          "grams": 0.12172109633684158,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "buttermilk",
+          "grams": 0.0873441994190216,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vegetable oil",
+          "grams": 0.08037722855806351,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "brown sugar",
+          "grams": 0.05997868627309799,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "butter",
+          "grams": 0.0310968030244112,
+          "source": "hidden-type candidate"
+        }
+      ]
+    }
+  },
+  {
+    "photo": "IMG_3887",
+    "seed": 1,
+    "model_suggestions": [
+      {
+        "name": "broccoli",
+        "probability": 0.18564771115779877
+      }
+    ],
+    "review_foods": [
+      "roasted potatoes",
+      "scrambled eggs",
+      "broccoli"
+    ],
+    "ingredient_predictions": {
+      "B18-auto": [
+        {
+          "name": "broccoli",
+          "grams": 214.98770141601562,
+          "source": "model suggestion"
+        },
+        {
+          "name": "watermelon",
+          "grams": 3.334214448928833,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "olive oil",
+          "grams": 2.958416223526001,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vinegar",
+          "grams": 2.1867709159851074,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepper",
+          "grams": 1.7155300378799438,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni",
+          "grams": 1.7154663801193237,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni pizza",
+          "grams": 1.557420015335083,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "salt",
+          "grams": 1.1543689966201782,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "bell peppers",
+          "grams": 0.9543896913528442,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "garlic",
+          "grams": 0.8779422640800476,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "sugar",
+          "grams": 0.2801175117492676,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "buttermilk",
+          "grams": 0.18499667942523956,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vegetable oil",
+          "grams": 0.138559028506279,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "brown sugar",
+          "grams": 0.12281464040279388,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "butter",
+          "grams": 0.05811307951807976,
+          "source": "hidden-type candidate"
+        }
+      ],
+      "B18-reviewed-adds": [
+        {
+          "name": "roasted potatoes",
+          "grams": 108.18380737304688,
+          "source": "manual addition"
+        },
+        {
+          "name": "scrambled eggs",
+          "grams": 66.91211700439453,
+          "source": "manual addition"
+        },
+        {
+          "name": "broccoli",
+          "grams": 52.889854431152344,
+          "source": "model suggestion"
+        },
+        {
+          "name": "watermelon",
+          "grams": 0.820261538028717,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "olive oil",
+          "grams": 0.7278100252151489,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vinegar",
+          "grams": 0.537975013256073,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepper",
+          "grams": 0.42204320430755615,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni",
+          "grams": 0.42202770709991455,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni pizza",
+          "grams": 0.383146196603775,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "salt",
+          "grams": 0.2839902937412262,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "bell peppers",
+          "grams": 0.23479269444942474,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "garlic",
+          "grams": 0.21598558127880096,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "sugar",
+          "grams": 0.06891266256570816,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "buttermilk",
+          "grams": 0.04551166296005249,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vegetable oil",
+          "grams": 0.03408736363053322,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "brown sugar",
+          "grams": 0.03021405078470707,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "butter",
+          "grams": 0.014296598732471466,
+          "source": "hidden-type candidate"
+        }
+      ]
+    }
+  },
+  {
+    "photo": "IMG_3884",
+    "seed": 2,
+    "model_suggestions": [
+      {
+        "name": "cherry tomatoes",
+        "probability": 0.3349098265171051
+      }
+    ],
+    "review_foods": [
+      "roasted potatoes",
+      "scrambled eggs",
+      "broccoli"
+    ],
+    "ingredient_predictions": {
+      "B18-auto": [
+        {
+          "name": "cherry tomatoes",
+          "grams": 143.4854278564453,
+          "source": "model suggestion"
+        },
+        {
+          "name": "bell peppers",
+          "grams": 3.091420888900757,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vinegar",
+          "grams": 2.4681155681610107,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "olive oil",
+          "grams": 2.0622270107269287,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepper",
+          "grams": 1.2641819715499878,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "salt",
+          "grams": 1.067808747291565,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "watermelon",
+          "grams": 1.062743902206421,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni pizza",
+          "grams": 0.9017807841300964,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni",
+          "grams": 0.566542387008667,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "garlic",
+          "grams": 0.42198553681373596,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "buttermilk",
+          "grams": 0.3093802332878113,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "sugar",
+          "grams": 0.3006683886051178,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "brown sugar",
+          "grams": 0.22077728807926178,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vegetable oil",
+          "grams": 0.18250370025634766,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "butter",
+          "grams": 0.11174643784761429,
+          "source": "hidden-type candidate"
+        }
+      ],
+      "B18-reviewed-adds": [
+        {
+          "name": "roasted potatoes",
+          "grams": 60.945533752441406,
+          "source": "manual addition"
+        },
+        {
+          "name": "scrambled eggs",
+          "grams": 44.95143127441406,
+          "source": "manual addition"
+        },
+        {
+          "name": "broccoli",
+          "grams": 30.69171142578125,
+          "source": "manual addition"
+        },
+        {
+          "name": "cherry tomatoes",
+          "grams": 19.064266204833984,
+          "source": "model suggestion"
+        },
+        {
+          "name": "bell peppers",
+          "grams": 0.4107433557510376,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vinegar",
+          "grams": 0.3279275596141815,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "olive oil",
+          "grams": 0.2739989757537842,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepper",
+          "grams": 0.16796617209911346,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "salt",
+          "grams": 0.14187493920326233,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "watermelon",
+          "grams": 0.14120200276374817,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni pizza",
+          "grams": 0.11981555074453354,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni",
+          "grams": 0.07527394592761993,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "garlic",
+          "grams": 0.05606735125184059,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "buttermilk",
+          "grams": 0.041105978190898895,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "sugar",
+          "grams": 0.03994845598936081,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "brown sugar",
+          "grams": 0.029333697631955147,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vegetable oil",
+          "grams": 0.024248456582427025,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "butter",
+          "grams": 0.014847245067358017,
+          "source": "hidden-type candidate"
+        }
+      ]
+    }
+  },
+  {
+    "photo": "IMG_3885",
+    "seed": 2,
+    "model_suggestions": [
+      {
+        "name": "scrambled eggs",
+        "probability": 0.3337074816226959
+      }
+    ],
+    "review_foods": [
+      "roasted potatoes",
+      "scrambled eggs",
+      "broccoli"
+    ],
+    "ingredient_predictions": {
+      "B18-auto": [
+        {
+          "name": "scrambled eggs",
+          "grams": 277.8053283691406,
+          "source": "model suggestion"
+        },
+        {
+          "name": "bell peppers",
+          "grams": 1.1138273477554321,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni",
+          "grams": 1.0273572206497192,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vinegar",
+          "grams": 0.6263469457626343,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "olive oil",
+          "grams": 0.5224717855453491,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepper",
+          "grams": 0.35506632924079895,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni pizza",
+          "grams": 0.2926221787929535,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "salt",
+          "grams": 0.2452409863471985,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "buttermilk",
+          "grams": 0.22300876677036285,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "sugar",
+          "grams": 0.2207665890455246,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "watermelon",
+          "grams": 0.21523462235927582,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "garlic",
+          "grams": 0.1953529268503189,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "brown sugar",
+          "grams": 0.13486267626285553,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vegetable oil",
+          "grams": 0.09073830395936966,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "butter",
+          "grams": 0.06355363875627518,
+          "source": "hidden-type candidate"
+        }
+      ],
+      "B18-reviewed-adds": [
+        {
+          "name": "roasted potatoes",
+          "grams": 117.05598449707031,
+          "source": "manual addition"
+        },
+        {
+          "name": "scrambled eggs",
+          "grams": 111.62874603271484,
+          "source": "model suggestion"
+        },
+        {
+          "name": "broccoli",
+          "grams": 52.30674362182617,
+          "source": "manual addition"
+        },
+        {
+          "name": "bell peppers",
+          "grams": 0.4475621283054352,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni",
+          "grams": 0.4128164052963257,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vinegar",
+          "grams": 0.25168097019195557,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "olive oil",
+          "grams": 0.20994144678115845,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepper",
+          "grams": 0.14267408847808838,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni pizza",
+          "grams": 0.1175825446844101,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "salt",
+          "grams": 0.09854361414909363,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "buttermilk",
+          "grams": 0.08961021900177002,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "sugar",
+          "grams": 0.088709257543087,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "watermelon",
+          "grams": 0.08648637682199478,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "garlic",
+          "grams": 0.07849743217229843,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "brown sugar",
+          "grams": 0.05419100075960159,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vegetable oil",
+          "grams": 0.036460794508457184,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "butter",
+          "grams": 0.02553735114634037,
+          "source": "hidden-type candidate"
+        }
+      ]
+    }
+  },
+  {
+    "photo": "IMG_3888",
+    "seed": 2,
+    "model_suggestions": [
+      {
+        "name": "scrambled eggs",
+        "probability": 0.32127320766448975
+      }
+    ],
+    "review_foods": [
+      "roasted potatoes",
+      "scrambled eggs",
+      "broccoli"
+    ],
+    "ingredient_predictions": {
+      "B18-auto": [
+        {
+          "name": "scrambled eggs",
+          "grams": 270.9342041015625,
+          "source": "model suggestion"
+        },
+        {
+          "name": "bell peppers",
+          "grams": 0.6340960264205933,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni",
+          "grams": 0.5893542766571045,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vinegar",
+          "grams": 0.34028273820877075,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "watermelon",
+          "grams": 0.2763272821903229,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "olive oil",
+          "grams": 0.2676141858100891,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni pizza",
+          "grams": 0.23724976181983948,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepper",
+          "grams": 0.19808709621429443,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "sugar",
+          "grams": 0.1580996960401535,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "salt",
+          "grams": 0.15650713443756104,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "buttermilk",
+          "grams": 0.11750607937574387,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "garlic",
+          "grams": 0.1103653758764267,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "brown sugar",
+          "grams": 0.08004511147737503,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vegetable oil",
+          "grams": 0.04114455357193947,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "butter",
+          "grams": 0.0406833216547966,
+          "source": "hidden-type candidate"
+        }
+      ],
+      "B18-reviewed-adds": [
+        {
+          "name": "scrambled eggs",
+          "grams": 112.45805358886719,
+          "source": "model suggestion"
+        },
+        {
+          "name": "roasted potatoes",
+          "grams": 104.96290588378906,
+          "source": "manual addition"
+        },
+        {
+          "name": "broccoli",
+          "grams": 55.412723541259766,
+          "source": "manual addition"
+        },
+        {
+          "name": "bell peppers",
+          "grams": 0.26319751143455505,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni",
+          "grams": 0.24462629854679108,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vinegar",
+          "grams": 0.14124292135238647,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "watermelon",
+          "grams": 0.11469659209251404,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "olive oil",
+          "grams": 0.11107999831438065,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni pizza",
+          "grams": 0.09847648441791534,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepper",
+          "grams": 0.08222104609012604,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "sugar",
+          "grams": 0.06562325358390808,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "salt",
+          "grams": 0.0649622231721878,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "buttermilk",
+          "grams": 0.04877385497093201,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "garlic",
+          "grams": 0.045809920877218246,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "brown sugar",
+          "grams": 0.033224739134311676,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vegetable oil",
+          "grams": 0.017078083008527756,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "butter",
+          "grams": 0.0168866366147995,
+          "source": "hidden-type candidate"
+        }
+      ]
+    }
+  },
+  {
+    "photo": "IMG_3887",
+    "seed": 2,
+    "model_suggestions": [
+      {
+        "name": "broccoli",
+        "probability": 0.2643606662750244
+      }
+    ],
+    "review_foods": [
+      "roasted potatoes",
+      "scrambled eggs",
+      "broccoli"
+    ],
+    "ingredient_predictions": {
+      "B18-auto": [
+        {
+          "name": "broccoli",
+          "grams": 255.2364959716797,
+          "source": "model suggestion"
+        },
+        {
+          "name": "bell peppers",
+          "grams": 1.3600518703460693,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vinegar",
+          "grams": 0.8673091530799866,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni",
+          "grams": 0.7674772143363953,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "watermelon",
+          "grams": 0.5469523072242737,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "olive oil",
+          "grams": 0.4978647530078888,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepper",
+          "grams": 0.4158328175544739,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni pizza",
+          "grams": 0.33719325065612793,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "salt",
+          "grams": 0.29429933428764343,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "sugar",
+          "grams": 0.24487142264842987,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "buttermilk",
+          "grams": 0.20079654455184937,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "garlic",
+          "grams": 0.1475021094083786,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "brown sugar",
+          "grams": 0.14669331908226013,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "butter",
+          "grams": 0.05819665268063545,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vegetable oil",
+          "grams": 0.05634988844394684,
+          "source": "hidden-type candidate"
+        }
+      ],
+      "B18-reviewed-adds": [
+        {
+          "name": "roasted potatoes",
+          "grams": 107.22422790527344,
+          "source": "manual addition"
+        },
+        {
+          "name": "scrambled eggs",
+          "grams": 101.03257751464844,
+          "source": "manual addition"
+        },
+        {
+          "name": "broccoli",
+          "grams": 51.71720886230469,
+          "source": "model suggestion"
+        },
+        {
+          "name": "bell peppers",
+          "grams": 0.2755800485610962,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vinegar",
+          "grams": 0.17573823034763336,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni",
+          "grams": 0.155509814620018,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "watermelon",
+          "grams": 0.1108260303735733,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "olive oil",
+          "grams": 0.10087967664003372,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepper",
+          "grams": 0.08425798267126083,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "pepperoni pizza",
+          "grams": 0.06832366436719894,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "salt",
+          "grams": 0.05963229760527611,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "sugar",
+          "grams": 0.049616988748311996,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "buttermilk",
+          "grams": 0.040686335414648056,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "garlic",
+          "grams": 0.029887564480304718,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "brown sugar",
+          "grams": 0.029723692685365677,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "butter",
+          "grams": 0.01179207768291235,
+          "source": "hidden-type candidate"
+        },
+        {
+          "name": "vegetable oil",
+          "grams": 0.011417876929044724,
+          "source": "hidden-type candidate"
+        }
+      ]
+    }
+  }
+]

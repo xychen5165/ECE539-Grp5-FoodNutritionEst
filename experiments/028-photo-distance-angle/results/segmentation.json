@@ -1,0 +1,114 @@
+[
+  {
+    "photo": "IMG_3884",
+    "box_xyxy": [
+      420,
+      565,
+      3444,
+      4567
+    ],
+    "fallback_full_image": false,
+    "image_size": [
+      4284,
+      5712
+    ],
+    "foreground_fraction": 0.09032967762268306,
+    "crop_area_fraction": 0.4945625308947108,
+    "mask_sha256": "15d35f857bdcfe8af185d71dfa826571d806f7d77cc71b6504f7547a039b82a5",
+    "crop_sha256": "53958b896b5a27e2145e3f9a408b1aed005731dbc231d8b6b6f2c8fe7f21df84",
+    "record": {
+      "device": "cuda",
+      "selected_epoch": 12,
+      "prompt": null,
+      "annotation_files_read": false,
+      "feature_cache_read": false,
+      "multimask_output": false,
+      "logit_threshold": 0.0,
+      "embedding_storage_roundtrip": "float16 -> float32"
+    }
+  },
+  {
+    "photo": "IMG_3885",
+    "box_xyxy": [
+      127,
+      972,
+      4038,
+      4906
+    ],
+    "fallback_full_image": false,
+    "image_size": [
+      4284,
+      5712
+    ],
+    "foreground_fraction": 0.24171923671429357,
+    "crop_area_fraction": 0.6287594286080446,
+    "mask_sha256": "096277c6054f0c975e2048cbb0cd96f9231ec43fb4370672bc148b69c045ba96",
+    "crop_sha256": "2c52390c7bb43b777b3c0a1f889689eebda0d3a8dae307603da04f57820b18af",
+    "record": {
+      "device": "cuda",
+      "selected_epoch": 12,
+      "prompt": null,
+      "annotation_files_read": false,
+      "feature_cache_read": false,
+      "multimask_output": false,
+      "logit_threshold": 0.0,
+      "embedding_storage_roundtrip": "float16 -> float32"
+    }
+  },
+  {
+    "photo": "IMG_3888",
+    "box_xyxy": [
+      1155,
+      140,
+      4982,
+      3711
+    ],
+    "fallback_full_image": false,
+    "image_size": [
+      5712,
+      4284
+    ],
+    "foreground_fraction": 0.22199954328136484,
+    "crop_area_fraction": 0.5584838919227821,
+    "mask_sha256": "bfb2fecfdf89c662af2cfa1ec7b2d8a36fe0a965860d44f5cfa341bc901b5b5f",
+    "crop_sha256": "6f39a40009d4301c8c3f233a0ffe137fb739ba4ae9a3b3f9bebdaeb3bd8006eb",
+    "record": {
+      "device": "cuda",
+      "selected_epoch": 12,
+      "prompt": null,
+      "annotation_files_read": false,
+      "feature_cache_read": false,
+      "multimask_output": false,
+      "logit_threshold": 0.0,
+      "embedding_storage_roundtrip": "float16 -> float32"
+    }
+  },
+  {
+    "photo": "IMG_3887",
+    "box_xyxy": [
+      572,
+      125,
+      5189,
+      3141
+    ],
+    "fallback_full_image": false,
+    "image_size": [
+      5712,
+      4284
+    ],
+    "foreground_fraction": 0.23648752801774303,
+    "crop_area_fraction": 0.5690540922251254,
+    "mask_sha256": "e006ae286b47915b3f824c2813285b27977d7f42cfc59c52d0f4d1c5609384a1",
+    "crop_sha256": "8d15f94a2ebfaf9b252332bb172684d86c5e66843b36dc5d934a42cb5bb95c03",
+    "record": {
+      "device": "cuda",
+      "selected_epoch": 12,
+      "prompt": null,
+      "annotation_files_read": false,
+      "feature_cache_read": false,
+      "multimask_output": false,
+      "logit_threshold": 0.0,
+      "embedding_storage_roundtrip": "float16 -> float32"
+    }
+  }
+]

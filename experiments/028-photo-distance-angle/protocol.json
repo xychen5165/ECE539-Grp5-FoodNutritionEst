@@ -1,0 +1,103 @@
+{
+  "experiment": "028-photo-distance-angle",
+  "base_commit": "c7c5ce6cc6fa85547d3d3c1e7aed2825ffc5affe",
+  "branch": "experiment/photo-distance-angle",
+  "selected_before_model_inference": true,
+  "photos": [
+    {
+      "id": "IMG_3884",
+      "path": "photos/IMG_3884.jpg",
+      "condition": "far framing, near overhead",
+      "sha256": "8400b62bcac98dec2e7bc178e5e73a872a8d5042f171c9cbf90c6e6eb101b1f6",
+      "size": [
+        4284,
+        5712
+      ]
+    },
+    {
+      "id": "IMG_3885",
+      "path": "photos/IMG_3885.jpg",
+      "condition": "close framing, near overhead",
+      "sha256": "789a8efbaa1b4fb56eaae348d5421f035cf5daba9d214a78cf09a6dcc244a15c",
+      "size": [
+        4284,
+        5712
+      ]
+    },
+    {
+      "id": "IMG_3888",
+      "path": "photos/IMG_3888.jpg",
+      "condition": "higher viewpoint, landscape",
+      "sha256": "b6908fec1ab481b8dfe59b842b7ba917e788f50c8e6c436e8da9fb504c7474a8",
+      "size": [
+        5712,
+        4284
+      ]
+    },
+    {
+      "id": "IMG_3887",
+      "path": "photos/IMG_3887.jpg",
+      "condition": "low oblique viewpoint, landscape",
+      "sha256": "6f51aec65a95e550524fbc1b54a2c52abb523ac4e67604bd8c4f93f50af29112",
+      "size": [
+        5712,
+        4284
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "name": "framing distance",
+      "reference": "IMG_3884",
+      "comparison": "IMG_3885"
+    },
+    {
+      "name": "viewpoint",
+      "reference": "IMG_3888",
+      "comparison": "IMG_3887"
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "sam_prompt": null,
+  "crop_margin": 0.1,
+  "presence_threshold": 0.3,
+  "hidden_words": [
+    "oil",
+    "salt",
+    "pepper",
+    "vinegar",
+    "water",
+    "sugar",
+    "spice",
+    "seasoning",
+    "butter",
+    "garlic"
+  ],
+  "user_reported_foods": [
+    "redstone potatoes",
+    "scrambled eggs",
+    "steamed broccoli"
+  ],
+  "review_food_names": [
+    "roasted potatoes",
+    "scrambled eggs",
+    "broccoli"
+  ],
+  "review_mapping_note": "The checkpoint vocabulary has no Redstone potato recipe or steamed broccoli entry. Use roasted potatoes and broccoli as vocabulary proxies; this is not a verified dining-hall nutrient mapping.",
+  "review_status": "food identities provided by user before inference",
+  "same_plate_status": "confirmed by user: same plate and no food eaten or added between photos",
+  "model_training": false,
+  "checkpoint_selection": false,
+  "ground_truth_nutrition_available": false,
+  "interpretation": "Descriptive multi-view predictions. Same-meal consistency interpretation is conditional on unchanged portions; not an accuracy benchmark or isolated causal effect. Distance and angle are qualitative; framing, lighting and perspective also vary.",
+  "pair_metric": "Signed comparison-minus-reference delta and absolute delta divided by pair mean times 100, calculated per seed then averaged; not MAE.",
+  "source_sha256": {
+    "A_food_segmentation/sam_runtime.py": "80085b0301d0478266d1b6911756fcc2d870b5e1e979af760d25bb62e68224a0",
+    "experiments/027-heldout-test/code/checkpoint_runtime.py": "499d3763641e1b30ea4a931a9a1886b45299256e6fcd677e15229d6d34e63f28",
+    "experiments/027-heldout-test/protocol.json": "684dfb7a246fefe8d971f4939d91eb02b106ce5a88038e25a3a63a8ac4e09f89"
+  }
+}
