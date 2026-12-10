@@ -1,8 +1,8 @@
 # Shared implementation
 
 This directory contains shared data preparation (`build_splits.py`,
-`download_photos.py`, `html_plate_review.py`), nutrition evaluation (`evaluate.py`),
-while historical A/B integration checks now live in
+`download_photos.py`, `html_plate_review.py`) and nutrition evaluation
+(`evaluate.py`). Historical A/B integration checks now live in
 [legacy-b](../experiments/legacy-b/README.md).
 
 ## Final integrated entry point

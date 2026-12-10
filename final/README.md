@@ -48,6 +48,8 @@ Batch auto/auto-adds use simulated 65-item menus containing the true ingredients
 
 The formal split has 2,135 training, 538 development, and 506 held-out test dishes. Part 2 reports development results; Part 4 separately reports independent-test results. The separate [experiment 027 final evaluation](../experiments/027-heldout-test/README.md), completed December 8 with fixed development-selected weights, reports test scores of 0.2799 for B11 and 0.2627 for B18 + simulated additions. Its paired interval includes zero, and improved downstream planning was not established. Part 4 now reruns fixed-checkpoint inference from prepared RGB images and SAM crops, followed by the same C/D replay; the saved December 9 execution reports the same headline values. Saved predictions also support fast CPU metric verification, with full SAM preprocessing available through experiment 027's separate GPU commands. No model was retrained. Nutrition5k paper test values are external context, not a matched baseline.
 
+The separate [same-meal photo distance and viewpoint case](../experiments/028-photo-distance-angle/README.md) is also included in main, with four photos, SAM masks, predictions, figures, and verification. It studies consistency for one unchanged plate without nutrient ground truth; it is not an additional test-accuracy benchmark or another notebook part.
+
 Evidence and details:
 
 - [Final architecture, training recipe, and component interfaces](../docs/architecture.md)
